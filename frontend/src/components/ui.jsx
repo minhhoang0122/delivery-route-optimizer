@@ -119,13 +119,15 @@ export function Chips({ items, value, onChange }) {
   )
 }
 
-export function Field({ label, error, helper, children }) {
+export function Field({ label, error, helper, children, group = false }) {
+  // Nhóm ô chọn (mỗi ô đã có nhãn riêng) không bọc trong <label>, để bấm vào tên nhóm không bật ô đầu tiên
+  const Tag = group ? 'div' : 'label'
   return (
-    <label className="field">
+    <Tag className="field">
       {label && <span className="field-label">{label}</span>}
       {children}
       {error ? <span className="field-error">{error}</span> : helper && <span className="field-helper">{helper}</span>}
-    </label>
+    </Tag>
   )
 }
 

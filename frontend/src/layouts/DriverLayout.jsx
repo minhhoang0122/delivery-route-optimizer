@@ -71,17 +71,27 @@ function DriverProvider({ children }) {
   const [online, setOnline] = useState(navigator.onLine)
   const [outbox, setOutbox] = useState([])
   const [error, setError] = useState(null)
+  // Kết quả máy chủ vừa nhận nhưng chuyến trên máy chưa tải lại: vẫn hiện như đã ghi để điểm đó không quay về chưa giao
+  const [sent, setSent] = useState([])
+  // Lần tải đến muộn (gửi trước một thao tác) không được ghi đè chuyến mới hơn
+  const seq = useRef(0)
+  const setFreshTrip = useCallback(t => { seq.current++; setTrip(t) }, [])
 
   const reload = useCallback(async () => {
+    const my = ++seq.current
     try {
       const d = await api('/driver/current-trip')
+      if (my !== seq.current) return
       setTrip(d.trip)
+      const now = Date.now()
+      setSent(xs => xs.filter(x => now - x.sentAt < 60_000 && d.trip?.id === x.tripId && d.trip.stops.some(s => s.id === x.stopId && s.status === 'pending')))
       setServerTime(d.serverTime)
       setFromCache(false)
       setError(null)
       cacheSet('currentTrip', d.trip ?? null).catch(() => {})
       dropSettled(d.trip, userId).catch(() => {})
     } catch (e) {
+      if (my !== seq.current) return
       // Mất mạng: dùng chuyến đã tải trước đó để Driver vẫn xem được điểm kế tiếp.
       // Không có bản đã lưu, hoặc máy chủ từ chối (403…): báo lỗi thay vì để màn hình chờ mãi
       if (e.status === 0 || e.status >= 500) {
@@ -94,18 +104,22 @@ function DriverProvider({ children }) {
 
   const refreshOutbox = useCallback(() => listOwnOutbox(userId).then(setOutbox).catch(() => {}), [userId])
 
+  const onSent = useCallback(item => {
+    if (item.kind === 'attempt') setSent(xs => [...xs, { ...item, state: 'sent', sentAt: Date.now() }])
+  }, [])
+
   const sync = useCallback(async () => {
-    await flush({ userId })
+    await flush({ userId, onSent })
     await refreshOutbox()
     await reload()
-  }, [userId, refreshOutbox, reload])
+  }, [userId, onSent, refreshOutbox, reload])
 
   // Nút Thử lại: gửi lại cả các kết quả máy chủ đã từ chối
   const retry = useCallback(async () => {
-    await flush({ userId, retryFailed: true })
+    await flush({ userId, retryFailed: true, onSent })
     await refreshOutbox()
     await reload()
-  }, [userId, refreshOutbox, reload])
+  }, [userId, onSent, refreshOutbox, reload])
 
   useEffect(() => {
     // reload và refreshOutbox chỉ đặt state sau khi chờ mạng hoặc IndexedDB, không gây render dây chuyền
@@ -156,7 +170,7 @@ function DriverProvider({ children }) {
   // Kết quả máy chủ đã từ chối (failed) không được hiển thị như đã xử lý, để Driver ghi lại điểm đó
   const view = useMemo(() => {
     if (!trip) return trip
-    const queued = new Map(outbox.filter(x => x.kind === 'attempt' && x.tripId === trip.id && x.state !== 'failed').map(x => [x.stopId, x]))
+    const queued = new Map([...sent, ...outbox].filter(x => x.kind === 'attempt' && x.tripId === trip.id && x.state !== 'failed').map(x => [x.stopId, x]))
     if (!queued.size) return trip
     const stops = trip.stops.map(s => {
       const q = queued.get(s.id)
@@ -165,9 +179,9 @@ function DriverProvider({ children }) {
     })
     const next = stops.find(s => s.status === 'pending')
     return { ...trip, stops, nextStopId: trip.status === 'in_progress' ? next?.id ?? null : null }
-  }, [trip, outbox])
+  }, [trip, outbox, sent])
 
-  const value = { trip: view, rawTrip: trip, userId, reload, sync, retry, outbox, online, fromCache, serverTime, location, error, setTrip }
+  const value = { trip: view, rawTrip: trip, userId, reload, sync, retry, outbox, online, fromCache, serverTime, location, error, setTrip: setFreshTrip }
   return <DriverContext.Provider value={value}>{children}</DriverContext.Provider>
 }
 

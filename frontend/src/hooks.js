@@ -36,7 +36,10 @@ export function useLoad(loader, deps = [], { interval } = {}) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [...deps, interval, reload])
 
-  return { data, error, loading, reload, setData }
+  // Dữ liệu trả về từ một thao tác: các lần tải đang chạy (gửi trước thao tác) không được ghi đè
+  const setFresh = useCallback(d => { seq.current++; setData(d) }, [])
+
+  return { data, error, loading, reload, setData: setFresh }
 }
 
 /** Thời điểm hiện tại, cập nhật mỗi giây. */

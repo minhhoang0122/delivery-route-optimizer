@@ -27,6 +27,8 @@ async function tx(store, mode, fn) {
     const out = fn(t.objectStore(store))
     t.oncomplete = () => resolve(out?.result)
     t.onerror = () => reject(t.error)
+    // Bộ nhớ đầy (QuotaExceeded) làm transaction bị hủy mà không qua onerror: báo lỗi thay vì treo
+    t.onabort = () => reject(t.error)
   })
 }
 
@@ -96,8 +98,9 @@ let flushing = null
  * Gửi các thao tác chờ theo thứ tự. Mất mạng thì dừng và giữ nguyên hàng đợi.
  * Máy chủ trả lỗi nghiệp vụ (xung đột, sai dữ liệu) thì giữ lại thao tác với trạng thái lỗi để Driver xử lý.
  * Chỉ gửi thao tác của userId (người đang đăng nhập). retryFailed: gửi lại cả các thao tác đã lỗi (nút Thử lại).
+ * onSent(item): gọi khi máy chủ đã nhận, trước khi xóa khỏi hàng đợi, để màn hình giữ kết quả cho tới khi tải lại chuyến.
  */
-export function flush({ userId, retryFailed = false } = {}) {
+export function flush({ userId, retryFailed = false, onSent } = {}) {
   flushing ??= (async () => {
     try {
       for (const item of await listOwnOutbox(userId)) {
@@ -108,6 +111,7 @@ export function flush({ userId, retryFailed = false } = {}) {
         if (!(await update(item.clientEventId, { state: 'sending' }))) continue
         try {
           await api(item.path, { method: 'POST', body: item.body })
+          onSent?.(item)
           await removeItem(item.clientEventId)
         } catch (e) {
           // Mất mạng, máy chủ tạm lỗi (5xx), phiên hết hạn (401) hoặc tài khoản bị khóa (gửi lại sau khi đăng nhập lại):

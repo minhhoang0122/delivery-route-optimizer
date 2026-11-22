@@ -126,7 +126,7 @@ function OrderForm({ id, order, initial, depot: d }) {
             <Field label="Số kiện" error={parcelsError}>
               <input className={`input${parcelsError ? ' invalid' : ''}`} value={form.parcels} onChange={set('parcels')} inputMode="numeric" required />
             </Field>
-            <Field label="Loại xe được phép" error={typeError}>
+            <Field label="Loại xe được phép" error={typeError} group>
               <div className="row" style={{ gap: 24 }}>
                 <Checkbox label="Xe máy" checked={form.vehicleTypes.includes('motorcycle')} onChange={v => toggleType('motorcycle', v)} />
                 <Checkbox label="Xe tải nhỏ" checked={form.vehicleTypes.includes('small_truck')} onChange={v => toggleType('small_truck', v)} />
