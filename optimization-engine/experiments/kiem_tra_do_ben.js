@@ -67,15 +67,21 @@ function planned(P, options = {}) {
 }
 /** Chấm một kế hoạch (chỉ số đơn theo P) trên bài toán Q: giờ xe cuối về kho, số xe về sau giờ hết ca, đơn trễ khung giờ. */
 function score(Q, routes, unassigned = 0) {
-  let finish = H, lateShift = 0, lateWin = 0, used = 0;
+  let finish = H, lateShift = 0, lateWin = 0, used = 0, lateMax = 0;
+  const lateDon = new Set();   // số đơn tại các điểm có đơn giao xong sau giờ muộn nhất
   routes.forEach((r, v) => {
     if (!r.length) return;
     const s = routeSchedule(Q, v, r);
     used++; finish = Math.max(finish, s.end);
     if (s.end > END + 1e-9) lateShift++;
     lateWin += s.lateCount;
+    s.lateness.forEach((x, k) => {
+      if (x <= 0) return;
+      lateMax = Math.max(lateMax, x);
+      lateDon.add(r.filter(o => Q.orders[o].point === Q.orders[r[k]].point).length);
+    });
   });
-  return { finish, vehicles: used, lateShift, lateWin, unassigned };
+  return { finish, vehicles: used, lateShift, lateWin, ...(lateWin ? { lateMax, lateDon: [...lateDon].sort((a, b) => a - b) } : {}), unassigned };
 }
 
 /** Sweep + Nearest Neighbor: chia vùng theo góc, mỗi xe một vùng liền nhau, số điểm gần bằng nhau. */
@@ -172,6 +178,7 @@ out.windows = NGAY.map(([d, nhan]) => {
     ngay: d, nhan, bo: R.length, donCoKhung: stat(R.map(r => r.windowed)),
     engineChuaXep: R.filter(r => r.engine.unassigned).length, donChuaXep: R.reduce((s, r) => s + r.engine.unassigned, 0),
     ilsChuaXep: R.reduce((s, r) => s + r.ils.unassigned, 0), treKhung: R.reduce((s, r) => s + r.engine.lateWin, 0),
+    treKhungLuot: R.filter(r => r.engine.lateWin).length, treKhungMaxGiay: Math.max(0, ...R.map(r => r.engine.lateMax ?? 0)),
     muonHonKhongKhungPhut: stat(R.map(r => phut(r.engine.finish - r.noWin.finish))),
     cachIlsPhut: stat(same.map(r => phut(r.engine.finish - r.ils.finish))), cachIlsPhanTram: stat(same.map(r => 100 * (r.engine.finish - r.ils.finish) / (r.ils.finish - H))),
     soSanhIls: same.length, engineMs: stat(R.map(r => r.ms)),

@@ -11,20 +11,22 @@
   },
   "phienBan": {
    "customer": 1,
-   "initial": 4
+   "initial": 4,
+   "replan": 1
   },
-  "danhGiaDoiTuyen": 0,
-  "doiTuyenGiaoThong": 0,
+  "danhGiaDoiTuyen": 1,
+  "doiTuyenGiaoThong": 1,
   "khachHenLai": 1,
   "giaoLech": 0,
   "xacNhanTuyenMoiGiay": [
-   3.258
+   3.269,
+   4.027
   ],
   "lechGioDenPhut": {
-   "tb": 4.397705555555556,
-   "max": 42.7392
+   "tb": 4.143208333333334,
+   "max": 25.5438
   },
-  "veKhoChamHonKeHoachPhut": -1.4622166666666667,
+  "veKhoChamHonKeHoachPhut": -2.0770833333333334,
   "chuyenVeKho": 4,
   "donChoSauCa": 0
  },
@@ -40,21 +42,18 @@
    "Không liên lạc được": 1
   },
   "phienBan": {
-   "customer": 1,
    "initial": 4
   },
   "danhGiaDoiTuyen": 0,
   "doiTuyenGiaoThong": 0,
   "khachHenLai": 1,
   "giaoLech": 0,
-  "xacNhanTuyenMoiGiay": [
-   3.188
-  ],
+  "xacNhanTuyenMoiGiay": [],
   "lechGioDenPhut": {
-   "tb": 4.438614166666665,
-   "max": 25.625083333333333
+   "tb": 1.0833752777777776,
+   "max": 21.431833333333334
   },
-  "veKhoChamHonKeHoachPhut": 2.3760666666666665,
+  "veKhoChamHonKeHoachPhut": -2.521,
   "chuyenVeKho": 4,
   "donChoSauCa": 0
  },
@@ -77,14 +76,14 @@
   "khachHenLai": 2,
   "giaoLech": 0,
   "xacNhanTuyenMoiGiay": [
-   3.199,
-   3.177
+   3.263,
+   3.169
   ],
   "lechGioDenPhut": {
-   "tb": 4.737759444444444,
-   "max": 27.5037
+   "tb": 3.79766,
+   "max": 48.2358
   },
-  "veKhoChamHonKeHoachPhut": 2.434283333333333,
+  "veKhoChamHonKeHoachPhut": 8.197716666666667,
   "chuyenVeKho": 4,
   "donChoSauCa": 0
  },
@@ -105,10 +104,10 @@
   "giaoLech": 0,
   "xacNhanTuyenMoiGiay": [],
   "lechGioDenPhut": {
-   "tb": 2.3143024999999997,
-   "max": 4.05395
+   "tb": 0.7396305555555556,
+   "max": 1.3793
   },
-  "veKhoChamHonKeHoachPhut": -5.232716666666667,
+  "veKhoChamHonKeHoachPhut": -2.43495,
   "chuyenVeKho": 4,
   "donChoSauCa": 0
  },
@@ -124,20 +123,22 @@
   },
   "phienBan": {
    "customer": 1,
-   "initial": 4
+   "initial": 4,
+   "replan": 1
   },
-  "danhGiaDoiTuyen": 0,
-  "doiTuyenGiaoThong": 0,
+  "danhGiaDoiTuyen": 1,
+  "doiTuyenGiaoThong": 1,
   "khachHenLai": 1,
   "giaoLech": 0,
   "xacNhanTuyenMoiGiay": [
-   3.213
+   3.357,
+   4.192
   ],
   "lechGioDenPhut": {
-   "tb": 4.3395519444444455,
-   "max": 25.724183333333333
+   "tb": 1.6727016666666665,
+   "max": 21.687183333333333
   },
-  "veKhoChamHonKeHoachPhut": 2.4938666666666665,
+  "veKhoChamHonKeHoachPhut": -2.3689,
   "chuyenVeKho": 4,
   "donChoSauCa": 0
  }

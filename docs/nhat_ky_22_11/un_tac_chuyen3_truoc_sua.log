@@ -1,0 +1,143 @@
+NOTICE:  database "lastmile_sim8" does not exist, skipping
+Đã nạp 8 tài khoản, 5 xe, 5 tài xế, 1 kho, 60 đơn trên 30 điểm giao, 4 khung giờ ma trận (7440 chặng).
+Mật khẩu các tài khoản mẫu là giá trị SEED_PASSWORD trong file .env.
+TZ_OFFSET_MINUTES=94
+Có 60 đơn chờ xếp
+Lập kế hoạch với 4 xe, ca 16:04–18:00, chưa có khóa TomTom (hoặc nguồn mock), các chặng còn thiếu được ước lượng…
+Đã giao chuyến 1, 2, 3, 4. Chạy: npm run simulate -- demo --trip active
+Demo chuyến 3, 1, 2, 4, tốc độ ×10, chuyến 3 sẽ gặp ùn tắc. Ctrl + C để dừng.
+21:26:16 CH-0003 Driver kiểm đủ hàng và bắt đầu chuyến
+21:26:16 CH-0003 sẽ gặp ùn tắc sau điểm 13
+21:26:16 CH-0001 Driver kiểm đủ hàng và bắt đầu chuyến
+21:26:16 CH-0004 Driver kiểm đủ hàng và bắt đầu chuyến
+21:26:16 CH-0002 Driver kiểm đủ hàng và bắt đầu chuyến
+21:26:16 CH-0003 chạy tới điểm 1 DH-2058 (1008 m, 12 km/h)
+21:26:16 CH-0004 chạy tới điểm 1 DH-2052 (152 m, 8 km/h)
+21:26:16 CH-0001 chạy tới điểm 1 DH-2043 (564 m, 10 km/h)
+21:26:16 CH-0002 chạy tới điểm 1 DH-2053 (696 m, 18 km/h)
+21:26:42 CH-0004 giao thành công điểm 1 DH-2052
+21:26:42 CH-0004 chạy tới điểm 2 DH-2013 (1488 m, 10 km/h)
+21:26:48 CH-0002 giao thành công điểm 1 DH-2053
+21:26:48 CH-0002 chạy tới điểm 2 DH-2039 (309 m, 7 km/h)
+21:26:55 CH-0001 giao thành công điểm 1 DH-2043
+21:26:55 CH-0001 còn 1 đơn cùng điểm giao
+21:27:04 CH-0001 giao thành công điểm 2 DH-2044
+21:27:04 CH-0001 chạy tới điểm 3 DH-2050 (527 m, 14 km/h)
+21:27:05 CH-0003 giao thành công điểm 1 DH-2058
+21:27:05 CH-0003 chạy tới điểm 2 DH-2027 (118 m, 8 km/h)
+21:27:22 CH-0002 giao thành công điểm 2 DH-2039
+21:27:22 CH-0002 còn 1 đơn cùng điểm giao
+21:27:29 CH-0003 giao thành công điểm 2 DH-2027
+21:27:29 CH-0003 còn 1 đơn cùng điểm giao
+21:27:31 CH-0002 giao thành công điểm 3 DH-2040
+21:27:31 CH-0002 chạy tới điểm 4 DH-2049 (1038 m, 15 km/h)
+21:27:36 CH-0001 giao thành công điểm 3 DH-2050
+21:27:36 CH-0001 chạy tới điểm 4 DH-2060 (1928 m, 20 km/h)
+21:27:38 CH-0003 giao thành công điểm 3 DH-2028
+21:27:38 CH-0003 chạy tới điểm 4 DH-2025 (1018 m, 15 km/h)
+21:27:55 CH-0004 giao thành công điểm 2 DH-2013
+21:27:55 CH-0004 còn 3 đơn cùng điểm giao
+21:28:04 CH-0004 chưa giao được điểm 3 DH-2014: Không liên lạc được
+21:28:04 CH-0004 còn 2 đơn cùng điểm giao
+21:28:13 CH-0004 giao thành công điểm 4 DH-2015
+21:28:13 CH-0004 còn 1 đơn cùng điểm giao
+21:28:16 CH-0002 giao thành công điểm 4 DH-2049
+21:28:16 CH-0002 chạy tới điểm 5 DH-2035 (578 m, 13 km/h)
+21:28:22 CH-0003 giao thành công điểm 4 DH-2025
+21:28:22 CH-0003 còn 1 đơn cùng điểm giao
+21:28:22 CH-0004 giao thành công điểm 5 DH-2016
+21:28:22 CH-0004 chạy tới điểm 6 DH-2005 (1220 m, 7 km/h)
+21:28:30 CH-0001 giao thành công điểm 4 DH-2060
+21:28:30 CH-0001 chạy tới điểm 5 DH-2017 (766 m, 12 km/h)
+21:28:31 CH-0003 giao thành công điểm 5 DH-2026
+21:28:31 CH-0003 chạy tới điểm 6 DH-2041 (442 m, 10 km/h)
+21:28:51 CH-0002 giao thành công điểm 5 DH-2035
+21:28:51 CH-0002 còn 1 đơn cùng điểm giao
+21:29:00 CH-0002 giao thành công điểm 6 DH-2036
+21:29:00 CH-0002 chạy tới điểm 7 DH-2056 (1046 m, 13 km/h)
+21:29:06 CH-0003 giao thành công điểm 6 DH-2041
+21:29:06 CH-0003 còn 1 đơn cùng điểm giao
+21:29:12 CH-0001 giao thành công điểm 5 DH-2017
+21:29:12 CH-0001 còn 4 đơn cùng điểm giao
+21:29:15 CH-0003 giao thành công điểm 7 DH-2042
+21:29:15 CH-0003 chạy tới điểm 8 DH-2001 (418 m, 7 km/h)
+21:29:21 CH-0001 giao thành công điểm 6 DH-2018
+21:29:21 CH-0001 còn 3 đơn cùng điểm giao
+21:29:31 CH-0001 giao thành công điểm 7 DH-2019
+21:29:31 CH-0001 còn 2 đơn cùng điểm giao
+21:29:40 CH-0001 giao thành công điểm 8 DH-2020
+21:29:40 CH-0001 còn 1 đơn cùng điểm giao
+21:29:43 CH-0004 giao thành công điểm 6 DH-2005
+21:29:43 CH-0004 còn 3 đơn cùng điểm giao
+21:29:48 CH-0002 giao thành công điểm 7 DH-2056
+21:29:48 CH-0002 chạy tới điểm 8 DH-2033 (609 m, 8 km/h)
+21:29:49 CH-0001 giao thành công điểm 9 DH-2021
+21:29:49 CH-0001 chạy tới điểm 10 DH-2022 (961 m, 15 km/h)
+21:29:52 CH-0004 giao thành công điểm 7 DH-2006
+21:29:52 CH-0004 còn 2 đơn cùng điểm giao
+21:29:57 CH-0003 giao thành công điểm 8 DH-2001
+21:29:57 CH-0003 còn 3 đơn cùng điểm giao
+21:30:01 CH-0004 giao thành công điểm 8 DH-2007
+21:30:01 CH-0004 còn 1 đơn cùng điểm giao
+21:30:06 CH-0003 giao thành công điểm 9 DH-2002
+21:30:06 CH-0003 còn 2 đơn cùng điểm giao
+21:30:10 CH-0004 giao thành công điểm 9 DH-2008
+21:30:10 CH-0004 chạy tới điểm 10 DH-2009 (52 m, 15 km/h)
+21:30:15 CH-0003 giao thành công điểm 10 DH-2003
+21:30:15 CH-0003 còn 1 đơn cùng điểm giao
+21:30:24 CH-0003 giao thành công điểm 11 DH-2004
+21:30:24 CH-0003 chạy tới điểm 12 DH-2029 (246 m, 10 km/h)
+21:30:30 CH-0004 giao thành công điểm 10 DH-2009
+21:30:30 CH-0004 còn 3 đơn cùng điểm giao
+21:30:30 CH-0001 giao thành công điểm 10 DH-2022
+21:30:30 CH-0001 còn 2 đơn cùng điểm giao
+21:30:34 CH-0002 giao thành công điểm 8 DH-2033
+21:30:34 CH-0002 còn 1 đơn cùng điểm giao
+21:30:39 CH-0001 giao thành công điểm 11 DH-2023
+21:30:39 CH-0001 còn 1 đơn cùng điểm giao
+21:30:39 CH-0004 giao thành công điểm 11 DH-2010
+21:30:39 CH-0004 còn 2 đơn cùng điểm giao
+21:30:43 CH-0002 giao thành công điểm 9 DH-2034
+21:30:43 CH-0002 chạy tới điểm 10 DH-2055 (335 m, 12 km/h)
+21:30:48 CH-0001 giao thành công điểm 12 DH-2024
+21:30:48 CH-0004 giao thành công điểm 12 DH-2011
+21:30:48 CH-0004 còn 1 đơn cùng điểm giao
+21:30:48 CH-0001 chạy tới điểm 13 DH-2059 (2271 m, 17 km/h)
+21:30:52 CH-0003 giao thành công điểm 12 DH-2029
+21:30:52 CH-0003 còn 1 đơn cùng điểm giao
+21:30:52 CH-0003 không tạo được ùn tắc: Cần ít nhất 3 điểm giao chưa giao
+21:30:57 CH-0004 giao thành công điểm 13 DH-2012
+21:30:57 CH-0004 chạy tới điểm 14 DH-2037 (1698 m, 18 km/h)
+21:31:01 CH-0003 giao thành công điểm 13 DH-2030
+21:31:01 CH-0003 chạy tới điểm 14 DH-2045 (2521 m, 19 km/h)
+21:31:12 CH-0002 giao thành công điểm 10 DH-2055
+21:31:12 CH-0002 chạy tới điểm 11 DH-2031 (868 m, 12 km/h)
+21:31:51 CH-0004 giao thành công điểm 14 DH-2037
+21:31:51 CH-0004 còn 1 đơn cùng điểm giao
+21:31:57 CH-0001 giao thành công điểm 13 DH-2059
+21:31:57 CH-0001 chạy tới điểm 14 DH-2047 (1229 m, 11 km/h)
+21:31:59 CH-0002 giao thành công điểm 11 DH-2031
+21:31:59 CH-0002 còn 1 đơn cùng điểm giao
+21:32:00 CH-0004 giao thành công điểm 15 DH-2038
+21:32:00 CH-0004 chạy tới điểm 16 DH-2057 (3529 m, 16 km/h)
+21:32:08 CH-0002 giao thành công điểm 12 DH-2032
+21:32:08 CH-0002 chạy tới điểm 13 DH-2051 (127 m, 9 km/h)
+21:32:08 CH-0003 giao thành công điểm 14 DH-2045
+21:32:08 CH-0003 còn 1 đơn cùng điểm giao
+21:32:17 CH-0003 giao thành công điểm 15 DH-2046
+21:32:17 CH-0003 quay về kho
+21:32:31 CH-0002 chưa giao được điểm 13 DH-2051: Vắng nhà
+21:32:31 CH-0002 quay về kho
+21:32:54 CH-0001 chưa giao được điểm 14 DH-2047: Khách từ chối nhận
+21:32:54 CH-0001 còn 1 đơn cùng điểm giao
+21:33:03 CH-0001 giao thành công điểm 15 DH-2048
+21:33:03 CH-0001 chạy tới điểm 16 DH-2054 (2543 m, 17 km/h)
+21:33:16 CH-0003 đã về kho, Driver gửi báo cáo về kho
+21:33:20 CH-0002 đã về kho, Driver gửi báo cáo về kho
+21:33:41 CH-0004 giao thành công điểm 16 DH-2057
+21:33:41 CH-0004 quay về kho
+21:34:18 CH-0001 giao thành công điểm 16 DH-2054
+21:34:18 CH-0001 quay về kho
+21:34:39 CH-0001 đã về kho, Driver gửi báo cáo về kho
+21:35:10 CH-0004 đã về kho, Driver gửi báo cáo về kho
+XONG lượt 8

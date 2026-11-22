@@ -211,7 +211,7 @@ async function waitReplan(tripId, version, pos, log) {
     const trip = await loadTrip(tripId);
     if (trip.routeVersion?.id !== version) return trip.lastReplan;
     if (waited === 20_000) {
-      log('Backend chưa đổi tuyến (kiểm tra định kỳ đang tắt?), tự chạy một lần kiểm tra');
+      log('sau 20 giây tuyến chưa đổi, tự chạy một lần kiểm tra để lấy lý do');
       const r = (await periodicRerouteCheck().catch(err => [{ tripId, outcome: 'kept', reason: err.message }])).find(x => x.tripId === tripId);
       if (r && r.outcome !== 'applied') { log(`giữ tuyến hiện hành: ${r.reason}`); return null; }
     }
@@ -259,10 +259,12 @@ async function runTrip(tripId, { jamAt: jamOpt, factor, lead, failRate }) {
   const filled = new Set();
   let jammed = !lead || has('no-jam');
   if (!jammed && !jamAt) {
-    // Chọn điểm có chặng phía sau dài nhất, còn ít nhất 3 điểm tính từ điểm đó, để đoạn ùn tắc thấy rõ trên bản đồ
+    // Chọn điểm có chặng phía sau dài nhất, còn ít nhất 3 địa điểm khác nhau tính từ điểm đó (createIncident cần vậy,
+    // nhiều đơn chung một địa chỉ nên phải đếm địa điểm, không đếm lượt dừng), để đoạn ùn tắc thấy rõ trên bản đồ
     const ordered = [...trip.stops].sort((a, b) => a.seq - b.seq);
+    const place = s => locationKey(s.order.lat, s.order.lon);
     let best = -1;
-    for (let i = 1; i + 2 < ordered.length; i++) {
+    for (let i = 1; i + 1 < ordered.length && new Set(ordered.slice(i).map(place)).size >= 3; i++) {
       const d = haversineM(ordered[i].order, ordered[i + 1].order);
       if (best < 0 || d > haversineM(ordered[best].order, ordered[best + 1].order)) best = i;
     }

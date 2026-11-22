@@ -10,7 +10,7 @@ import { randomUUID } from 'node:crypto';
 import { config } from '../config.js';
 import { query, transaction } from '../db.js';
 import { badRequest, conflict, notFound } from '../errors.js';
-import { atSeconds, clockText, nextClock, roundUp } from './clock.js';
+import { atSeconds, clockText, nextClock, roundUp, todayAt } from './clock.js';
 import { haversineM, locationKey } from './matrix.js';
 import { addEvent, addRouteVersion, currentOrder, CUSTOMER_REASON, fillGeometryLater, loadTrip, lockTrip, remainingContext } from './trips.js';
 import { clockLabel } from './window.js';
@@ -51,13 +51,20 @@ function deferTimes(trip, now) {
   return out;
 }
 
-/** Khung giờ dự kiến quanh giờ đến: rộng 15% thời gian còn lại mỗi phía (5–30 phút), làm tròn 5 phút, không trước giờ hẹn. */
-function etaWindow(eta, now, notBeforeAt) {
+/**
+ * Khung giờ dự kiến quanh giờ đến: rộng 15% thời gian còn lại mỗi phía (5–30 phút), làm tròn 5 phút, không trước giờ hẹn.
+ * Giờ đến nằm trong khung giờ giao (windowStart, windowEnd là HH:MM) thì khoảng hiển thị cũng không ra ngoài khung giờ đó.
+ */
+function etaWindow(eta, now, notBeforeAt, windowStart = null, windowEnd = null) {
   const t = new Date(eta).getTime();
   const half = Math.min(30 * MIN, Math.max(5 * MIN, 0.15 * (t - now)));
   const step = 5 * MIN;
-  const from = Math.max(Math.floor((t - half) / step) * step, notBeforeAt ? new Date(notBeforeAt).getTime() : 0);
-  return { from: new Date(from), to: new Date(Math.max(from + step, Math.ceil((t + half) / step) * step)) };
+  const ws = windowStart ? todayAt(windowStart, new Date(t))?.getTime() ?? null : null;
+  const we = windowEnd ? todayAt(windowEnd, new Date(t))?.getTime() ?? null : null;
+  const lo = Math.max(notBeforeAt ? new Date(notBeforeAt).getTime() : 0, ws != null && t >= ws ? ws : 0);
+  const hi = we != null && t <= we ? we : Infinity;
+  const from = Math.max(Math.floor((t - half) / step) * step, lo);
+  return { from: new Date(from), to: new Date(Math.max(from + step, Math.min(Math.ceil((t + half) / step) * step, hi))) };
 }
 
 /** Dữ liệu trang theo dõi đơn của khách. */
@@ -80,7 +87,7 @@ export async function trackingView(token) {
     view.result = { result: stop.attempt.result, at: stop.attempt.occurredAt, reason: stop.attempt.result === 'failed' ? stop.attempt.reason : null };
   }
   if (!link.active || stop.status !== 'pending' || !OPEN.includes(trip.status)) return view;
-  if (stop.eta) view.eta = etaWindow(stop.eta, now, o.not_before_at);
+  if (stop.eta) view.eta = etaWindow(stop.eta, now, o.not_before_at, view.window?.start, view.window?.end);
   // Số điểm dừng (điểm giao khác nhau) xe còn phải ghé trước điểm của khách
   const mine = locationKey(stop.order.lat, stop.order.lon);
   const before = new Set(trip.stops.filter(s => s.status === 'pending' && s.seq < stop.seq).map(s => locationKey(s.order.lat, s.order.lon)));

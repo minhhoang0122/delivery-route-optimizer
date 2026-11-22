@@ -11,3 +11,6 @@ node_modules/
 .agent/
 .agents/
 .claude/
+
+# Dump cơ sở dữ liệu thử của các lượt chạy mô phỏng, giữ ở máy, không đưa lên git
+du_lieu_thu/

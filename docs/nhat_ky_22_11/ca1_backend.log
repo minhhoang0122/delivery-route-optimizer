@@ -1,0 +1,4 @@
+Backend chạy tại http://localhost:3121
+Nguồn ma trận: replay (không có khóa TomTom, chặng thiếu sẽ được ước lượng)
+Kiểm tra đổi tuyến tự động mỗi 120 giây
+Kiểm tra định kỳ CH-0001: thời gian còn lại tăng 976.3680194444448 giây, đã đổi sang tuyến phiên bản 2, tiết kiệm 814.2569999999978 giây
