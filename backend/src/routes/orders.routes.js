@@ -6,7 +6,7 @@ import { query, transaction } from '../db.js';
 import { badRequest, conflict, HttpError, notFound } from '../errors.js';
 import { integer, mobilePhone, number, oneOf, paramId, phoneDigits, servicePoint, text } from '../validate.js';
 import { loadOrders } from '../services/planning.js';
-import { tripCode } from '../services/trips.js';
+import { CUSTOMER_REASON, INCIDENT_REASON, tripCode } from '../services/trips.js';
 import { parseClock } from '../services/clock.js';
 import { clockLabel } from '../services/window.js';
 
@@ -55,7 +55,8 @@ router.get('/needs-action', async (_req, res) => {
   const { rows } = await query(
     `SELECT o.id, o.code, o.recipient_name, o.phone, o.address, o.weight_kg, s.trip_id, t.status AS trip_status,
             a.reason, a.note, a.occurred_at,
-            (SELECT count(*) FROM trip_stops s2 WHERE s2.order_id = o.id AND s2.status = 'failed') AS attempt_count
+            (SELECT count(*) FROM trip_stops s2 JOIN delivery_attempts a2 ON a2.stop_id = s2.id
+              WHERE s2.order_id = o.id AND s2.status = 'failed' AND a2.reason NOT IN ('${CUSTOMER_REASON}', '${INCIDENT_REASON}')) AS attempt_count
        FROM orders o
        JOIN trip_stops s ON s.order_id = o.id AND s.status = 'failed'
        JOIN trips t ON t.id = s.trip_id AND t.status IN ('in_progress', 'awaiting_reconciliation')

@@ -24,6 +24,9 @@ const stale = message => new HttpError(409, 'STALE', message);
 export const INCIDENT_REASON = 'Sự cố xe/tài xế';
 /** Lý do ghi cho điểm khách hẹn lại khi kiện đã lên xe (customer.js); không tính vào số lần giao không thành công. */
 export const CUSTOMER_REASON = 'Khách hẹn lại';
+// Kết quả do hệ thống ghi thay (khách hẹn lại, sự cố): xe chưa tới điểm đó, nên không tính là một lần giao
+// và không dùng làm điểm xe vừa đi qua
+const NOT_VISITED = new Set([CUSTOMER_REASON, INCIDENT_REASON]);
 /** Quyết định khi đối chiếu cho đơn chưa giao được: giao lại (xếp vào kế hoạch sau), chuyển hoàn, thất lạc. */
 export const DECISIONS = ['requeue', 'return_to_sender', 'lost'];
 
@@ -165,7 +168,7 @@ export async function loadTrip(id, { withEvents = false } = {}) {
             a.result, a.reason, a.note AS attempt_note, a.occurred_at, a.received_at, a.distance_m AS attempt_distance_m,
             a.position_observed_at AS attempt_position_at, ru.role AS recorded_role,
             (SELECT count(*)::int FROM trip_stops f JOIN delivery_attempts fa ON fa.stop_id = f.id
-               WHERE f.order_id = s.order_id AND f.status = 'failed' AND fa.reason <> '${CUSTOMER_REASON}') AS failed_attempts
+               WHERE f.order_id = s.order_id AND f.status = 'failed' AND fa.reason NOT IN ('${CUSTOMER_REASON}', '${INCIDENT_REASON}')) AS failed_attempts
        FROM trip_stops s
        JOIN orders o ON o.id = s.order_id
        LEFT JOIN route_stops rs ON rs.stop_id = s.id AND rs.route_version_id = $2
@@ -210,7 +213,7 @@ export async function loadTrip(id, { withEvents = false } = {}) {
   const running = t.status === 'in_progress';
   const shiftStartAt = t.profile_snapshot?.shiftStartAt ? new Date(t.profile_snapshot.shiftStartAt) : null;
   const done = stops.filter(s => s.status !== 'pending');
-  const lastDone = [...done].sort((a, b) => new Date(b.occurred_at) - new Date(a.occurred_at))[0];
+  const lastDone = done.filter(s => !NOT_VISITED.has(s.reason)).sort((a, b) => new Date(b.occurred_at) - new Date(a.occurred_at))[0];
   const startMs = running
     ? Math.max(now, new Date(t.started_at).getTime(), lastDone ? new Date(lastDone.occurred_at).getTime() : 0)
     : Math.max(now, shiftStartAt?.getTime() ?? 0);
@@ -628,7 +631,8 @@ export async function deferStop(tripId, stopId, user, { clientEventId, fp }) {
     const lastDone = (await c.query(
       `SELECT s.order_id, o.latitude AS lat, o.longitude AS lon FROM delivery_attempts a
          JOIN trip_stops s ON s.id = a.stop_id JOIN orders o ON o.id = s.order_id
-        WHERE s.trip_id = $1 ORDER BY a.occurred_at DESC LIMIT 1`, [tripId])).rows[0];
+        WHERE s.trip_id = $1 AND (a.reason IS NULL OR a.reason NOT IN ('${CUSTOMER_REASON}', '${INCIDENT_REASON}'))
+        ORDER BY a.occurred_at DESC LIMIT 1`, [tripId])).rows[0];
     const from = lastDone ? stopPoint(lastDone) : depot;
     const pos = (await c.query(
       `SELECT latitude AS lat, longitude AS lon FROM vehicle_positions
@@ -764,7 +768,7 @@ export async function closeTrip(tripId, user, { stateVersion, goodsMatched, deci
     const stops = (await c.query(
       `SELECT s.order_id, s.status, o.code,
               (SELECT count(*)::int FROM trip_stops f JOIN delivery_attempts fa ON fa.stop_id = f.id
-               WHERE f.order_id = s.order_id AND f.status = 'failed' AND fa.reason <> '${CUSTOMER_REASON}') AS attempts
+               WHERE f.order_id = s.order_id AND f.status = 'failed' AND fa.reason NOT IN ('${CUSTOMER_REASON}', '${INCIDENT_REASON}')) AS attempts
          FROM trip_stops s JOIN orders o ON o.id = s.order_id WHERE s.trip_id = $1 AND s.status <> 'removed'`, [tripId])).rows;
     if (stops.some(s => s.status === 'pending')) throw conflict('Còn điểm chưa có kết quả, chưa thể chốt chuyến');
     const report = (await c.query(
@@ -1043,7 +1047,7 @@ export async function remainingContext(trip, { from = null, notBefore = new Map(
     start = { lat: trip.position.lat, lon: trip.position.lon, key: pointKey('p', trip.position.id, trip.position.lat, trip.position.lon) };
   }
   if (!start && running) {
-    const lastDone = trip.stops.filter(s => s.attempt).sort((a, b) => new Date(b.attempt.occurredAt) - new Date(a.attempt.occurredAt))[0];
+    const lastDone = trip.stops.filter(s => s.attempt && !NOT_VISITED.has(s.attempt.reason)).sort((a, b) => new Date(b.attempt.occurredAt) - new Date(a.attempt.occurredAt))[0];
     if (lastDone) start = { lat: lastDone.order.lat, lon: lastDone.order.lon };
   }
   start ??= { lat: trip.depot.lat, lon: trip.depot.lon, key: dKey };

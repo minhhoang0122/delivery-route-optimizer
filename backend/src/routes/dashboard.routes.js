@@ -5,7 +5,7 @@ import { requireRole } from '../auth.js';
 import { config } from '../config.js';
 import { query } from '../db.js';
 import { loadDepot } from '../services/planning.js';
-import { ACTIVE_STATUSES, loadTrip } from '../services/trips.js';
+import { ACTIVE_STATUSES, CUSTOMER_REASON, loadTrip } from '../services/trips.js';
 
 const router = Router();
 router.use(requireRole('dispatcher'));
@@ -50,7 +50,9 @@ router.get('/', async (_req, res) => {
     // Lần giao chưa thành công vừa xảy ra: gọi khách khi tài xế còn ở gần
     if (t.status === 'in_progress') {
       for (const s of t.stops) {
-        if (s.status !== 'failed' || now - new Date(s.attempt.occurredAt).getTime() > m.failedAlertMinutes * 60_000) continue;
+        // Khách tự hẹn lại qua trang theo dõi thì không cần gọi khách
+        if (s.status !== 'failed' || s.attempt.reason === CUSTOMER_REASON
+          || now - new Date(s.attempt.occurredAt).getTime() > m.failedAlertMinutes * 60_000) continue;
         todo.push({
           type: 'failed_attempt', ...base, stopId: s.id, orderCode: s.order.code, recipientName: s.order.recipientName,
           phone: s.order.phone, address: s.order.address, reason: s.attempt.reason, occurredAt: s.attempt.occurredAt,

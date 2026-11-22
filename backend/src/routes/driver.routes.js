@@ -90,8 +90,9 @@ router.post('/trips/:id/stops/:stopId/attempts', async (req, res) => {
   const result = oneOf(req.body?.result, 'kết quả', ['delivered', 'failed']);
   const reason = result === 'failed' ? oneOf(req.body?.reason, 'lý do chưa giao được', DRIVER_FAIL_REASONS) : null;
   const note = text(req.body?.note, 'ghi chú', { required: reason === 'Khác', max: 255 });
-  const occurredAt = timestamp(req.body?.occurredAt, 'thời điểm', { required: false }) ?? new Date();
-  if (occurredAt.getTime() > Date.now() + 60_000) throw badRequest('Thời điểm ghi kết quả ở tương lai');
+  // Đồng hồ điện thoại chạy nhanh hơn máy chủ: lấy giờ máy chủ nhận thay vì từ chối, để kết quả giao không bị mất
+  let occurredAt = timestamp(req.body?.occurredAt, 'thời điểm', { required: false }) ?? new Date();
+  if (occurredAt.getTime() > Date.now() + 60_000) occurredAt = new Date();
   const stopId = paramId(req, 'stopId');
   const out = await recordAttempt(id, stopId, req.user, {
     result, reason, note, occurredAt, clientEventId, fp: fingerprint(eventPayload(req.body)),

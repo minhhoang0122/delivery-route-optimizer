@@ -7,6 +7,8 @@ pg.types.setTypeParser(pg.types.builtins.NUMERIC, v => (v === null ? null : Numb
 pg.types.setTypeParser(pg.types.builtins.INT8, v => (v === null ? null : Number(v)));
 
 export const pool = new pg.Pool({ max: 10 });
+// Kết nối rảnh bị ngắt (PostgreSQL khởi động lại, máy ngủ): pg báo lỗi trên pool; không bắt thì Node dừng cả Backend
+pool.on('error', e => console.error('Kết nối PostgreSQL bị ngắt:', e.message));
 
 export const query = (text, params) => pool.query(text, params);
 

@@ -14,7 +14,7 @@ import { execFileSync } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { clockText, roundUp } from '../src/services/clock.js';
+import { clockText, roundUp, todayAt } from '../src/services/clock.js';
 import { haversineM } from '../src/services/matrix.js';
 
 // Kịch bản tạo tài khoản, giao chuyến và gọi công cụ mô phỏng ghi thẳng vào PostgreSQL theo cấu hình hiện tại,
@@ -507,7 +507,7 @@ console.log('Dispatcher: khung giờ giao');
 // Hai đơn mới, lập kế hoạch với xe vừa rảnh trong ca cố định 09:00–18:00 hôm nay (không phụ thuộc giờ chạy kiểm thử):
 // khung giờ kết thúc trước giờ bắt đầu ca thì chưa xếp được, khung giờ trong ca thì giao đúng khung
 {
-  const at = h => { const d = new Date(); d.setHours(h, 0, 0, 0); return d.getTime(); };
+  const at = h => todayAt(String(h).padStart(2, '0') + ':00').getTime();
   const past = (await api(disp, 'POST', '/orders', { ...ok, code: 'DH-9101', phone: '0905 000 101', windowStart: '06:00', windowEnd: '08:00' })).data.order;
   const soon = (await api(disp, 'POST', '/orders', { ...ok, code: 'DH-9102', phone: '0905 000 102', lat: 16.061, lon: 108.21, windowStart: '10:00', windowEnd: '11:00' })).data.order;
   check(past?.windowEnd === '08:00' && soon?.windowStart === '10:00', 'đơn mới lưu khung giờ giao');
