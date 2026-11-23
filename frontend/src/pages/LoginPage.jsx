@@ -1,10 +1,10 @@
 // A01 Đăng nhập: trang dùng chung cho Administrator, Dispatcher và Driver.
-import { Truck } from 'lucide-react'
 import { useState } from 'react'
 import { Navigate, useNavigate } from 'react-router'
 import { useAuth } from '../auth.jsx'
 import { HOME } from '../format.js'
 import { Alert, Button, Field } from '../components/ui.jsx'
+import BrandMark from '../components/BrandMark.jsx'
 
 export default function LoginPage() {
   const { user, login } = useAuth()
@@ -31,23 +31,29 @@ export default function LoginPage() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', padding: 16 }}>
-      <form className="card" style={{ width: 'min(400px, 100%)', padding: 32, gap: 24 }} onSubmit={submit}>
-        <div className="col" style={{ alignItems: 'center', gap: 12, textAlign: 'center' }}>
-          <span className="brand-logo" style={{ width: 40, height: 40 }}><Truck size={22} /></span>
-          <h1 className="h2">Điều hành giao hàng</h1>
+    <div className="login">
+      <aside className="login-side">
+        <BrandMark className="login-mark" size={240} stroke={1.1} />
+        <div className="login-title">
+          <BrandMark className="login-mark-sm" size={28} />
+          <span>Điều hành giao hàng</span>
         </div>
-        <div className="stack">
-          <Field label="Tên đăng nhập">
-            <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
-          </Field>
-          <Field label="Mật khẩu">
-            <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
-          </Field>
-        </div>
-        {error && <Alert tone="danger" title={error} />}
-        <Button type="submit" block loading={busy}>Đăng nhập</Button>
-      </form>
+      </aside>
+      <main className="login-main">
+        <form className="login-form" onSubmit={submit}>
+          <h1 className="h1">Đăng nhập</h1>
+          <div className="stack">
+            <Field label="Tên đăng nhập">
+              <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
+            </Field>
+            <Field label="Mật khẩu">
+              <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
+            </Field>
+          </div>
+          {error && <Alert tone="danger" title={error} />}
+          <Button type="submit" block loading={busy}>Đăng nhập</Button>
+        </form>
+      </main>
     </div>
   )
 }

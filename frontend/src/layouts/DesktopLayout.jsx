@@ -1,5 +1,6 @@
 // Khung màn hình máy tính cho Administrator và Dispatcher: thanh điều hướng tối phía trên, nội dung chiếm hết bề rộng.
-import { KeyRound, LogOut, Truck } from 'lucide-react'
+import { KeyRound, LogOut } from 'lucide-react'
+import BrandMark from '../components/BrandMark.jsx'
 import { NavLink, Outlet, useLocation } from 'react-router'
 import { useAuth } from '../auth.jsx'
 import ErrorBoundary from '../components/ErrorBoundary.jsx'
@@ -35,7 +36,7 @@ export default function DesktopLayout() {
     <div className="shell">
       <header className="appbar">
         <div className="appbar-brand">
-          <span className="logo"><Truck size={14} /></span>
+          <BrandMark size={20} />
           Điều hành giao hàng
         </div>
         <nav aria-label="Điều hướng chính">

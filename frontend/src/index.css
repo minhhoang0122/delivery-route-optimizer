@@ -103,7 +103,6 @@ code, .mono { font-family: var(--mono); font-size: 0.93em; }
   display: flex; align-items: stretch; gap: 0; padding: 0 12px; background: var(--ink); color: var(--text-inv);
 }
 .appbar-brand { display: flex; align-items: center; gap: 8px; padding-right: 16px; margin-right: 8px; border-right: 1px solid var(--ink-3); font-weight: 600; white-space: nowrap; }
-.appbar-brand .logo { width: 22px; height: 22px; border-radius: 2px; background: var(--accent); display: grid; place-items: center; color: #fff; }
 .appbar-brand small { color: #9aa3ad; font-weight: 400; }
 .appbar nav { display: flex; align-items: stretch; overflow-x: auto; scrollbar-width: none; }
 .appbar-sep { width: 1px; background: var(--ink-3); margin: 12px 6px; }
@@ -129,7 +128,6 @@ code, .mono { font-family: var(--mono); font-size: 0.93em; }
 .console > .map-col { min-height: 0; display: flex; }
 .console > .map-col .map { height: 100% !important; }
 
-.brand-logo { width: 28px; height: 28px; border-radius: 2px; background: var(--accent); color: #fff; display: grid; place-items: center; flex: none; }
 
 /* ---------------------------------------------------------------- khối (panel) */
 .card {
@@ -345,4 +343,20 @@ code, .mono { font-family: var(--mono); font-size: 0.93em; }
   .main { padding: 10px; }
   .grid-metrics { flex-wrap: wrap; }
   .grid-metrics > * { flex-basis: 50%; }
+}
+/* A01 Đăng nhập: bảng tối bên trái cùng tông thanh điều hướng, form bên phải; điện thoại thu bảng tối thành dải trên cùng */
+.login { min-height: 100vh; display: grid; grid-template-columns: minmax(320px, 5fr) 7fr; background: var(--surface); }
+.login-side { background: var(--ink); color: var(--text-inv); display: flex; flex-direction: column; justify-content: space-between; padding: 40px; overflow: hidden; }
+.login-mark { width: min(100%, 320px); height: auto; margin: 12vh 0 0 -8px; }
+.login-mark-sm { display: none; }
+.login-title { display: flex; align-items: center; gap: 12px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em; }
+.login-main { display: grid; place-items: center; padding: 40px 24px; }
+.login-form { width: min(360px, 100%); display: flex; flex-direction: column; gap: 24px; }
+@media (max-width: 860px) {
+  .login { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .login-side { padding: 20px 16px; }
+  .login-mark { display: none; }
+  .login-mark-sm { display: block; }
+  .login-title { font-size: 18px; line-height: 26px; }
+  .login-main { place-items: start center; padding: 32px 16px; }
 }
