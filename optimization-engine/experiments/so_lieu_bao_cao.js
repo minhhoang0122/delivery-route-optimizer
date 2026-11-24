@@ -136,7 +136,7 @@ check('Evaluation của Iterated Local Search', '3.000.000', n0(ils[0].cap), 'k6
 check('Gấp số evaluation của đề tài', 'khoảng 840', n0(ils[0].cap / base.evaluations), 'cap / regret_rs.evaluations');
 check('Iterated Local Search, xe cuối về (3 seed)', '17:13', [...new Set(ils.map(e => clock(e.finish)))].join(', '), 'k60.reference[ils_*].finish');
 check('Sớm hơn đề tài (phút)', '3,6', mins(base.finish - ilsBest.finish), 'regret_rs − ils');
-check('Sớm hơn đề tài (% thời gian tới lúc về kho)', '4,7%', pct((base.finish - ilsBest.finish) / (base.finish - H)), 'regret_rs, ils');
+check('Đề tài kém Iterated Local Search (% thời gian tới lúc về kho của ILS)', '5,0%', pct((base.finish - ilsBest.finish) / (ilsBest.finish - H)), 'regret_rs, ils');
 check('Giảm tổng thời gian chạy', '6,5%–7,4%', range(ils.map(e => 1 - e.travel / base.travel), pct), 'ils.travel / regret_rs.travel');
 check('Thời gian một lần Iterated Local Search (giây)', '11–12', range(ils.map(e => e.ms / 1000), n0), 'k60.reference[ils_*].ms', 'ms');
 
