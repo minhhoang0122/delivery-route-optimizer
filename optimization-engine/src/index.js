@@ -655,12 +655,17 @@ function groupOrders(P, { enabled = true, forced = null } = {}) {
     orders: sorted.map(g => {
       const first = P.orders[g.members[0]];
       if (g.members.length === 1) return first;
+      // Các đơn trong nhóm giao liền nhau nên đơn cuối bắt đầu giao sau khi dừng xe và giao xong các đơn trước.
+      // Giờ muộn nhất của nhóm (so với giờ xe tới) lùi lại đúng khoảng đó để mọi đơn bắt đầu giao trong khung giờ.
+      const na = notAfterOf(P, g.members[0]);
+      const ahead = stopOf(P) + sumOf(g.members.slice(0, -1), o => serviceOf(P, o));
       return {
         ...first,
         weightKg: kgOf(P, g.members),
         parcels: piecesOf(P, g.members),
         vehicleTypes: typesOf(P, g.members),
         serviceSeconds: sumOf(g.members, o => serviceOf(P, o)),
+        notAfterSeconds: na == null ? null : na - ahead,
       };
     }),
   };

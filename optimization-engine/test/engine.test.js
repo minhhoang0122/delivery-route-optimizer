@@ -588,6 +588,23 @@ test('Khung giờ: đơn có giờ muộn nhất được giao kịp, không k�
   assert.equal(wait.routes[0].arrivalSeconds[0], 500);
 });
 
+test('Khung giờ ở điểm nhiều đơn: đơn giao cuối trong lần dừng cũng bắt đầu giao trước giờ muộn nhất', () => {
+  const travel = (p, a, b) => (a === b ? 0 : 100);
+  const base = {
+    depot: 'K', travel, stopSeconds: 90, serviceSeconds: 90,
+    vehicles: [{ id: 1, type: 'm', profile: 'x', capacityKg: 100 }],
+  };
+  const order = (id, w = {}) => ({ id, code: `B${id}`, point: 'B', weightKg: 1, vehicleTypes: ['m'], ...w });
+  // Xe tới B ở giây 100; ba đơn bắt đầu giao ở giây 100, 280 và 370
+  const ok = plan({ ...base, orders: [1, 2, 3].map(id => order(id, { notAfterSeconds: 370 })) });
+  assert.equal(ok.unassigned.length, 0);
+  assert.deepEqual(ok.routes[0].arrivalSeconds, [100, 280, 370]);
+  // Giờ muộn nhất 300: xe tới kịp nhưng đơn thứ ba bắt đầu giao lúc 370, nên nhóm không xếp được
+  const late = plan({ ...base, orders: [1, 2, 3].map(id => order(id, { notAfterSeconds: 300 })) });
+  assert.equal(late.routes[0].orderIds.length, 0);
+  assert.ok(late.unassigned.every(u => u.reason === 'Không kịp khung giờ khách hẹn'));
+});
+
 test('Khung giờ kịch bản 60 đơn: mọi đơn đã xếp giao trong khung giờ, Local Search không làm trễ', () => {
   const P = problem60w();
   assert.equal(P.orders.filter(o => o.notAfterSeconds != null).length, 21);
