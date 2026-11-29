@@ -1,0 +1,4842 @@
+{
+ "chay_luc": "2026-11-29T08:02:54.918Z",
+ "chinh": [
+  {
+   "id": "chinh",
+   "engineTd": {
+    "ve": "17:17",
+    "phut": 77.1127703200839,
+    "tongPhut": 299.97675502375256,
+    "tre": 0,
+    "chuaXep": 0
+   },
+   "engineStatic": {
+    "ve": "17:20",
+    "phut": 80.73694067427326,
+    "tongPhut": 304.0855039733913,
+    "tre": 0,
+    "chuaXep": 0
+   },
+   "ortools": {
+    "2s": {
+     "ve": "17:14",
+     "phut": 74.74582467034706,
+     "tongPhut": 297.4163248252052,
+     "tre": 0,
+     "chuaXep": 0,
+     "veSauCa": 0,
+     "ms": 2000.2504000003682
+    },
+    "10s": {
+     "ve": "17:14",
+     "phut": 74.74582467034706,
+     "tongPhut": 297.4163248252052,
+     "tre": 0,
+     "chuaXep": 0,
+     "veSauCa": 0,
+     "ms": 10000.437499998952
+    }
+   }
+  },
+  {
+   "id": "chinh_khung_gio",
+   "engineTd": {
+    "ve": "17:36",
+    "phut": 96.84635740740741,
+    "tongPhut": 327.6951117179781,
+    "tre": 0,
+    "chuaXep": 0
+   },
+   "engineStatic": {
+    "ve": "17:45",
+    "phut": 105.14836652647827,
+    "tongPhut": 323.76915748854117,
+    "tre": 0,
+    "chuaXep": 0
+   },
+   "ortools": {
+    "2s": {
+     "ve": "17:49",
+     "phut": 109.53950512795055,
+     "tongPhut": 359.5725634789026,
+     "tre": 0,
+     "chuaXep": 0,
+     "veSauCa": 0,
+     "ms": 2000.0490999955218
+    },
+    "10s": {
+     "ve": "17:44",
+     "phut": 104.04207550714285,
+     "tongPhut": 325.86318306827087,
+     "tre": 0,
+     "chuaXep": 0,
+     "veSauCa": 0,
+     "ms": 10000.19279999833
+    }
+   }
+  }
+ ],
+ "theoNgay": [
+  {
+   "ngay": "20261026",
+   "nhan": "Thứ Hai",
+   "bo": 30,
+   "engineStaticSoOrtools": {
+    "2s": {
+     "tbPhut": 1.51903480524329,
+     "ortoolsTotHon": 19,
+     "deTaiTotHon": 4,
+     "tbPhanTram": 2.106588598795645,
+     "ortoolsChuaXep": 0,
+     "ortoolsVeSauCa": 0,
+     "ortoolsTreKhung": 0,
+     "ortoolsMs": 2000.531956666964
+    },
+    "10s": {
+     "tbPhut": 2.0886962793624564,
+     "ortoolsTotHon": 20,
+     "deTaiTotHon": 3,
+     "tbPhanTram": 2.8782297429345998,
+     "ortoolsChuaXep": 0,
+     "ortoolsVeSauCa": 0,
+     "ortoolsTreKhung": 0,
+     "ortoolsMs": 10000.417356664548
+    }
+   },
+   "engineTdSoOrtools": {
+    "2s": {
+     "tbPhut": 1.279477453675443,
+     "ortoolsTotHon": 20,
+     "deTaiTotHon": 6
+    },
+    "10s": {
+     "tbPhut": 1.8491389277946089,
+     "ortoolsTotHon": 20,
+     "deTaiTotHon": 6
+    }
+   },
+   "ortoolsSoIls": {
+    "2s": {
+     "tbPhut": 2.6101279789177187
+    },
+    "10s": {
+     "tbPhut": 2.040466504798553
+    }
+   },
+   "engineChuaXep": {
+    "td": 0,
+    "static": 0
+   },
+   "engineVeSauCa": {
+    "td": 0,
+    "static": 0
+   },
+   "engineMs": {
+    "td": 15.962703333333327,
+    "static": 10.479813333333322
+   }
+  },
+  {
+   "ngay": "20261112",
+   "nhan": "Thứ Năm",
+   "bo": 30,
+   "engineStaticSoOrtools": {
+    "2s": {
+     "tbPhut": 0.6496748969704961,
+     "ortoolsTotHon": 16,
+     "deTaiTotHon": 9,
+     "tbPhanTram": 1.1827886677482695,
+     "ortoolsChuaXep": 0,
+     "ortoolsVeSauCa": 0,
+     "ortoolsTreKhung": 0,
+     "ortoolsMs": 2000.4287166676174
+    },
+    "10s": {
+     "tbPhut": 1.3941512119584307,
+     "ortoolsTotHon": 19,
+     "deTaiTotHon": 4,
+     "tbPhanTram": 2.074911107009645,
+     "ortoolsChuaXep": 0,
+     "ortoolsVeSauCa": 0,
+     "ortoolsTreKhung": 0,
+     "ortoolsMs": 10000.473219999307
+    }
+   },
+   "engineTdSoOrtools": {
+    "2s": {
+     "tbPhut": 0.3652390450694173,
+     "ortoolsTotHon": 16,
+     "deTaiTotHon": 11
+    },
+    "10s": {
+     "tbPhut": 1.1097153600573517,
+     "ortoolsTotHon": 17,
+     "deTaiTotHon": 8
+    }
+   },
+   "ortoolsSoIls": {
+    "2s": {
+     "tbPhut": 3.3146239175354477
+    },
+    "10s": {
+     "tbPhut": 2.5701476025475127
+    }
+   },
+   "engineChuaXep": {
+    "td": 0,
+    "static": 0
+   },
+   "engineVeSauCa": {
+    "td": 0,
+    "static": 0
+   },
+   "engineMs": {
+    "td": 13.82453999999998,
+    "static": 9.813886666666674
+   }
+  },
+  {
+   "ngay": "20261114",
+   "nhan": "Thứ Bảy",
+   "bo": 30,
+   "engineStaticSoOrtools": {
+    "2s": {
+     "tbPhut": 0.46705711258865973,
+     "ortoolsTotHon": 12,
+     "deTaiTotHon": 8,
+     "tbPhanTram": 0.8756358653504835,
+     "ortoolsChuaXep": 0,
+     "ortoolsVeSauCa": 0,
+     "ortoolsTreKhung": 0,
+     "ortoolsMs": 2000.5161599998246
+    },
+    "10s": {
+     "tbPhut": 1.9978859829682916,
+     "ortoolsTotHon": 17,
+     "deTaiTotHon": 4,
+     "tbPhanTram": 2.807734581656831,
+     "ortoolsChuaXep": 0,
+     "ortoolsVeSauCa": 0,
+     "ortoolsTreKhung": 0,
+     "ortoolsMs": 10000.726256667986
+    }
+   },
+   "engineTdSoOrtools": {
+    "2s": {
+     "tbPhut": 0.008681660421478273,
+     "ortoolsTotHon": 17,
+     "deTaiTotHon": 9
+    },
+    "10s": {
+     "tbPhut": 1.5395105308011099,
+     "ortoolsTotHon": 17,
+     "deTaiTotHon": 8
+    }
+   },
+   "ortoolsSoIls": {
+    "2s": {
+     "tbPhut": 3.512798098022197
+    },
+    "10s": {
+     "tbPhut": 1.9819692276425647
+    }
+   },
+   "engineChuaXep": {
+    "td": 0,
+    "static": 0
+   },
+   "engineVeSauCa": {
+    "td": 0,
+    "static": 0
+   },
+   "engineMs": {
+    "td": 12.39866666666666,
+    "static": 9.166393333333334
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "chinh",
+   "ngay": "20261026",
+   "seed": 0,
+   "engineTd": {
+    "finish": 62226.766219205034,
+    "total": 17998.605301425152,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 36.215900000000005
+   },
+   "engineStatic": {
+    "finish": 62444.216440456396,
+    "total": 18245.13023840348,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 24.389300000000006
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62084.749480220824,
+     "total": 17844.979489512312,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.2504000003682,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62084.749480220824,
+     "total": 17844.979489512312,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.437499998952,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "id": "chinh_khung_gio",
+   "ngay": "20261026",
+   "seed": 0,
+   "engineTd": {
+    "finish": 63410.781444444445,
+    "total": 19661.706703078686,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 40.711100000000016
+   },
+   "engineStatic": {
+    "finish": 63908.9019915887,
+    "total": 19426.14944931247,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 44.50140000000002
+   },
+   "ortools": {
+    "2s": {
+     "finish": 64172.37030767703,
+     "total": 21574.35380873416,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.0490999955218,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63842.52453042857,
+     "total": 19551.790984096253,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.19279999833,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "id": "20261026_1",
+   "ngay": "20261026",
+   "seed": 1,
+   "engineTd": {
+    "finish": 61894.31289524862,
+    "total": 16989.74846465724,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 25.744100000000003
+   },
+   "engineStatic": {
+    "finish": 61981.47923487413,
+    "total": 16002.404660558932,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.673899999999975
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61675.24545555657,
+     "total": 15705.890262174638,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.462099997094,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61714.740490903816,
+     "total": 16023.16784399924,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.164199998835,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61668.01652987119,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2331.7648000000004
+   }
+  },
+  {
+   "id": "20261026_2",
+   "ngay": "20261026",
+   "seed": 2,
+   "engineTd": {
+    "finish": 62338.957681213134,
+    "total": 16744.070687592422,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 30.624300000000005
+   },
+   "engineStatic": {
+    "finish": 62338.957681213134,
+    "total": 16744.070687592422,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 21.034400000000005
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62172.451025149756,
+     "total": 17766.301236103405,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.1248999906238,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61999.21401116872,
+     "total": 16910.636310006543,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.19720000273,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61878.18739518314,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2323.5386999999996
+   }
+  },
+  {
+   "id": "20261026_3",
+   "ngay": "20261026",
+   "seed": 3,
+   "engineTd": {
+    "finish": 62075.25873325648,
+    "total": 17002.170644036298,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 22.127300000000048
+   },
+   "engineStatic": {
+    "finish": 62326.77913175555,
+    "total": 16473.398404573112,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.067600000000027
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61805.805817786466,
+     "total": 16163.763586605128,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.0428999919677,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61805.805817786466,
+     "total": 16163.763586605128,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.139499999932,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61772.41451945479,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2298.2461999999996
+   }
+  },
+  {
+   "id": "20261026_4",
+   "ngay": "20261026",
+   "seed": 4,
+   "engineTd": {
+    "finish": 63082.16069382057,
+    "total": 17980.80429658496,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 17.83159999999998
+   },
+   "engineStatic": {
+    "finish": 63152.72318803736,
+    "total": 18253.374270534383,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.918800000000033
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62846.82080035791,
+     "total": 17457.35095093697,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.8816000006627,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62846.82080035791,
+     "total": 17457.35095093697,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.254300000961,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62730.69249482307,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2197.820200000001
+   }
+  },
+  {
+   "id": "20261026_5",
+   "ngay": "20261026",
+   "seed": 5,
+   "engineTd": {
+    "finish": 62025.32755076433,
+    "total": 16913.375070290276,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 29.6404
+   },
+   "engineStatic": {
+    "finish": 61990.590688024524,
+    "total": 16840.98478740472,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 16.792599999999993
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61858.73981376224,
+     "total": 16689.025440280057,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.290900003165,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61831.37273840105,
+     "total": 16567.868213160138,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.355799988029,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61723.14285965485,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2467.3356000000003
+   }
+  },
+  {
+   "id": "20261026_6",
+   "ngay": "20261026",
+   "seed": 6,
+   "engineTd": {
+    "finish": 62304.63083841564,
+    "total": 17958.836756226585,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 21.602900000000034
+   },
+   "engineStatic": {
+    "finish": 62304.63083841564,
+    "total": 17827.244876098142,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 17.856899999999996
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62304.63083841564,
+     "total": 17532.358005094502,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.898200010648,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62304.63083841564,
+     "total": 17422.41658546344,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.888999998802,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62304.63083841564,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2433.3696
+   }
+  },
+  {
+   "id": "20261026_7",
+   "ngay": "20261026",
+   "seed": 7,
+   "engineTd": {
+    "finish": 62113.671884193835,
+    "total": 17732.274847572888,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 20.68259999999998
+   },
+   "engineStatic": {
+    "finish": 62043.55765370187,
+    "total": 17668.689320753256,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.500800000000027
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61997.4418923777,
+     "total": 17016.195111577144,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.893800006248,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61945.56328192664,
+     "total": 16946.396067618516,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.878799993894,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61893.995502277845,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2176.243199999999
+   }
+  },
+  {
+   "id": "20261026_8",
+   "ngay": "20261026",
+   "seed": 8,
+   "engineTd": {
+    "finish": 63148.820742129625,
+    "total": 18899.14312188104,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.310499999999934
+   },
+   "engineStatic": {
+    "finish": 63148.820742129625,
+    "total": 18879.297812449942,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.795499999999947
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63337.52601659623,
+     "total": 18467.09522877945,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2004.4854000007035,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63337.52601659623,
+     "total": 18300.979353059774,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.027200003387,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62952.450078693655,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2375.8161
+   }
+  },
+  {
+   "id": "20261026_9",
+   "ngay": "20261026",
+   "seed": 9,
+   "engineTd": {
+    "finish": 61770.6988959297,
+    "total": 16268.342607804043,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 10.8433
+   },
+   "engineStatic": {
+    "finish": 61719.50585074741,
+    "total": 16096.897725669915,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.379800000000046
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61559.062522396394,
+     "total": 15622.683670484614,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.9747000110801,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61559.062522396394,
+     "total": 15622.683670484614,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.063699990278,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61402.71591008348,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2589.8137000000024
+   }
+  },
+  {
+   "id": "20261026_10",
+   "ngay": "20261026",
+   "seed": 10,
+   "engineTd": {
+    "finish": 61569.22366737074,
+    "total": 15287.920434597152,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 16.846400000000017
+   },
+   "engineStatic": {
+    "finish": 61631.3855186755,
+    "total": 16028.302497883466,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.470199999999977
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61619.882920927565,
+     "total": 15807.750764212607,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.1477999903727,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61573.078824367934,
+     "total": 15516.206818157596,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.902899988228,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61486.807030031116,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2425.0240999999987
+   }
+  },
+  {
+   "id": "20261026_11",
+   "ngay": "20261026",
+   "seed": 11,
+   "engineTd": {
+    "finish": 62978.619438920236,
+    "total": 17338.931887455074,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 18.953300000000013
+   },
+   "engineStatic": {
+    "finish": 62554.143788403286,
+    "total": 17902.14157102506,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.380300000000034
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62554.143788403286,
+     "total": 17606.61828419064,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.4195000074105,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62554.143788403286,
+     "total": 17463.379136761992,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.068299996201,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62554.143788403286,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2216.1758999999984
+   }
+  },
+  {
+   "id": "20261026_12",
+   "ngay": "20261026",
+   "seed": 12,
+   "engineTd": {
+    "finish": 62001.72537520976,
+    "total": 17369.38935137784,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 16.78480000000002
+   },
+   "engineStatic": {
+    "finish": 62674.50388260457,
+    "total": 17761.797900412697,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 20.459299999999985
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62647.43006122633,
+     "total": 17261.77250696437,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.931900005322,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62611.41123158132,
+     "total": 17142.013758878893,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.972100005834,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61784.00647500888,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2400.0709000000024
+   }
+  },
+  {
+   "id": "20261026_13",
+   "ngay": "20261026",
+   "seed": 13,
+   "engineTd": {
+    "finish": 62406.81817946228,
+    "total": 16784.018995905004,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.8899000000000115
+   },
+   "engineStatic": {
+    "finish": 62301.871909051784,
+    "total": 16794.64823287702,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.014999999999986
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62499.89731890144,
+     "total": 16605.531029491634,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.0646999978926,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62499.89731890144,
+     "total": 16605.531029491634,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.758000005386,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62036.70655313939,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2195.3312000000005
+   }
+  },
+  {
+   "id": "20261026_14",
+   "ngay": "20261026",
+   "seed": 14,
+   "engineTd": {
+    "finish": 62338.026132226165,
+    "total": 16961.85928554226,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.9506000000000085
+   },
+   "engineStatic": {
+    "finish": 62323.60142252413,
+    "total": 17415.63935176869,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.3396999999999935
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62167.61281275018,
+     "total": 16839.737228817125,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.892899999395,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62123.16970093354,
+     "total": 16609.849534765264,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.89469999855,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61850.11127229673,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2020.6339999999982
+   }
+  },
+  {
+   "id": "20261026_15",
+   "ngay": "20261026",
+   "seed": 15,
+   "engineTd": {
+    "finish": 62191.21976591578,
+    "total": 17656.765867246322,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 10.045399999999972
+   },
+   "engineStatic": {
+    "finish": 62191.21976591578,
+    "total": 17435.910526989857,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.994199999999978
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62191.21976591578,
+     "total": 16863.313600298774,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.9183999898378,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62191.21976591578,
+     "total": 16863.313600298774,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.302899992676,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62191.21976591578,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2062.6342000000004
+   }
+  },
+  {
+   "id": "20261026_16",
+   "ngay": "20261026",
+   "seed": 16,
+   "engineTd": {
+    "finish": 62559.462922020284,
+    "total": 17346.467669082573,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.659199999999942
+   },
+   "engineStatic": {
+    "finish": 62401.42546983506,
+    "total": 17241.670471119905,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 10.197199999999953
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62251.8554965282,
+     "total": 17910.077266505003,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.5134999955771,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62116.618730413604,
+     "total": 16780.999996189174,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.548199997866,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62113.65818950045,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2147.856599999999
+   }
+  },
+  {
+   "id": "20261026_17",
+   "ngay": "20261026",
+   "seed": 17,
+   "engineTd": {
+    "finish": 62187.0921231299,
+    "total": 17385.423028823658,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 27.619399999999928
+   },
+   "engineStatic": {
+    "finish": 62397.73254667522,
+    "total": 17721.37908696624,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.369000000000028
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62087.97678535545,
+     "total": 17397.88501995543,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2006.194300003699,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62087.97678535545,
+     "total": 17397.88501995543,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.906899997266,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62087.97678535545,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2463.814299999998
+   }
+  },
+  {
+   "id": "20261026_18",
+   "ngay": "20261026",
+   "seed": 18,
+   "engineTd": {
+    "finish": 61450.661927484354,
+    "total": 15182.52847474446,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.295299999999997
+   },
+   "engineStatic": {
+    "finish": 61613.302618737616,
+    "total": 15754.891075092615,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.2871000000000095
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61613.302618737616,
+     "total": 15251.394554026265,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.318700011121,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61535.64058007643,
+     "total": 15027.49576194358,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.301099993521,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61410.02514307034,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2358.1644000000015
+   }
+  },
+  {
+   "id": "20261026_19",
+   "ngay": "20261026",
+   "seed": 19,
+   "engineTd": {
+    "finish": 62842.247824100814,
+    "total": 18455.244533354788,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 21.451599999999985
+   },
+   "engineStatic": {
+    "finish": 62842.247824100814,
+    "total": 17923.960974987946,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 17.093700000000013
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62842.247824100814,
+     "total": 17537.8104403127,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.4546999989543,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62842.247824100814,
+     "total": 17537.8104403127,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.95689999964,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62842.247824100814,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2230.626900000003
+   }
+  },
+  {
+   "id": "20261026_20",
+   "ngay": "20261026",
+   "seed": 20,
+   "engineTd": {
+    "finish": 61943.43810938301,
+    "total": 16624.461267668878,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.207400000000007
+   },
+   "engineStatic": {
+    "finish": 61918.96813373906,
+    "total": 16964.39611233487,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.609899999999925
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61763.56602679183,
+     "total": 15605.777351886834,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.333200005116,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61683.58803351571,
+     "total": 15525.799358610719,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.862200002302,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61683.58803351571,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2229.065999999999
+   }
+  },
+  {
+   "id": "20261026_21",
+   "ngay": "20261026",
+   "seed": 21,
+   "engineTd": {
+    "finish": 61901.20397565521,
+    "total": 16642.49271715278,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.112999999999943
+   },
+   "engineStatic": {
+    "finish": 61940.00814056543,
+    "total": 16565.939922410274,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.2128999999999905
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61842.85561515277,
+     "total": 16354.21966024628,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.9959999986459,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62055.70998371495,
+     "total": 16364.774461654844,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.986099996022,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61700.67164095397,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2373.3257000000012
+   }
+  },
+  {
+   "id": "20261026_22",
+   "ngay": "20261026",
+   "seed": 22,
+   "engineTd": {
+    "finish": 61762.33455928686,
+    "total": 15883.589445856574,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.20939999999996
+   },
+   "engineStatic": {
+    "finish": 61695.84151334656,
+    "total": 16018.011615305055,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 1.8578999999999724
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61691.639809110195,
+     "total": 15908.715336090798,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.3034999972442,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61687.306952675215,
+     "total": 15809.927197399717,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.63810000231,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61617.820126725324,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2307.4536000000007
+   }
+  },
+  {
+   "id": "20261026_23",
+   "ngay": "20261026",
+   "seed": 23,
+   "engineTd": {
+    "finish": 63774.469059657,
+    "total": 18395.88010934114,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.51380000000006
+   },
+   "engineStatic": {
+    "finish": 63781.53358685783,
+    "total": 18844.892033518256,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 1.8823999999999614
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63358.53358685783,
+     "total": 18423.764682633897,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.37060000957,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63358.53358685783,
+     "total": 17967.523721848782,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.95770000189,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 63358.53358685783,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2166.7333
+   }
+  },
+  {
+   "id": "20261026_24",
+   "ngay": "20261026",
+   "seed": 24,
+   "engineTd": {
+    "finish": 62695.78053600866,
+    "total": 17615.48295860672,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 13.033900000000017
+   },
+   "engineStatic": {
+    "finish": 62349.18637903572,
+    "total": 17439.377315865357,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.435100000000034
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62691.486834675896,
+     "total": 16948.813101287633,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2001.0683000000427,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62349.18637903572,
+     "total": 17188.722546781188,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.3943000047,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62349.18637903572,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2199.1570999999967
+   }
+  },
+  {
+   "id": "20261026_25",
+   "ngay": "20261026",
+   "seed": 25,
+   "engineTd": {
+    "finish": 62177.561688998394,
+    "total": 17420.39833038648,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 19.483099999999922
+   },
+   "engineStatic": {
+    "finish": 62177.561688998394,
+    "total": 17420.39833038648,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 25.05499999999995
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62177.561688998394,
+     "total": 17530.12621270268,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2001.5419999981532,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62177.561688998394,
+     "total": 17204.020278068056,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.704099991708,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62177.561688998394,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2180.7202999999936
+   }
+  },
+  {
+   "id": "20261026_26",
+   "ngay": "20261026",
+   "seed": 26,
+   "engineTd": {
+    "finish": 61623.57652067683,
+    "total": 15778.447935724755,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.008000000000038
+   },
+   "engineStatic": {
+    "finish": 61575.61594215831,
+    "total": 15545.621609863905,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 2.9266000000000076
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61509.3050557912,
+     "total": 15576.270886788188,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.8033000010764,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61509.3050557912,
+     "total": 15545.300679416076,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.065500003984,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61363.3775737977,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2466.4481000000014
+   }
+  },
+  {
+   "id": "20261026_27",
+   "ngay": "20261026",
+   "seed": 27,
+   "engineTd": {
+    "finish": 62020.4431301764,
+    "total": 16975.474036614258,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 26.426799999999957
+   },
+   "engineStatic": {
+    "finish": 62091.147036759874,
+    "total": 17319.606514641295,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 24.588999999999942
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61881.44352358974,
+     "total": 16314.480948483491,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.631799994153,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61776.4557858929,
+     "total": 16066.43000914815,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.031999996281,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61660.152518174174,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2443.2516000000032
+   }
+  },
+  {
+   "id": "20261026_28",
+   "ngay": "20261026",
+   "seed": 28,
+   "engineTd": {
+    "finish": 61804.35765748151,
+    "total": 15843.782095552786,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.4375
+   },
+   "engineStatic": {
+    "finish": 61976.05478840563,
+    "total": 15940.132482658031,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.2224999999998545
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61727.20139576801,
+     "total": 15988.74949364346,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.0379999983124,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61754.1229575228,
+     "total": 16152.535892005639,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.029299990274,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61593.26266267379,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2534.7755999999936
+   }
+  },
+  {
+   "id": "20261026_29",
+   "ngay": "20261026",
+   "seed": 29,
+   "engineTd": {
+    "finish": 62268.10528567335,
+    "total": 17980.20380314371,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 25.31190000000015
+   },
+   "engineStatic": {
+    "finish": 62266.18075092027,
+    "total": 17754.439025757834,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.335600000000113
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62266.18075092027,
+     "total": 17355.65495443556,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.2311999996891,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62266.18075092027,
+     "total": 16990.597938882463,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10002.564299997175,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62238.116744855426,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2604.570900000006
+   }
+  },
+  {
+   "id": "20261026_30",
+   "ngay": "20261026",
+   "seed": 30,
+   "engineTd": {
+    "finish": 61921.61235932436,
+    "total": 16556.546374033685,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.233399999999847
+   },
+   "engineStatic": {
+    "finish": 61892.44566974586,
+    "total": 16612.42683235647,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.641499999999951
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61925.69287361632,
+     "total": 17050.535802501843,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.7298999951454,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61745.277840176066,
+     "total": 16075.01977191509,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.705399997765,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61745.11046359819,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2237.9794999999867
+   }
+  },
+  {
+   "id": "20261112_1",
+   "ngay": "20261112",
+   "seed": 1,
+   "engineTd": {
+    "finish": 61756.93014973217,
+    "total": 16294.439659675329,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 15.104399999999941
+   },
+   "engineStatic": {
+    "finish": 61757.15253732869,
+    "total": 15685.214959461307,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 10.260899999999992
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61711.77374450021,
+     "total": 16222.674520225046,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.244399998337,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61711.77374450021,
+     "total": 16222.674520225046,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.819900000351,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61654.08479508349,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2350.520900000003
+   }
+  },
+  {
+   "id": "20261112_2",
+   "ngay": "20261112",
+   "seed": 2,
+   "engineTd": {
+    "finish": 62265.66616486137,
+    "total": 16922.206100756193,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.040299999999888
+   },
+   "engineStatic": {
+    "finish": 62265.66616486137,
+    "total": 16922.206100756193,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.599899999999934
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62212.38596685194,
+     "total": 17700.17001535443,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.6364999969956,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62157.73754471315,
+     "total": 17669.58868984659,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.494800002547,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61855.02684010384,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2315.234899999996
+   }
+  },
+  {
+   "id": "20261112_3",
+   "ngay": "20261112",
+   "seed": 3,
+   "engineTd": {
+    "finish": 61824.1770366311,
+    "total": 16443.690079641696,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.935199999999895
+   },
+   "engineStatic": {
+    "finish": 62013.73719005473,
+    "total": 16866.164371424362,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.285200000000032
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61815.56179027113,
+     "total": 16455.362812642146,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.1031000138028,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61815.56179027113,
+     "total": 16455.362812642146,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.667800002499,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61643.460915594864,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2257.188399999999
+   }
+  },
+  {
+   "id": "20261112_4",
+   "ngay": "20261112",
+   "seed": 4,
+   "engineTd": {
+    "finish": 63088.466531987884,
+    "total": 17876.29424689307,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 23.32080000000019
+   },
+   "engineStatic": {
+    "finish": 62906.085540025575,
+    "total": 18633.783295862086,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 13.554900000000089
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62922.30716700862,
+     "total": 18283.539705438285,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.1321000017924,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62732.10636622834,
+     "total": 18157.464935698838,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.919399997452,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62732.10636622834,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2208.707899999994
+   }
+  },
+  {
+   "id": "20261112_5",
+   "ngay": "20261112",
+   "seed": 5,
+   "engineTd": {
+    "finish": 62275.34755676435,
+    "total": 17370.4895317318,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.861499999999978
+   },
+   "engineStatic": {
+    "finish": 61938.40427377617,
+    "total": 16743.86417252366,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 16.744500000000016
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61825.46735389046,
+     "total": 16569.390122784593,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.7506999934558,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61825.46735389046,
+     "total": 16569.390122784593,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.701899989508,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61736.21287459087,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2378.6946000000025
+   }
+  },
+  {
+   "id": "20261112_6",
+   "ngay": "20261112",
+   "seed": 6,
+   "engineTd": {
+    "finish": 62707.44066187414,
+    "total": 17846.12699264798,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.242599999999811
+   },
+   "engineStatic": {
+    "finish": 62308.36200883059,
+    "total": 18131.08216513011,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.606099999999969
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62308.36200883059,
+     "total": 17842.82965691499,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.0770000042394,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62308.36200883059,
+     "total": 17560.24795738041,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.935200001346,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62308.36200883059,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2486.6157999999996
+   }
+  },
+  {
+   "id": "20261112_7",
+   "ngay": "20261112",
+   "seed": 7,
+   "engineTd": {
+    "finish": 62385.89892138804,
+    "total": 17631.8224037764,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.0663999999999305
+   },
+   "engineStatic": {
+    "finish": 61996.901666804886,
+    "total": 17166.161839183384,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 14.405299999999897
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62209.96964326737,
+     "total": 17001.730546216902,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.7240999984788,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62209.96964326737,
+     "total": 16670.72295531469,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.511299993377,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61968.14849106964,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2142.7091000000073
+   }
+  },
+  {
+   "id": "20261112_8",
+   "ngay": "20261112",
+   "seed": 8,
+   "engineTd": {
+    "finish": 63095.11401722845,
+    "total": 18317.51688792112,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.979399999999941
+   },
+   "engineStatic": {
+    "finish": 63155.0460740749,
+    "total": 18693.937871795708,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.34030000000007
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63342.65583547716,
+     "total": 18247.274620693344,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.2374000032432,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63342.65583547716,
+     "total": 18247.274620693344,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.902700001257,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62958.14437234899,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2350.9977999999974
+   }
+  },
+  {
+   "id": "20261112_9",
+   "ngay": "20261112",
+   "seed": 9,
+   "engineTd": {
+    "finish": 61560.61415365669,
+    "total": 15656.935316027906,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 10.522699999999986
+   },
+   "engineStatic": {
+    "finish": 61707.47388012272,
+    "total": 16049.144136620162,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 24.462999999999965
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61637.44418297387,
+     "total": 15876.333787514195,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.665100000333,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61570.94562183995,
+     "total": 15424.965931971441,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.68129999272,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61452.44056578642,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2602.1754999999976
+   }
+  },
+  {
+   "id": "20261112_10",
+   "ngay": "20261112",
+   "seed": 10,
+   "engineTd": {
+    "finish": 61643.47894751482,
+    "total": 15863.856980883174,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 25.902199999999993
+   },
+   "engineStatic": {
+    "finish": 62601.70710030205,
+    "total": 16596.59269624464,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.125400000000127
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61579.84548571383,
+     "total": 15681.208634208764,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.999799998477,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61579.84548571383,
+     "total": 15681.208634208764,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.899699996808,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61593.688792439265,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2386.030899999998
+   }
+  },
+  {
+   "id": "20261112_11",
+   "ngay": "20261112",
+   "seed": 11,
+   "engineTd": {
+    "finish": 62564.36408947047,
+    "total": 17732.35275317613,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.684200000000146
+   },
+   "engineStatic": {
+    "finish": 62564.36408947047,
+    "total": 17838.12440475337,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.841200000000072
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62564.36408947047,
+     "total": 17615.239823025244,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.8093999931589,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62564.36408947047,
+     "total": 17446.012578925103,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.596299985773,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62564.36408947047,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2175.2639999999956
+   }
+  },
+  {
+   "id": "20261112_12",
+   "ngay": "20261112",
+   "seed": 12,
+   "engineTd": {
+    "finish": 62292.55209790318,
+    "total": 17172.268790971953,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.338500000000067
+   },
+   "engineStatic": {
+    "finish": 62598.67081216232,
+    "total": 17525.545388031336,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 3.544700000000148
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61981.51348568091,
+     "total": 16898.27309790675,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.9716000020271,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62884.81453191343,
+     "total": 17875.3771945876,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.811799996882,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61882.1333958048,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2354.871699999989
+   }
+  },
+  {
+   "id": "20261112_13",
+   "ngay": "20261112",
+   "seed": 13,
+   "engineTd": {
+    "finish": 62396.573541601436,
+    "total": 16782.905299922284,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.637900000000172
+   },
+   "engineStatic": {
+    "finish": 62613.00400882035,
+    "total": 16723.17755299151,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 2.8514000000000124
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63048.71993782708,
+     "total": 15694.158656097476,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6830000056652,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62513.14958477887,
+     "total": 16427.97590454796,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.807100000908,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62031.12269587204,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2253.5552000000025
+   }
+  },
+  {
+   "id": "20261112_14",
+   "ngay": "20261112",
+   "seed": 14,
+   "engineTd": {
+    "finish": 62319.61735868013,
+    "total": 17044.656735814024,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.27539999999999
+   },
+   "engineStatic": {
+    "finish": 62306.52019781442,
+    "total": 17151.931283439895,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 14.328100000000177
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62116.0706508191,
+     "total": 16599.612651458512,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.8579999994254,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62116.0706508191,
+     "total": 16714.83837062693,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10004.387499997392,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61844.262564830846,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 1983.2822000000015
+   }
+  },
+  {
+   "id": "20261112_15",
+   "ngay": "20261112",
+   "seed": 15,
+   "engineTd": {
+    "finish": 62219.92331109087,
+    "total": 17044.875505328986,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.920599999999922
+   },
+   "engineStatic": {
+    "finish": 62219.92331109087,
+    "total": 17111.486850096,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.710299999999961
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62232.0191731954,
+     "total": 17049.942139633036,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.4925999965053,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62219.92331109087,
+     "total": 16859.38626884854,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.546399998711,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62219.92331109087,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2071.1129999999976
+   }
+  },
+  {
+   "id": "20261112_16",
+   "ngay": "20261112",
+   "seed": 16,
+   "engineTd": {
+    "finish": 62573.82476788216,
+    "total": 17545.689491194258,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 36.697299999999814
+   },
+   "engineStatic": {
+    "finish": 62452.09902473001,
+    "total": 17224.607000443277,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 27.64689999999996
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62381.734216580684,
+     "total": 16781.273475979397,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.411000000895,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62381.734216580684,
+     "total": 16761.03947290143,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.808699998539,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62129.974731275506,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2126.7108000000007
+   }
+  },
+  {
+   "id": "20261112_17",
+   "ngay": "20261112",
+   "seed": 17,
+   "engineTd": {
+    "finish": 62389.844260040874,
+    "total": 17869.271193891233,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.418799999999919
+   },
+   "engineStatic": {
+    "finish": 62389.844260040874,
+    "total": 17869.271193891233,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 3.1342999999999392
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62080.22351376523,
+     "total": 17797.765465717966,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.075400006608,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62080.22351376523,
+     "total": 17237.60162673508,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.962300003972,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62080.22351376523,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2360.765299999999
+   }
+  },
+  {
+   "id": "20261112_18",
+   "ngay": "20261112",
+   "seed": 18,
+   "engineTd": {
+    "finish": 61569.843838274726,
+    "total": 15333.433815020071,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 10.420000000000073
+   },
+   "engineStatic": {
+    "finish": 61592.449572604324,
+    "total": 15714.541871854592,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.179999999999836
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61428.52442300091,
+     "total": 15162.021915362755,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.8980999991763,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61428.52442300091,
+     "total": 15162.021915362755,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.912400002358,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61414.90422795354,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2356.8229999999894
+   }
+  },
+  {
+   "id": "20261112_19",
+   "ngay": "20261112",
+   "seed": 19,
+   "engineTd": {
+    "finish": 62844.04860224524,
+    "total": 18006.684222589065,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.666600000000017
+   },
+   "engineStatic": {
+    "finish": 63098.39814412636,
+    "total": 18281.274205800182,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.80359999999996
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63003.27353668142,
+     "total": 18219.808052186934,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2001.479600003222,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63003.27353668142,
+     "total": 17872.3283932657,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.511899997946,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62844.04860224524,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2155.3283999999985
+   }
+  },
+  {
+   "id": "20261112_20",
+   "ngay": "20261112",
+   "seed": 20,
+   "engineTd": {
+    "finish": 61765.73448625388,
+    "total": 15931.580289827332,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.837599999999838
+   },
+   "engineStatic": {
+    "finish": 61806.664896482165,
+    "total": 15979.42367267749,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 3.797800000000052
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61781.52484608061,
+     "total": 15802.103099137326,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.485700002173,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61781.52484608061,
+     "total": 15802.103099137326,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.648300003377,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61693.00855483394,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2298.2618999999977
+   }
+  },
+  {
+   "id": "20261112_21",
+   "ngay": "20261112",
+   "seed": 21,
+   "engineTd": {
+    "finish": 61892.836878881644,
+    "total": 16812.124285309117,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.072199999999839
+   },
+   "engineStatic": {
+    "finish": 61836.43823403478,
+    "total": 16487.444655515785,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.912199999999984
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61903.173198660705,
+     "total": 16374.117881680228,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.9229999996023,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61903.173198660705,
+     "total": 16374.117881680228,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.585000001593,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61559.45731609321,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2344.5506000000023
+   }
+  },
+  {
+   "id": "20261112_22",
+   "ngay": "20261112",
+   "seed": 22,
+   "engineTd": {
+    "finish": 61762.1462369873,
+    "total": 16104.956166325173,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.283099999999877
+   },
+   "engineStatic": {
+    "finish": 61773.387267716906,
+    "total": 15801.50804700311,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 16.549099999999953
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62519.67730496588,
+     "total": 16569.15210604592,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2001.892999993288,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61674.0829997888,
+     "total": 15692.02468568975,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.857800008613,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61623.19942016435,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2243.1774000000005
+   }
+  },
+  {
+   "id": "20261112_23",
+   "ngay": "20261112",
+   "seed": 23,
+   "engineTd": {
+    "finish": 63352.481817840795,
+    "total": 18404.326230526203,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 13.496600000000171
+   },
+   "engineStatic": {
+    "finish": 63352.481817840795,
+    "total": 18353.731662875718,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.40020000000004
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63352.481817840795,
+     "total": 17947.31981082901,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6865000032121,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63352.481817840795,
+     "total": 17947.31981082901,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.78209999972,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 63352.481817840795,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2141.0372999999963
+   }
+  },
+  {
+   "id": "20261112_24",
+   "ngay": "20261112",
+   "seed": 24,
+   "engineTd": {
+    "finish": 62385.8188307559,
+    "total": 17016.734875175935,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 17.057600000000093
+   },
+   "engineStatic": {
+    "finish": 62385.8188307559,
+    "total": 17016.734875175935,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.448699999999917
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62708.15023469321,
+     "total": 16668.124813967115,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.7709000017494,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62385.8188307559,
+     "total": 16906.301016873964,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.706699993112,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62385.8188307559,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2142.708700000003
+   }
+  },
+  {
+   "id": "20261112_25",
+   "ngay": "20261112",
+   "seed": 25,
+   "engineTd": {
+    "finish": 62168.12991488749,
+    "total": 17877.137978570106,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.26929999999993
+   },
+   "engineStatic": {
+    "finish": 62168.12991488749,
+    "total": 17877.137978570106,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.614000000000033
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62168.12991488749,
+     "total": 17750.565543369266,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.4856000014115,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62168.12991488749,
+     "total": 17206.547744042604,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.504600000568,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62168.12991488749,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2179.6619999999966
+   }
+  },
+  {
+   "id": "20261112_26",
+   "ngay": "20261112",
+   "seed": 26,
+   "engineTd": {
+    "finish": 61622.48064995504,
+    "total": 15323.392865085676,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 20.498499999999922
+   },
+   "engineStatic": {
+    "finish": 61664.15146416629,
+    "total": 15737.165332708195,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.141900000000078
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61716.542432459595,
+     "total": 15886.9518870264,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.4852999991272,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61514.4022346777,
+     "total": 15461.071277577554,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.495400003274,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61373.67605929009,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2391.8078000000096
+   }
+  },
+  {
+   "id": "20261112_27",
+   "ngay": "20261112",
+   "seed": 27,
+   "engineTd": {
+    "finish": 61980.13192603633,
+    "total": 16476.649591773872,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 33.6558
+   },
+   "engineStatic": {
+    "finish": 61816.5967837335,
+    "total": 16503.68875182946,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 22.470100000000002
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61784.315526607774,
+     "total": 16039.18625700348,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.807400003192,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61784.315526607774,
+     "total": 16266.40439548334,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.89700000151,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61691.72851976027,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2474.2995999999985
+   }
+  },
+  {
+   "id": "20261112_28",
+   "ngay": "20261112",
+   "seed": 28,
+   "engineTd": {
+    "finish": 61953.87210763629,
+    "total": 16455.631741214747,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 14.504199999999855
+   },
+   "engineStatic": {
+    "finish": 61830.518306023754,
+    "total": 16525.292943725406,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.976499999999987
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61764.308477746185,
+     "total": 16292.610481585776,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6430000066757,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61764.308477746185,
+     "total": 16292.610481585776,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.683999998728,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61572.423435432305,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2528.4606000000203
+   }
+  },
+  {
+   "id": "20261112_29",
+   "ngay": "20261112",
+   "seed": 29,
+   "engineTd": {
+    "finish": 62255.148532545405,
+    "total": 17749.217522113016,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 31.886900000000196
+   },
+   "engineStatic": {
+    "finish": 62304.136300668724,
+    "total": 17012.274475411738,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.456800000000158
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62304.136300668724,
+     "total": 17541.849671150034,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.907899997197,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62304.136300668724,
+     "total": 17248.19406526986,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.641999999061,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62255.148532545405,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2566.2501000000047
+   }
+  },
+  {
+   "id": "20261112_30",
+   "ngay": "20261112",
+   "seed": 30,
+   "engineTd": {
+    "finish": 62026.87959461255,
+    "total": 16938.15334898437,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 17.139599999999973
+   },
+   "engineStatic": {
+    "finish": 62027.237845290685,
+    "total": 16938.51159966251,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.223299999999881
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61877.3004436784,
+     "total": 16926.98497730714,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.524300005054,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61863.021936569625,
+     "total": 16542.223894579576,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.515300009283,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61727.928096543365,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2123.793500000029
+   }
+  },
+  {
+   "id": "20261114_1",
+   "ngay": "20261114",
+   "seed": 1,
+   "engineTd": {
+    "finish": 61770.47635870015,
+    "total": 16290.956315223659,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.666200000000117
+   },
+   "engineStatic": {
+    "finish": 61743.403227619994,
+    "total": 15869.041154663239,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 17.697900000000118
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61660.78269201733,
+     "total": 15882.242352400688,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.0749000028009,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61660.78269201733,
+     "total": 15882.242352400688,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10004.507600009674,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61633.35578166577,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2327.7547000000195
+   }
+  },
+  {
+   "id": "20261114_2",
+   "ngay": "20261114",
+   "seed": 2,
+   "engineTd": {
+    "finish": 62058.56554392683,
+    "total": 17403.121648367138,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 24.56320000000005
+   },
+   "engineStatic": {
+    "finish": 61957.204596145566,
+    "total": 16841.564146223704,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.491999999999962
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62045.16901170324,
+     "total": 17583.224355100196,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.8181000011973,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62045.196229940935,
+     "total": 17665.014024733646,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.671300003887,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61904.58761203704,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2252.1416000000027
+   }
+  },
+  {
+   "id": "20261114_3",
+   "ngay": "20261114",
+   "seed": 3,
+   "engineTd": {
+    "finish": 61914.331524752255,
+    "total": 16914.433030633416,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.867899999999963
+   },
+   "engineStatic": {
+    "finish": 62418.075203989385,
+    "total": 17321.23360719972,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.625800000000027
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61613.606417921714,
+     "total": 15876.634769882352,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.027999994927,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61613.606417921714,
+     "total": 15876.634769882352,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.613000011072,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61580.52999015388,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2200.1157999999996
+   }
+  },
+  {
+   "id": "20261114_4",
+   "ngay": "20261114",
+   "seed": 4,
+   "engineTd": {
+    "finish": 63275.01366044677,
+    "total": 18337.79003408197,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.617600000000039
+   },
+   "engineStatic": {
+    "finish": 63275.01366044677,
+    "total": 18337.79003408197,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.203600000000051
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62845.86137861421,
+     "total": 17637.599715962177,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.570800009882,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62660.37637305021,
+     "total": 17920.435209978663,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.612100004219,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62660.37637305021,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2091.496199999994
+   }
+  },
+  {
+   "id": "20261114_5",
+   "ngay": "20261114",
+   "seed": 5,
+   "engineTd": {
+    "finish": 62267.68923131351,
+    "total": 16121.051267025381,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 24.107300000000123
+   },
+   "engineStatic": {
+    "finish": 62301.75152553355,
+    "total": 16628.515989460488,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.104299999999967
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61932.727358484655,
+     "total": 16864.10284594012,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.8855000012554,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61932.727358484655,
+     "total": 16864.10284594012,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.695900002029,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61684.35317180588,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2425.4089000000095
+   }
+  },
+  {
+   "id": "20261114_6",
+   "ngay": "20261114",
+   "seed": 6,
+   "engineTd": {
+    "finish": 62689.56381979167,
+    "total": 17752.322121580713,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 13.069000000000415
+   },
+   "engineStatic": {
+    "finish": 62289.56381979167,
+    "total": 17885.91657222926,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.667300000000068
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62289.56381979167,
+     "total": 17464.372255499555,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.7902999932412,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62292.08612721478,
+     "total": 17487.62525987887,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.502099996083,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62289.56381979167,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2435.0855999999912
+   }
+  },
+  {
+   "id": "20261114_7",
+   "ngay": "20261114",
+   "seed": 7,
+   "engineTd": {
+    "finish": 62289.60706490834,
+    "total": 17550.15901783137,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 3.7664999999997235
+   },
+   "engineStatic": {
+    "finish": 62035.503780758896,
+    "total": 16384.14854992125,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.198299999999563
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62228.255522550484,
+     "total": 16811.564603079518,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.8482999944827,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61867.65698917852,
+     "total": 16847.00939898454,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.56190000032,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61851.28020787531,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2172.699800000002
+   }
+  },
+  {
+   "id": "20261114_8",
+   "ngay": "20261114",
+   "seed": 8,
+   "engineTd": {
+    "finish": 63096.738538901845,
+    "total": 18306.54935231049,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 27.247199999999793
+   },
+   "engineStatic": {
+    "finish": 63097.52733998783,
+    "total": 18567.518862975987,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.7327000000000226
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63321.45687839547,
+     "total": 18324.100156711414,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.7133000035537,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63321.45687839547,
+     "total": 18324.100156711414,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.636099997791,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62987.450458246145,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2386.63930000001
+   }
+  },
+  {
+   "id": "20261114_9",
+   "ngay": "20261114",
+   "seed": 9,
+   "engineTd": {
+    "finish": 61593.92272338909,
+    "total": 15212.399994647298,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 13.862299999999777
+   },
+   "engineStatic": {
+    "finish": 61593.92272338909,
+    "total": 15224.931662481737,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 15.354699999999866
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61580.13759434041,
+     "total": 15850.06843152357,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6856999971205,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61580.13759434041,
+     "total": 15850.06843152357,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.866000002134,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61434.5549483053,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2553.8522999999986
+   }
+  },
+  {
+   "id": "20261114_10",
+   "ngay": "20261114",
+   "seed": 10,
+   "engineTd": {
+    "finish": 61653.01308181267,
+    "total": 15580.69171613636,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.786400000000413
+   },
+   "engineStatic": {
+    "finish": 61514.54380478608,
+    "total": 15146.4590586239,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.059999999999945
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61569.152574878135,
+     "total": 15461.703565670192,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.5478999955812,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61569.152574878135,
+     "total": 15461.703565670192,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.557999999728,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61496.05518152113,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2389.599600000016
+   }
+  },
+  {
+   "id": "20261114_11",
+   "ngay": "20261114",
+   "seed": 11,
+   "engineTd": {
+    "finish": 62574.20699136371,
+    "total": 18258.4981895605,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 20.16210000000001
+   },
+   "engineStatic": {
+    "finish": 62574.20699136371,
+    "total": 18258.918369545805,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.091800000000148
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62574.20699136371,
+     "total": 17613.198925271157,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.9842999968678,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62574.20699136371,
+     "total": 17438.39807943721,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.831000001403,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62574.20699136371,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2098.2816999999923
+   }
+  },
+  {
+   "id": "20261114_12",
+   "ngay": "20261114",
+   "seed": 12,
+   "engineTd": {
+    "finish": 62035.37651773302,
+    "total": 17304.50515195757,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.294600000000173
+   },
+   "engineStatic": {
+    "finish": 62563.69096800334,
+    "total": 17734.003225213433,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 14.801099999999678
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62921.2995941493,
+     "total": 17594.294165351806,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.8820000075502,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62329.36055162119,
+     "total": 17007.382477865583,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.63229999796,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61792.49033094647,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2350.3426000000036
+   }
+  },
+  {
+   "id": "20261114_13",
+   "ngay": "20261114",
+   "seed": 13,
+   "engineTd": {
+    "finish": 62344.832138981095,
+    "total": 16675.437237192113,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.283500000000004
+   },
+   "engineStatic": {
+    "finish": 62727.00810682451,
+    "total": 15676.390213890889,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 3.5538000000001375
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62940.08781246382,
+     "total": 15538.152816965667,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.5171000084374,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62432.98290288157,
+     "total": 17098.56132998679,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.937299995916,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61966.215992024816,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2268.315899999987
+   }
+  },
+  {
+   "id": "20261114_14",
+   "ngay": "20261114",
+   "seed": 14,
+   "engineTd": {
+    "finish": 62247.98949062108,
+    "total": 17190.40724306432,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.662599999999657
+   },
+   "engineStatic": {
+    "finish": 62257.95732315083,
+    "total": 16456.86722091797,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 31.840099999999893
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62257.95732315083,
+     "total": 16837.736167124363,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.7541000086349,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62048.63545816658,
+     "total": 16394.93003646622,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.518499989994,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61830.036732163324,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2018.3866999999736
+   }
+  },
+  {
+   "id": "20261114_15",
+   "ngay": "20261114",
+   "seed": 15,
+   "engineTd": {
+    "finish": 62241.687039552075,
+    "total": 17484.166185779723,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.351300000000265
+   },
+   "engineStatic": {
+    "finish": 62241.687039552075,
+    "total": 17410.060395507113,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.034099999999853
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62731.27244374999,
+     "total": 16688.471318884847,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.8771999962628,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62241.687039552075,
+     "total": 16847.656598996968,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.734500001068,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62241.687039552075,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2037.7532000000065
+   }
+  },
+  {
+   "id": "20261114_16",
+   "ngay": "20261114",
+   "seed": 16,
+   "engineTd": {
+    "finish": 62545.60668594176,
+    "total": 17442.661081848724,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.1247999999995955
+   },
+   "engineStatic": {
+    "finish": 62337.31336188158,
+    "total": 17505.09431585647,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.561300000000301
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62316.998604112734,
+     "total": 17186.916519784718,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2001.5316999924835,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62069.670764595496,
+     "total": 16732.87420833685,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10001.14510000276,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62062.11315233748,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2145.0204000000085
+   }
+  },
+  {
+   "id": "20261114_17",
+   "ngay": "20261114",
+   "seed": 17,
+   "engineTd": {
+    "finish": 62066.69181097222,
+    "total": 17231.383270501552,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.673699999999826
+   },
+   "engineStatic": {
+    "finish": 62066.69181097222,
+    "total": 17620.076152770067,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.358999999999924
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62066.69181097222,
+     "total": 17644.288374630363,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2001.002499993774,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62066.69181097222,
+     "total": 17644.288374630363,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.7700999995,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62066.69181097222,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2426.923600000009
+   }
+  },
+  {
+   "id": "20261114_18",
+   "ngay": "20261114",
+   "seed": 18,
+   "engineTd": {
+    "finish": 61540.272949018545,
+    "total": 15432.615878199846,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.17599999999993
+   },
+   "engineStatic": {
+    "finish": 61533.002999221455,
+    "total": 14950.039800575323,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 18.79740000000038
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61440.16203630354,
+     "total": 14952.256392097144,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.901300005149,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61440.16203630354,
+     "total": 14952.256392097144,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.525800001924,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61380.853637697976,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2384.2804999999935
+   }
+  },
+  {
+   "id": "20261114_19",
+   "ngay": "20261114",
+   "seed": 19,
+   "engineTd": {
+    "finish": 62871.48893188148,
+    "total": 17880.1628838791,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.659700000000157
+   },
+   "engineStatic": {
+    "finish": 63039.39601591504,
+    "total": 18204.471362956494,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.91070000000036
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63039.39601591504,
+     "total": 17846.536740472708,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.7028999971226,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63039.39601591504,
+     "total": 17753.905432024883,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.569600000745,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62871.48893188148,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2190.8905000000086
+   }
+  },
+  {
+   "id": "20261114_20",
+   "ngay": "20261114",
+   "seed": 20,
+   "engineTd": {
+    "finish": 62005.41415103849,
+    "total": 16445.43040788705,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 9.636299999999665
+   },
+   "engineStatic": {
+    "finish": 61811.7071253829,
+    "total": 16292.425250505257,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.564000000000306
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61700.26082264953,
+     "total": 15671.477792196405,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.7384999878705,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61697.24207179301,
+     "total": 15390.855972804799,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.546499999473,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61700.26082264953,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2354.0930999999982
+   }
+  },
+  {
+   "id": "20261114_21",
+   "ngay": "20261114",
+   "seed": 21,
+   "engineTd": {
+    "finish": 61733.93490937458,
+    "total": 16262.394703879596,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.78819999999996
+   },
+   "engineStatic": {
+    "finish": 61860.68244675489,
+    "total": 16125.930666570428,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 11.272399999999834
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61677.11286747097,
+     "total": 15956.570165780351,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6474999972852,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61852.83008756231,
+     "total": 16184.882742765083,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.527500000317,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61559.00352222154,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2383.939000000013
+   }
+  },
+  {
+   "id": "20261114_22",
+   "ngay": "20261114",
+   "seed": 22,
+   "engineTd": {
+    "finish": 61817.93654482794,
+    "total": 15634.994783873168,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 23.478099999999813
+   },
+   "engineStatic": {
+    "finish": 61769.403599723766,
+    "total": 15924.215470597439,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 2.6464999999998327
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61810.033842642195,
+     "total": 16385.360209767445,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.049800000852,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61742.66380517078,
+     "total": 15825.5117473516,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.489400001243,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61562.1504229634,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2257.096499999985
+   }
+  },
+  {
+   "id": "20261114_23",
+   "ngay": "20261114",
+   "seed": 23,
+   "engineTd": {
+    "finish": 63325.12062180265,
+    "total": 18223.433113595944,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.1784999999999854
+   },
+   "engineStatic": {
+    "finish": 63521.863626478465,
+    "total": 18172.895228100962,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.408799999999701
+   },
+   "ortools": {
+    "2s": {
+     "finish": 63521.863626478465,
+     "total": 18121.69517792353,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6276000058278,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 63521.863626478465,
+     "total": 17844.591255281317,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.53150000167,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 63325.12062180265,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2170.3496999999916
+   }
+  },
+  {
+   "id": "20261114_24",
+   "ngay": "20261114",
+   "seed": 24,
+   "engineTd": {
+    "finish": 62361.726125,
+    "total": 17638.624943588067,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.219800000000305
+   },
+   "engineStatic": {
+    "finish": 62361.726125,
+    "total": 17766.077029682165,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 6.489700000000084
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62361.726125,
+     "total": 16893.500125391525,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.529099997948,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62361.726125,
+     "total": 16742.103054265892,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.215300009586,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62361.726125,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2078.938600000023
+   }
+  },
+  {
+   "id": "20261114_25",
+   "ngay": "20261114",
+   "seed": 25,
+   "engineTd": {
+    "finish": 62151.06129582189,
+    "total": 17720.26464867655,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.706499999999778
+   },
+   "engineStatic": {
+    "finish": 62151.06129582189,
+    "total": 17425.09179380475,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 2.6995999999999185
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62151.06129582189,
+     "total": 17806.373969755507,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.6125999934739,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62151.06129582189,
+     "total": 17806.373969755507,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.597799997195,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62151.06129582189,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2204.8724999999977
+   }
+  },
+  {
+   "id": "20261114_26",
+   "ngay": "20261114",
+   "seed": 26,
+   "engineTd": {
+    "finish": 61655.913990892564,
+    "total": 15009.461876627473,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.6416000000003805
+   },
+   "engineStatic": {
+    "finish": 61469.16780937742,
+    "total": 15193.19367288777,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 5.1961999999998625
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61371.00528122512,
+     "total": 14909.698751678749,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.5356000037864,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61371.00528122512,
+     "total": 14909.698751678749,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.989899995853,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61413.251978628316,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2421.6275000000023
+   }
+  },
+  {
+   "id": "20261114_27",
+   "ngay": "20261114",
+   "seed": 27,
+   "engineTd": {
+    "finish": 61822.218952335745,
+    "total": 16395.474171803144,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 30.11449999999968
+   },
+   "engineStatic": {
+    "finish": 62090.38228228888,
+    "total": 16920.743266525693,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 4.939100000000053
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62090.38228228888,
+     "total": 17131.896739442454,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.890099996468,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62090.38228228888,
+     "total": 16874.17134986599,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.723000004655,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61638.200227806105,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2486.8726000000024
+   }
+  },
+  {
+   "id": "20261114_28",
+   "ngay": "20261114",
+   "seed": 28,
+   "engineTd": {
+    "finish": 61793.28812993243,
+    "total": 16084.234381719427,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 15.090599999999995
+   },
+   "engineStatic": {
+    "finish": 61857.73427753695,
+    "total": 16016.423591338615,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 7.033399999999801
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61695.441071479545,
+     "total": 15950.475716501976,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2000.7957000052556,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61543.26539646871,
+     "total": 15503.082890890466,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.899000002188,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61543.26539646871,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2490.0322999999917
+   }
+  },
+  {
+   "id": "20261114_29",
+   "ngay": "20261114",
+   "seed": 29,
+   "engineTd": {
+    "finish": 62251.41965503429,
+    "total": 17371.832865966273,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 12.677200000000084
+   },
+   "engineStatic": {
+    "finish": 62279.60212154115,
+    "total": 17262.036473019696,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 22.75550000000021
+   },
+   "ortools": {
+    "2s": {
+     "finish": 62279.60212154115,
+     "total": 17360.026942059063,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 1999.9131000076886,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 62279.60212154115,
+     "total": 16880.618534635265,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 10000.59890000557,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 62251.41965503429,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2524.0623999999953
+   }
+  },
+  {
+   "id": "20261114_30",
+   "ngay": "20261114",
+   "seed": 30,
+   "engineTd": {
+    "finish": 61865.66688322091,
+    "total": 16346.668015590032,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 8.48680000000013
+   },
+   "engineStatic": {
+    "finish": 61945.056167950635,
+    "total": 16560.88378802305,
+    "late": 0,
+    "lateShift": 0,
+    "unassigned": 0,
+    "ms": 3.9007000000001426
+   },
+   "ortools": {
+    "2s": {
+     "finish": 61811.873157054695,
+     "total": 16439.947326657966,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 2002.0292999979574,
+     "status": "ok"
+    },
+    "10s": {
+     "finish": 61692.04150770371,
+     "total": 16150.924363377577,
+     "late": 0,
+     "lateShift": 0,
+     "unassigned": 0,
+     "ms": 9999.780700003612,
+     "status": "ok"
+    }
+   },
+   "ils": {
+    "finish": 61708.75956630269,
+    "vehicles": 4,
+    "late": 0,
+    "unassigned": 0,
+    "etaMean": 0,
+    "etaMax": 0,
+    "ms": 2216.237200000003
+   }
+  }
+ ]
+}
