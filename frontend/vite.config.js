@@ -10,6 +10,9 @@ export default defineConfig(({ mode }) => ({
   plugins: [react(), ...(mode === 'phone' ? [basicSsl()] : [])],
   server: {
     host: mode === 'phone' ? true : undefined,
+    // Cloudflare Tunnel khi demo: cloudflared tunnel --url http://localhost:5173 cấp địa chỉ https://<tên ngẫu nhiên>.trycloudflare.com,
+    // điện thoại mở địa chỉ đó (HTTPS hợp lệ, không cần cùng mạng). Vite mặc định chặn tên miền lạ nên phải cho phép.
+    allowedHosts: ['.trycloudflare.com'],
     proxy: {
       // xfwd: gửi kèm địa chỉ IP của trình duyệt (X-Forwarded-For) để Backend giới hạn yêu cầu của trang theo dõi đơn theo từng người
       '/api': { target: process.env.API_TARGET || 'http://localhost:3000', xfwd: true },
