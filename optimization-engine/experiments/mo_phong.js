@@ -1,7 +1,7 @@
 // Công cụ cho thí nghiệm kịch bản 60 đơn (mục 4.4): tìm kiếm mạnh hơn để ước lượng khoảng cách tới lời giải tốt
 // (Iterated Local Search có khởi động lại ngẫu nhiên) và mô phỏng thực hiện chuyến theo thời gian để đánh giá đổi tuyến.
 // Không dùng trong hệ thống.
-import { evaluateReroute, finishSeconds, flippedPairs, insertion, localSearch, routeSeconds, totalSeconds, detectIncrease } from '../src/index.js';
+import { evaluateReroute, finishSeconds, flippedPairs, insertion, localSearch, routeSchedule, routeSeconds, totalSeconds, detectIncrease } from '../src/index.js';
 
 /** Số ngẫu nhiên có hạt giống (LCG) để chạy lại cho cùng kết quả. */
 export function rng(seed) {
@@ -20,6 +20,8 @@ function routeOk(P, v, r) {
   if (r.reduce((s, o) => s + (P.orders[o].parcels ?? 1), 0) > (veh.capacityParcels ?? Infinity)) return false;
   const sec = routeSeconds(P, v, r);
   if (!Number.isFinite(sec) || (P.maxRouteSeconds && sec > P.maxRouteSeconds)) return false;
+  // Khung giờ là ràng buộc cứng (01/12): bước nhiễu trước đây không kiểm tra nên có thể nhận phương án giao trễ hẹn
+  if (P.orders.some(o => o.notAfterSeconds != null || o.notBeforeSeconds != null) && (routeSchedule(P, v, r)?.lateSeconds ?? 1) > 1e-6) return false;
   return P.shiftEndSeconds == null || (P.startSeconds ?? 0) + sec <= P.shiftEndSeconds + 1e-9;
 }
 

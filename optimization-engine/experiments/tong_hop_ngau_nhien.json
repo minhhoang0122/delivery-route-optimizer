@@ -1,0 +1,121 @@
+{
+ "kichBan": 120,
+ "quyMo": {
+  "diem": [
+   5,
+   45
+  ],
+  "don": [
+   6,
+   114
+  ],
+  "coKhungGio": 59,
+  "khongXeTai": 46
+ },
+ "viPham": {
+  "greedy": 0,
+  "regret2": 0,
+  "engine": 0,
+  "engineStatic": 31,
+  "ils": 0,
+  "ortools.10s": 20
+ },
+ "xepHet": {
+  "engine": 52,
+  "ils": 49
+ },
+ "soGioVe": {
+  "greedy": {
+   "kichBan": 45,
+   "deTaiMuonHonPhut": -5.4,
+   "phanTram": -5.9,
+   "lonNhatPhut": 0,
+   "deTaiTotHon": 25,
+   "kemHon": 0
+  },
+  "regret2": {
+   "kichBan": 47,
+   "deTaiMuonHonPhut": -2.6,
+   "phanTram": -3.1,
+   "lonNhatPhut": 0,
+   "deTaiTotHon": 23,
+   "kemHon": 0
+  },
+  "ils": {
+   "kichBan": 49,
+   "deTaiMuonHonPhut": 1.9,
+   "phanTram": 2.4,
+   "lonNhatPhut": 14.6,
+   "deTaiTotHon": 0,
+   "kemHon": 20
+  },
+  "ortools.10s": {
+   "kichBan": 51,
+   "deTaiMuonHonPhut": 0.8,
+   "phanTram": 0.9,
+   "lonNhatPhut": 14.6,
+   "deTaiTotHon": 13,
+   "kemHon": 16
+  }
+ },
+ "quaTai": {
+  "kichBan": 71,
+  "greedy": {
+   "tongChuaXep": 1973,
+   "xepNhieuHonDeTai": 2,
+   "xepItHonDeTai": 45
+  },
+  "regret2": {
+   "tongChuaXep": 1779,
+   "xepNhieuHonDeTai": 0,
+   "xepItHonDeTai": 37
+  },
+  "engine": {
+   "tongChuaXep": 1602,
+   "xepNhieuHonDeTai": 0,
+   "xepItHonDeTai": 0
+  },
+  "ils": {
+   "tongChuaXep": 1538,
+   "xepNhieuHonDeTai": 27,
+   "xepItHonDeTai": 17
+  },
+  "ortools.10s": {
+   "tongChuaXep": 1356,
+   "xepNhieuHonDeTai": 37,
+   "xepItHonDeTai": 5
+  }
+ },
+ "lyDo": {
+  "Vượt tải của mọi xe phù hợp": 53,
+  "Không kịp trong ca": 85,
+  "Không kịp khung giờ khách hẹn": 56,
+  "Không có xe phù hợp loại xe": 38,
+  "Vượt số kiện xe chở được": 13
+ },
+ "thoiGianTinh": [
+  {
+   "diem": "5–15",
+   "kichBan": 30,
+   "tbMs": 2.8,
+   "lonNhatMs": 24.6
+  },
+  {
+   "diem": "16–30",
+   "kichBan": 45,
+   "tbMs": 19.6,
+   "lonNhatMs": 72.9
+  },
+  {
+   "diem": "31–45",
+   "kichBan": 45,
+   "tbMs": 50.2,
+   "lonNhatMs": 230.6
+  }
+ ],
+ "maTranCoDinh": {
+  "viPham": 31,
+  "lechEtaTbPhut": 0.7,
+  "lechEtaMaxPhut": 10.9
+ }
+}

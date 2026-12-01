@@ -704,8 +704,8 @@ export function groupedProblem(P) {
 }
 
 /** Insertion Heuristic, Local Search, rồi chèn lại đơn chưa xếp và cải thiện tiếp (tối đa 3 lần). */
-function solve(Q, options) {
-  const first = insertion(Q, { rule: options.insertion });
+function solve(Q, options, start = {}) {
+  const first = insertion(Q, { rule: start.rule ?? options.insertion, queue: start.queue ?? null });
   let improved = localSearch(Q, first, options);
   // Local Search làm tuyến gọn hơn nên đơn chưa xếp có thể vừa: thử chèn lại rồi cải thiện tiếp, tối đa 3 lần
   let evaluations = improved.stats.evaluations;
@@ -743,6 +743,16 @@ export function plan(P, options = {}) {
       const S2 = solve(G2.Q, options);
       if (placed(G2, S2) > placed(G, S)) { G = G2; S = S2; }
     }
+  }
+  // Còn đơn chưa xếp vì đội xe không chở hết trong ca: Regret-2 và thứ tự khối lượng giảm dần lấp tải trọng bằng đơn nặng
+  // trước, nên thử thêm một lần xếp đơn nhẹ trước rồi giữ phương án xếp được nhiều đơn hơn, bằng nhau thì xe cuối về sớm hơn
+  if (S.improved.unassigned.length) {
+    const light = G.Q.orders.map((_, q) => q).sort((a, b) => G.Q.orders[a].weightKg - G.Q.orders[b].weightKg || a - b);
+    const L = solve(G.Q, options, { rule: 'greedy', queue: light });
+    const n = placed(G, S), nL = placed(G, L);
+    const take = nL > n || (nL === n && finishSeconds(G.Q, L.improved.routes) < finishSeconds(G.Q, S.improved.routes) - 1e-6);
+    const [keep, drop] = take ? [L, S] : [S, L];
+    S = { ...keep, evaluations: keep.evaluations + drop.evaluations, moves: keep.moves + drop.moves, ms: keep.ms + drop.ms };
   }
   const expand = r => r.flatMap(q => G.groups[q].members);
   const routes = S.improved.routes.map(expand);

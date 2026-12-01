@@ -10,6 +10,8 @@
 //   node experiments/ghi_ma_tran.js --gio 16:30,17:00     ghi đủ 840 chặng mỗi khung giờ
 //   node experiments/ghi_ma_tran.js --kich-ban kich_ban_60.json --gio 16:00,16:30,17:00,17:30
 //                                                         1.860 chặng mỗi khung giờ, giới hạn cứng 8.000 request
+//   node experiments/ghi_ma_tran.js --kich-ban bo_diem_mo_rong.json --tien-to ma_tran_mr_ --gio 16:00,17:00 --gioi-han 9000
+//                                                         46 điểm, 2.070 chặng mỗi cấu hình và khung giờ
 // Sau khi ghi đủ các khung, kiểm tra FIFO của phép nội suy trên các khung đã có.
 // Khóa đọc từ backend/.env (TOMTOM_API_KEY) lúc chạy, không in, không ghi ra file.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -25,7 +27,9 @@ const KICH_BAN = lay('--kich-ban');
 const NGAY_RIENG = lay('--ngay');
 const THANG = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7);
 const GIOI_HAN_REQUEST = Number(lay('--gioi-han')) || (KICH_BAN ? 8000 : 1800);
-const TIEN_TO = (KICH_BAN ? 'ma_tran_60_' : 'ma_tran_') + (NGAY_RIENG ? NGAY_RIENG.replaceAll('-', '') + '_' : '');
+// --tien-to: tên file riêng cho bộ điểm khác kich_ban_60.json (01/12, bộ điểm mở rộng), đếm request theo tháng chạy
+const TIEN_TO_RIENG = lay('--tien-to');
+const TIEN_TO = TIEN_TO_RIENG ?? ((KICH_BAN ? 'ma_tran_60_' : 'ma_tran_') + (NGAY_RIENG ? NGAY_RIENG.replaceAll('-', '') + '_' : ''));
 
 function docKhoa() {
   const f = new URL('../../backend/.env', import.meta.url);
@@ -60,7 +64,7 @@ const THU = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm',
 const nhan = gio => `${THU} ${NGAY.slice(8, 10)}/${NGAY.slice(5, 7)}/${NGAY.slice(0, 4)} ${gio}`;
 
 // Đếm request đã dùng qua các lần chạy (không chứa khóa)
-const FILE_DEM = new URL(NGAY_RIENG ? `./.dem_request_tomtom_${THANG}.json` : (KICH_BAN ? './.dem_request_tomtom_60.json' : './.dem_request_tomtom.json'), import.meta.url);
+const FILE_DEM = new URL(NGAY_RIENG || TIEN_TO_RIENG ? `./.dem_request_tomtom_${THANG}.json` : (KICH_BAN ? './.dem_request_tomtom_60.json' : './.dem_request_tomtom.json'), import.meta.url);
 let daDung = existsSync(FILE_DEM) ? JSON.parse(readFileSync(FILE_DEM, 'utf8')).routing : 0;
 const ghiDem = () => writeFileSync(FILE_DEM, JSON.stringify({ routing: daDung }));
 

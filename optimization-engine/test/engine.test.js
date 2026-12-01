@@ -605,6 +605,26 @@ test('Khung giờ ở điểm nhiều đơn: đơn giao cuối trong lần dừn
   assert.ok(late.unassigned.every(u => u.reason === 'Không kịp khung giờ khách hẹn'));
 });
 
+test('Đội xe không chở hết: thử thêm cách xếp đơn nhẹ trước và giữ cách xếp được nhiều đơn hơn', () => {
+  const travel = (p, a, b) => (a === b ? 0 : 60);
+  const P = {
+    depot: 'K', travel, objective: 'makespan',
+    vehicles: [{ id: 1, type: 'm', profile: 'x', capacityKg: 10 }],
+    orders: [
+      { id: 1, code: 'A', point: 'A', weightKg: 9, vehicleTypes: ['m'] },
+      { id: 2, code: 'B', point: 'B', weightKg: 3, vehicleTypes: ['m'] },
+      { id: 3, code: 'C', point: 'C', weightKg: 3, vehicleTypes: ['m'] },
+      { id: 4, code: 'D', point: 'D', weightKg: 3, vehicleTypes: ['m'] },
+    ],
+  };
+  // Xếp đơn nặng trước thì đơn 9 kg chiếm gần hết tải và ba đơn 3 kg không còn chỗ
+  assert.equal(insertion(P).unassigned.length, 3);
+  const out = plan(P);
+  assert.deepEqual([...out.routes[0].orderIds].sort(), [2, 3, 4]);
+  assert.deepEqual(out.unassigned.map(u => u.orderId), [1]);
+  assert.equal(out.unassigned[0].reason, 'Vượt tải của mọi xe phù hợp');
+});
+
 test('Khung giờ kịch bản 60 đơn: mọi đơn đã xếp giao trong khung giờ, Local Search không làm trễ', () => {
   const P = problem60w();
   assert.equal(P.orders.filter(o => o.notAfterSeconds != null).length, 21);

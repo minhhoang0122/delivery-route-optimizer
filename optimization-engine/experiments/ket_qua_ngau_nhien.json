@@ -1,0 +1,8025 @@
+{
+ "chay_luc": "2026-12-01T06:22:38.650Z",
+ "so": 120,
+ "ils_cap": 1000000,
+ "ms": 240839.6861,
+ "rows": [
+  {
+   "seed": 1,
+   "diem": 38,
+   "don": 101,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 647.5,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64725.416157149564,
+    "total": 22002.01894298855,
+    "unassigned": 47,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64477.218633915894,
+    "total": 20637.483235499225,
+    "unassigned": 49,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64639.77329241892,
+    "total": 24276.457809216037,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 30.833399999999997,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64957.90074267672,
+    "total": 25093.678353438954,
+    "unassigned": 27,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 4 về sau giờ hết ca"
+    ],
+    "etaMean": 118.74917582868571,
+    "etaMax": 436.90074267672026,
+    "ms": 66.4989
+   },
+   "ils": {
+    "finish": 63789.61709994792,
+    "total": 23948.28433728274,
+    "unassigned": 31,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1572.1708
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64863.07461383746,
+     "total": 24556.961358469343,
+     "unassigned": 25,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 4 về sau giờ hết ca"
+     ],
+     "etaMean": 40.262849755157156,
+     "etaMax": 225.07461383745976,
+     "ms": 10001.600300020073,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "diem": 21,
+   "don": 41,
+   "xeMay": 1,
+   "xeTai": 1,
+   "kg": 233.30000000000004,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 6,
+   "greedy": {
+    "finish": 64779.98913936794,
+    "total": 12394.425722539236,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64774.529884231386,
+    "total": 13901.759263982844,
+    "unassigned": 11,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64583.09310864173,
+    "total": 13854.433057360482,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 15.6554000000001,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64852.761788290576,
+    "total": 14132.892484928772,
+    "unassigned": 8,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "đơn 20 bắt đầu giao sau giờ muộn nhất"
+    ],
+    "etaMean": 53.61013065590867,
+    "etaMax": 142.76178829057608,
+    "ms": 8.813300000000027
+   },
+   "ils": {
+    "finish": 64232.97072025167,
+    "total": 13198.063828893406,
+    "unassigned": 11,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1761.3161
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64543.00977667358,
+     "total": 13309.287964513787,
+     "unassigned": 10,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 40.563710979869,
+     "etaMax": 134.00977667357802,
+     "ms": 9999.700799991842,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "diem": 5,
+   "don": 6,
+   "xeMay": 4,
+   "xeTai": 1,
+   "kg": 21.7,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 59880.28,
+    "total": 6217.011377700619,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 59880.28,
+    "total": 6618.831413194443,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 59880.28,
+    "total": 6074.86348881173,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.42399999999997817,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 59880.28,
+    "total": 6074.86348881173,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 2.285092592592264,
+    "etaMax": 6.202499999999418,
+    "ms": 0.3182999999999083
+   },
+   "ils": {
+    "finish": 59880.28,
+    "total": 6074.86348881173,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1586.1023999999998
+   },
+   "ortools": {
+    "10s": {
+     "finish": 59880.28,
+     "total": 6074.86348881173,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 2.285092592592264,
+     "etaMax": 6.202499999999418,
+     "ms": 10000.90949999867,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 4,
+   "diem": 29,
+   "don": 75,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 731.0999999999999,
+   "donChiXeTai": 6,
+   "diemCoKhungGio": 8,
+   "greedy": {
+    "finish": 64757.136666666665,
+    "total": 21507.706407407415,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64484.68263873982,
+    "total": 21654.36860176854,
+    "unassigned": 22,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64222.86319444445,
+    "total": 24118.47638525364,
+    "unassigned": 17,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 29.246399999999994,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64222.86319444445,
+    "total": 24327.24428296084,
+    "unassigned": 17,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 35.459352235516896,
+    "etaMax": 108.67478246323299,
+    "ms": 20.619700000000194
+   },
+   "ils": {
+    "finish": 64052.35545289653,
+    "total": 23741.60893576822,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1743.4162000000006
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64331.161788425736,
+     "total": 25274.212500700407,
+     "unassigned": 7,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 30.335665295374973,
+     "etaMax": 110.16178842573572,
+     "ms": 10001.8591999833,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 5,
+   "diem": 12,
+   "don": 22,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 144.10000000000002,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 63523.95694039467,
+    "total": 11545.311773728004,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62922.353037884655,
+    "total": 9691.85486608513,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62520.501828200475,
+    "total": 9561.330357191604,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.1172000000005937,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62520.501828200475,
+    "total": 9561.330357191604,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 14.963381418722795,
+    "etaMax": 80.50182820047485,
+    "ms": 3.4499000000005253
+   },
+   "ils": {
+    "finish": 62520.501828200475,
+    "total": 9561.330357191604,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1770.4769000000006
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62520.501828200475,
+     "total": 9561.330357191604,
+     "unassigned": 3,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 14.963381418722795,
+     "etaMax": 80.50182820047485,
+     "ms": 10000.554900005227,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 6,
+   "diem": 36,
+   "don": 42,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 249.19999999999996,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 8,
+   "greedy": {
+    "finish": 61960.418522290085,
+    "total": 4360.418522290085,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61960.418522290085,
+    "total": 4360.418522290085,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64638.0534833675,
+    "total": 7038.053483367497,
+    "unassigned": 33,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.050999999999476,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Không kịp khung giờ khách hẹn",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64926.41119247945,
+    "total": 7326.411192479449,
+    "unassigned": 34,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 76.56486461472468,
+    "etaMax": 190.4111924794488,
+    "ms": 2.2057999999997264
+   },
+   "ils": {
+    "finish": 64612.70633709698,
+    "total": 7012.706337096977,
+    "unassigned": 29,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2353.9432000000015
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64886.487462106794,
+     "total": 7286.487462106794,
+     "unassigned": 26,
+     "viPham": 2,
+     "viPhamMau": [
+      "xe 1 về sau giờ hết ca",
+      "đơn 26 bắt đầu giao sau giờ muộn nhất"
+     ],
+     "etaMean": 57.41270589895612,
+     "etaMax": 161.48746210679383,
+     "ms": 10000.316399993608,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 7,
+   "diem": 19,
+   "don": 48,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 419.5,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64188.804440648666,
+    "total": 23826.47350497891,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64266.96023658865,
+    "total": 21805.66714109238,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63689.91080698263,
+    "total": 21139.583083812977,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 5.3377999999993335,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63689.91080698263,
+    "total": 21139.583083812977,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 39.36732240131975,
+    "etaMax": 113.9108069826325,
+    "ms": 2.9461000000010245
+   },
+   "ils": {
+    "finish": 62812.8815,
+    "total": 20244.79022311137,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1640.0054
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62812.8815,
+     "total": 20244.79022311137,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 30.08189493071268,
+     "etaMax": 148.88150000000314,
+     "ms": 10000.723500008462,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 8,
+   "diem": 43,
+   "don": 74,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 613.6,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 6,
+   "greedy": {
+    "finish": 64324.30214007996,
+    "total": 32204.889462172403,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63931.18123610513,
+    "total": 30204.39672753364,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63207.20895220088,
+    "total": 27783.703735748546,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 160.64049999999952,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63205.99257380432,
+    "total": 27080.94713835523,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 24.809683325536025,
+    "etaMax": 100.75825923705997,
+    "ms": 166.72069999999985
+   },
+   "ils": {
+    "finish": 62969.0188862795,
+    "total": 26578.606037691876,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2225.366400000001
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62938.91694871057,
+     "total": 26478.994594362855,
+     "unassigned": 9,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 25.46075600998559,
+     "etaMax": 89.7192098555679,
+     "ms": 10000.567500013858,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 9,
+   "diem": 26,
+   "don": 28,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 114.2,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64653.60610478398,
+    "total": 20392.050778192737,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64280.7126675625,
+    "total": 19984.917144751627,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64280.7126675625,
+    "total": 19984.917144751627,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 4.8237000000008265,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63786.98206812348,
+    "total": 18192.02671515182,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 106.42899222264974,
+    "etaMax": 270.9820681234778,
+    "ms": 7.858599999999569
+   },
+   "ils": {
+    "finish": 63481.09612324893,
+    "total": 17491.379603383306,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2328.4177999999974
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63976.821312939326,
+     "total": 18536.16501306068,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 102.65168950475216,
+     "etaMax": 479.2939085610851,
+     "ms": 10000.721499993233,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 10,
+   "diem": 9,
+   "don": 22,
+   "xeMay": 5,
+   "xeTai": 1,
+   "kg": 119.50000000000001,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 3,
+   "greedy": {
+    "finish": 60923,
+    "total": 13030.728179076643,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 60923,
+    "total": 13923.323539008918,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 60923,
+    "total": 11731.756671567891,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.6137000000016997,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 60923,
+    "total": 11731.756671567891,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 6.798933333333315,
+    "etaMax": 33.75,
+    "ms": 2.602999999999156
+   },
+   "ils": {
+    "finish": 60923,
+    "total": 11731.756671567891,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1663.8271999999997
+   },
+   "ortools": {
+    "10s": {
+     "finish": 60932.496588288064,
+     "total": 10726.115190411518,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 9.255543406285472,
+     "etaMax": 21.918844444444403,
+     "ms": 10000.592700002016,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 11,
+   "diem": 33,
+   "don": 57,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 461.9,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62928.469034237016,
+    "total": 25717.441531706965,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63090.22416666667,
+    "total": 26500.73359483794,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62286.315763501545,
+    "total": 22925.81829472247,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 144.0831999999973,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62332.1751763835,
+    "total": 23436.11407341848,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 21.173418368063114,
+    "etaMax": 97.03771332470933,
+    "ms": 107.8302999999978
+   },
+   "ils": {
+    "finish": 62162.17771318912,
+    "total": 22530.627351546456,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2558.8364
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62265.43649887209,
+     "total": 22931.23794097045,
+     "unassigned": 9,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 18.907910098216234,
+     "etaMax": 83.43649887209176,
+     "ms": 10000.114099995699,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 12,
+   "diem": 16,
+   "don": 16,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 148.39999999999998,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 3,
+   "greedy": {
+    "finish": 61969,
+    "total": 16707.935140808673,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61969,
+    "total": 15564.643176595302,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61969,
+    "total": 15320.109473687146,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.6383999999998196,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61969,
+    "total": 15320.109473687146,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 9.816531396022583,
+    "etaMax": 38.65726845126483,
+    "ms": 2.1179000000011
+   },
+   "ils": {
+    "finish": 61969,
+    "total": 15026.060378595379,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2049.041299999997
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61969,
+     "total": 17298.922927552972,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 10.708934088366732,
+     "etaMax": 39.39314303703577,
+     "ms": 10000.949500012212,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 13,
+   "diem": 41,
+   "don": 94,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 722.9000000000002,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64791.40020590567,
+    "total": 18173.709264476267,
+    "unassigned": 56,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64694.739217222224,
+    "total": 20897.228890436374,
+    "unassigned": 43,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64732.24323730943,
+    "total": 21124.241158775047,
+    "unassigned": 32,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 36.34309999999823,
+    "lyDo": [
+     "Vượt số kiện xe chở được; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64939.55403701844,
+    "total": 21519.472955243946,
+    "unassigned": 32,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 56.71246243345072,
+    "etaMax": 168.4448309776344,
+    "ms": 26.407799999997223
+   },
+   "ils": {
+    "finish": 64196.23799626947,
+    "total": 19684.198357315814,
+    "unassigned": 38,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1848.5699000000022
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64778.24158717501,
+     "total": 20386.606867571114,
+     "unassigned": 36,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 59.40473943529575,
+     "etaMax": 351.2415871750127,
+     "ms": 10000.340700004017,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 14,
+   "diem": 24,
+   "don": 39,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 221.70000000000007,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 9,
+   "greedy": {
+    "finish": 64741.89041666666,
+    "total": 7141.890416666662,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64741.89041666666,
+    "total": 7141.890416666662,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64702.97355252572,
+    "total": 7102.97355252572,
+    "unassigned": 27,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.6602999999995518,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp",
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64883.97355252572,
+    "total": 7283.97355252572,
+    "unassigned": 26,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 44.64995625514432,
+    "etaMax": 86.97355252572015,
+    "ms": 1.1166999999986729
+   },
+   "ils": {
+    "finish": 64364.902628626456,
+    "total": 6764.902628626456,
+    "unassigned": 22,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2214.8894999999975
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64606.56364613542,
+     "total": 7006.5636461354225,
+     "unassigned": 22,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 54.347250602995594,
+     "etaMax": 175.56364613542246,
+     "ms": 10000.485399999889,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 15,
+   "diem": 7,
+   "don": 21,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 221.30000000000007,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62331.58193912037,
+    "total": 9845.59162584877,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62331.58193912037,
+    "total": 10347.658546394894,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62331.58193912037,
+    "total": 9844.648753935187,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.7501999999985856,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62849.5398287037,
+    "total": 10898.609687885808,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 26.84627777777877,
+    "etaMax": 72.8972222222219,
+    "ms": 1.0547000000005937
+   },
+   "ils": {
+    "finish": 62331.58193912037,
+    "total": 9844.648753935187,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1589.4560999999994
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62849.5398287037,
+     "total": 10898.609687885808,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 26.84627777777877,
+     "etaMax": 72.8972222222219,
+     "ms": 10001.185000000987,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 16,
+   "diem": 31,
+   "don": 70,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 594.2000000000002,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 63098.28416388889,
+    "total": 5498.284163888893,
+    "unassigned": 61,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63098.28416388889,
+    "total": 5498.284163888893,
+    "unassigned": 61,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64710.20292942982,
+    "total": 7110.202929429819,
+    "unassigned": 59,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.052899999998772,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp khung giờ khách hẹn",
+     "Không có xe phù hợp loại xe",
+     "Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64954.20292942982,
+    "total": 7354.202929429819,
+    "unassigned": 58,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 62.86939980852427,
+    "etaMax": 153.20292942981905,
+    "ms": 2.2317000000002736
+   },
+   "ils": {
+    "finish": 64768.850547269576,
+    "total": 7168.850547269576,
+    "unassigned": 51,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2226.6991000000016
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64864.38509036871,
+     "total": 7264.385090368713,
+     "unassigned": 52,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 1 về sau giờ hết ca"
+     ],
+     "etaMean": 52.97238844318336,
+     "etaMax": 116.38509036871255,
+     "ms": 10000.037999998312,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 17,
+   "diem": 14,
+   "don": 22,
+   "xeMay": 4,
+   "xeTai": 2,
+   "kg": 151.60000000000002,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62047.25,
+    "total": 19005.061597124368,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62178.083333333336,
+    "total": 18920.18768819394,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62047.25,
+    "total": 16184.993078485517,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 8.327300000000832,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62395.54280092593,
+    "total": 16023.077128770092,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.836068751382383,
+    "etaMax": 36.37863767534145,
+    "ms": 4.758699999998498
+   },
+   "ils": {
+    "finish": 62047.25,
+    "total": 16051.022609216678,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1936.4089000000022
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62395.54280092593,
+     "total": 16023.077128770092,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 10.836068751382383,
+     "etaMax": 36.37863767534145,
+     "ms": 10001.0406000074,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 18,
+   "diem": 38,
+   "don": 110,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 792.2,
+   "donChiXeTai": 7,
+   "diemCoKhungGio": 11,
+   "greedy": {
+    "finish": 63702.17605555556,
+    "total": 26693.948757759943,
+    "unassigned": 54,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64481.13753148148,
+    "total": 29180.161469672545,
+    "unassigned": 41,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63654.926060570986,
+    "total": 28538.203700425896,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 45.01120000000083,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63010.23826136214,
+    "total": 24229.49314863245,
+    "unassigned": 40,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 18.777515953320627,
+    "etaMax": 67.47786376589647,
+    "ms": 37.03499999999622
+   },
+   "ils": {
+    "finish": 63095.72780472139,
+    "total": 26393.1122116278,
+    "unassigned": 35,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1460.5391000000018
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63478.944338271605,
+     "total": 27995.086520338926,
+     "unassigned": 32,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 27.738995379639956,
+     "etaMax": 74.48712550636992,
+     "ms": 10000.572199991439,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 19,
+   "diem": 21,
+   "don": 46,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 283.7,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61850.188143362924,
+    "total": 20022.7221597939,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62424.633869678204,
+    "total": 22135.258956074693,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61394.5609543233,
+    "total": 18463.713369637597,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 46.115399999995134,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 61394.5609543233,
+    "total": 18463.713369637597,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 7.8607632274443775,
+    "etaMax": 41.195843055560545,
+    "ms": 19.734400000001187
+   },
+   "ils": {
+    "finish": 61394.5609543233,
+    "total": 18463.713369637597,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2352.166400000002
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61394.5609543233,
+     "total": 18463.713369637597,
+     "unassigned": 2,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 7.8607632274443775,
+     "etaMax": 41.195843055560545,
+     "ms": 10000.695099995937,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 20,
+   "diem": 45,
+   "don": 64,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 422.9,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 11,
+   "greedy": {
+    "finish": 64692.160343364194,
+    "total": 18974.419896679006,
+    "unassigned": 33,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64721.94462204915,
+    "total": 21188.188783933554,
+    "unassigned": 27,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64550.82403835787,
+    "total": 20704.245494195653,
+    "unassigned": 20,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 127.3044000000009,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp; Vượt số kiện xe chở được; Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Vượt số kiện xe chở được; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64831.643524149404,
+    "total": 21584.478880077695,
+    "unassigned": 21,
+    "viPham": 3,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca",
+     "đơn 19 bắt đầu giao sau giờ muộn nhất"
+    ],
+    "etaMean": 58.25188315795382,
+    "etaMax": 180.57835452972358,
+    "ms": 88.79260000000068
+   },
+   "ils": {
+    "finish": 63669.18846294022,
+    "total": 17881.64169225176,
+    "unassigned": 26,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2120.812700000002
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64578.95781154442,
+     "total": 20676.483917591606,
+     "unassigned": 15,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 30.179135183556948,
+     "etaMax": 122.95781154441647,
+     "ms": 10000.193699990632,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 21,
+   "diem": 28,
+   "don": 79,
+   "xeMay": 4,
+   "xeTai": 1,
+   "kg": 392.8,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64441.854166666664,
+    "total": 30131.52136432365,
+    "unassigned": 7,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64531.01652777778,
+    "total": 26822.349430961243,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64683.13960455247,
+    "total": 27215.508542466516,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 10.32549999999901,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64348.37035686728,
+    "total": 28043.120033909232,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 33.542209311487134,
+    "etaMax": 339.37035686727904,
+    "ms": 52.71679999999469
+   },
+   "ils": {
+    "finish": 62680.17079409466,
+    "total": 24360.860878661275,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1741.6177000000025
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64307.498569843745,
+     "total": 26688.070607262933,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 31.890297031867807,
+     "etaMax": 229.49856984374492,
+     "ms": 10000.023200002033,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 22,
+   "diem": 12,
+   "don": 25,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 141.9,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 3,
+   "greedy": {
+    "finish": 61780.656312499996,
+    "total": 15200.42786969916,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61780.656312499996,
+    "total": 14991.256270833328,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61386.905,
+    "total": 15807.9591947753,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 24.605900000002293,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 61386.905,
+    "total": 15807.9591947753,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 3.7481225602594868,
+    "etaMax": 13.870511419758259,
+    "ms": 3.966899999999441
+   },
+   "ils": {
+    "finish": 61386.905,
+    "total": 15420.506299503351,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1758.8706999999995
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61386.905,
+     "total": 15420.506299503351,
+     "unassigned": 4,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 8.358000816922868,
+     "etaMax": 28.66193658694101,
+     "ms": 10000.917500001378,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 23,
+   "diem": 36,
+   "don": 51,
+   "xeMay": 4,
+   "xeTai": 1,
+   "kg": 322.4000000000001,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64393.12304045669,
+    "total": 30372.09945003014,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63318.38922840569,
+    "total": 27452.301123658035,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63099.4739907479,
+    "total": 26927.007708357734,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 40.9968000000008,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63087.13676938074,
+    "total": 26636.842792747273,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 26.062207093881643,
+    "etaMax": 85.07134296901495,
+    "ms": 65.13160000000062
+   },
+   "ils": {
+    "finish": 62831.57625274697,
+    "total": 25582.05733994519,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2416.970899999993
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62930.52899238083,
+     "total": 25834.35833841135,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 27.04433805784228,
+     "etaMax": 113.5184417433411,
+     "ms": 10000.377000018489,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 24,
+   "diem": 19,
+   "don": 52,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 355.1,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 5,
+   "greedy": {
+    "finish": 62790,
+    "total": 28075.356170503852,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62790,
+    "total": 26917.28734423905,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62790,
+    "total": 22368.444689431075,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 12.212800000001153,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62790,
+    "total": 22706.220179830278,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 18.04836705402914,
+    "etaMax": 83.2910723591558,
+    "ms": 28.072999999996682
+   },
+   "ils": {
+    "finish": 62790,
+    "total": 22235.004286229116,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2020.5809000000008
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62790,
+     "total": 23143.204488196512,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 13.470031144115078,
+     "etaMax": 77.96856185833894,
+     "ms": 9999.771200004034,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 25,
+   "diem": 43,
+   "don": 83,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 485.6000000000001,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64777.730085605304,
+    "total": 33364.37868812363,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64713.286804759686,
+    "total": 34679.41920800893,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64035.82939423168,
+    "total": 31305.890339293866,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 137.95509999999922,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64606.71076873644,
+    "total": 31909.071817605763,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 128.82597163308367,
+    "etaMax": 650.7107687364405,
+    "ms": 31.72330000000511
+   },
+   "ils": {
+    "finish": 63992.179565817045,
+    "total": 31165.21453360685,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2213.2999999999956
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64272.567261602155,
+     "total": 30549.89118391066,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 100.49548716456844,
+     "etaMax": 583.5672616021548,
+     "ms": 9999.955700011924,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 26,
+   "diem": 26,
+   "don": 35,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 266.8,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 3,
+   "greedy": {
+    "finish": 64778.38694053016,
+    "total": 21333.116039582543,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64778.38694053016,
+    "total": 21448.65512823024,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64293.12691439078,
+    "total": 19813.698288079948,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 72.88999999999942,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64669.43314781314,
+    "total": 20793.401397917733,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 75.97754586793003,
+    "etaMax": 154.22916666666424,
+    "ms": 9.242799999999988
+   },
+   "ils": {
+    "finish": 64015.37768141803,
+    "total": 18961.659747622107,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2214.359900000003
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64600.587962454396,
+     "total": 20831.813810355634,
+     "unassigned": 1,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 56.16697600387959,
+     "etaMax": 142.5879624543959,
+     "ms": 9999.851799977478,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 27,
+   "diem": 9,
+   "don": 24,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 375.5,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61868.433107050645,
+    "total": 4268.433107050645,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61868.433107050645,
+    "total": 4268.433107050645,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61868.433107050645,
+    "total": 4268.433107050645,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.3732000000018161,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 61868.433107050645,
+    "total": 4268.433107050645,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 27.41623462100106,
+    "etaMax": 39.43310705064505,
+    "ms": 0.3206999999965774
+   },
+   "ils": {
+    "finish": 61868.433107050645,
+    "total": 4268.433107050645,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1694.0746
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61868.433107050645,
+     "total": 4268.433107050645,
+     "unassigned": 14,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 27.41623462100106,
+     "etaMax": 39.43310705064505,
+     "ms": 10000.115000002552,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 28,
+   "diem": 33,
+   "don": 65,
+   "xeMay": 4,
+   "xeTai": 2,
+   "kg": 326.90000000000015,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 12,
+   "greedy": {
+    "finish": 63307.681120138885,
+    "total": 31955.912034424116,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63219.535375365165,
+    "total": 32225.12368444021,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62908.91078113426,
+    "total": 30414.805820584268,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 44.50020000000222,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62845.980459083854,
+    "total": 30100.116804309742,
+    "unassigned": 0,
+    "viPham": 1,
+    "viPhamMau": [
+     "đơn 43 bắt đầu giao sau giờ muộn nhất"
+    ],
+    "etaMean": 20.02119582515118,
+    "etaMax": 186.98045908385393,
+    "ms": 98.41279999999824
+   },
+   "ils": {
+    "finish": 62517.01419428819,
+    "total": 28881.565708205453,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2306.150800000003
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62597.040676289624,
+     "total": 29249.648981420636,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 19.73862783389262,
+     "etaMax": 96.04067628962366,
+     "ms": 10000.31289999606,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 29,
+   "diem": 16,
+   "don": 20,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 332.30000000000007,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61283.87361741564,
+    "total": 15425.074809057325,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61044.54208129389,
+    "total": 15239.7577233708,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 60732.005231412164,
+    "total": 14261.818452777828,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 4.150199999996403,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 60826.2335146605,
+    "total": 15000.121793910497,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 6.70162361649418,
+    "etaMax": 24.629464296587685,
+    "ms": 8.834000000002561
+   },
+   "ils": {
+    "finish": 60732.005231412164,
+    "total": 14106.452095820146,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1972.8113999999987
+   },
+   "ortools": {
+    "10s": {
+     "finish": 60732.005231412164,
+     "total": 14106.452095820146,
+     "unassigned": 5,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 4.727329942194531,
+     "etaMax": 17.572437404516677,
+     "ms": 10000.527199998032,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 30,
+   "diem": 40,
+   "don": 104,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 871.1,
+   "donChiXeTai": 6,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 64798.81821120428,
+    "total": 29828.270374980515,
+    "unassigned": 47,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64793.767542095295,
+    "total": 32781.83473649505,
+    "unassigned": 23,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64284.904646952156,
+    "total": 31573.728497394746,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 134.06089999999676,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64238.07230680986,
+    "total": 30591.408279819225,
+    "unassigned": 15,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 34.00430693287506,
+    "etaMax": 235.07230680985958,
+    "ms": 89.05570000000444
+   },
+   "ils": {
+    "finish": 63095.53135058445,
+    "total": 27010.192465310683,
+    "unassigned": 29,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1915.5315999999948
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64605.26925033561,
+     "total": 30385.249006411992,
+     "unassigned": 8,
+     "viPham": 1,
+     "viPhamMau": [
+      "đơn 86 bắt đầu giao sau giờ muộn nhất"
+     ],
+     "etaMean": 35.66015607783174,
+     "etaMax": 107.64906032972067,
+     "ms": 10000.705599988578,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 31,
+   "diem": 23,
+   "don": 44,
+   "xeMay": 4,
+   "xeTai": 1,
+   "kg": 606.6999999999999,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62992.58499459414,
+    "total": 25561.86165795813,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62992.58499459414,
+    "total": 20359.10795319295,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62992.58499459414,
+    "total": 19648.194707200084,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 6.834999999999127,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63455.0616581613,
+    "total": 20125.926935931624,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 35.76741817801221,
+    "etaMax": 198.06165816129942,
+    "ms": 3.258399999998801
+   },
+   "ils": {
+    "finish": 62992.58499459414,
+    "total": 19648.194707200084,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2162.210500000001
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62992.58499459414,
+     "total": 19692.651279512975,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 26.66469477787293,
+     "etaMax": 217.58499459413724,
+     "ms": 10000.047899986384,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 32,
+   "diem": 7,
+   "don": 8,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 20.5,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 62979,
+    "total": 9830.590094666666,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62977.03045742091,
+    "total": 9180.627569400072,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62610,
+    "total": 9759.175706510418,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.46710000000166474,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62610,
+    "total": 9759.175706510418,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 14.00895029296862,
+    "etaMax": 86.17570651041751,
+    "ms": 0.39259999999922
+   },
+   "ils": {
+    "finish": 62610,
+    "total": 9759.175706510418,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1731.7379999999976
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62610,
+     "total": 9759.175706510418,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 13.562491959635736,
+     "etaMax": 86.17570651041751,
+     "ms": 9999.95329999365,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 33,
+   "diem": 31,
+   "don": 78,
+   "xeMay": 1,
+   "xeTai": 1,
+   "kg": 350.50000000000006,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64731.38420648148,
+    "total": 12791.01122615741,
+    "unassigned": 49,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64700.77913575675,
+    "total": 12894.141893974338,
+    "unassigned": 48,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64700.77913575675,
+    "total": 12894.141893974338,
+    "unassigned": 48,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 5.536700000004203,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64994.568149903986,
+    "total": 13216.206454064231,
+    "unassigned": 47,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca"
+    ],
+    "etaMean": 74.76221109755059,
+    "etaMax": 225.5681499039856,
+    "ms": 2.6794000000008964
+   },
+   "ils": {
+    "finish": 64501.068598302474,
+    "total": 13776.50949728911,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1478.8779000000068
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64589.716669476256,
+     "total": 13960.087110747925,
+     "unassigned": 34,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 33.78691123678271,
+     "etaMax": 93.37044127166882,
+     "ms": 10000.288300012471,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 34,
+   "diem": 14,
+   "don": 25,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 149.79999999999998,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 61495.283852701905,
+    "total": 17599.510333087754,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61533.34504583333,
+    "total": 18446.95507474966,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61471.03630833333,
+    "total": 17780.141203698993,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.407200000001467,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61705.23322000772,
+    "total": 17147.543997503788,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 7.5166127345678975,
+    "etaMax": 50.37316435185494,
+    "ms": 4.747399999992922
+   },
+   "ils": {
+    "finish": 61206.749616354165,
+    "total": 17005.892879334926,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1995.108500000002
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61206.749616354165,
+     "total": 17027.03484322381,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 10.096877826612035,
+     "etaMax": 58.13361111110862,
+     "ms": 9999.879700015299,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 35,
+   "diem": 38,
+   "don": 42,
+   "xeMay": 4,
+   "xeTai": 2,
+   "kg": 399.49999999999994,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62244.16339174719,
+    "total": 26916.883456073563,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62397.128374141976,
+    "total": 26604.401137595632,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61895.55533157346,
+    "total": 25211.29317596699,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 95.41150000000198,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62348.67368091724,
+    "total": 26931.93495506519,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 24.260812070828077,
+    "etaMax": 88.40893854542082,
+    "ms": 45.36049999999523
+   },
+   "ils": {
+    "finish": 61736.688601987524,
+    "total": 24363.088675166728,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2918.6379000000015
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62553.22855951646,
+     "total": 26363.979969458203,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 17.72818878749188,
+     "etaMax": 75.71198168714909,
+     "ms": 9999.620099988533,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 36,
+   "diem": 21,
+   "don": 51,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 379.8,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 64384.89613642136,
+    "total": 17462.545285679764,
+    "unassigned": 11,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64074.95669579367,
+    "total": 18352.510169720692,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63787.72262185939,
+    "total": 18382.376501353065,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 12.541400000001886,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64458.114688832946,
+    "total": 19908.49501272798,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 34.958678256816604,
+    "etaMax": 130.11468883294583,
+    "ms": 5.018200000005891
+   },
+   "ils": {
+    "finish": 64157.62208379875,
+    "total": 18765.20974015825,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1582.8638999999966
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64823.791950012346,
+     "total": 20054.8625055679,
+     "unassigned": 5,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 3 về sau giờ hết ca"
+     ],
+     "etaMean": 64.29623459742352,
+     "etaMax": 266.7919500123462,
+     "ms": 10000.822300004074,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 37,
+   "diem": 45,
+   "don": 73,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 623.6000000000001,
+   "donChiXeTai": 8,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64774.594409921396,
+    "total": 16591.99074072943,
+    "unassigned": 34,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64626.77294710931,
+    "total": 20208.00827110417,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64479.15087415096,
+    "total": 20247.51932067681,
+    "unassigned": 24,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 29.078699999998207,
+    "lyDo": [
+     "Không kịp trong ca; Vượt số kiện xe chở được",
+     "Vượt tải của mọi xe phù hợp; Vượt số kiện xe chở được",
+     "Vượt tải của mọi xe phù hợp",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64409.066735900924,
+    "total": 20195.069194497213,
+    "unassigned": 23,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 38.23019749339059,
+    "etaMax": 112.06673590092396,
+    "ms": 48.82919999999285
+   },
+   "ils": {
+    "finish": 64132.67115628252,
+    "total": 19307.02879342668,
+    "unassigned": 26,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1995.2242000000115
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64274.565555499044,
+     "total": 19369.910046756195,
+     "unassigned": 25,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 36.01942294322058,
+     "etaMax": 121.75706865838583,
+     "ms": 9999.652999977116,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 38,
+   "diem": 28,
+   "don": 29,
+   "xeMay": 5,
+   "xeTai": 1,
+   "kg": 347.00000000000006,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 8,
+   "greedy": {
+    "finish": 63883.740720068476,
+    "total": 24417.61715968424,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63883.740720068476,
+    "total": 23648.68102184477,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63406.249563416284,
+    "total": 22213.603929910307,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 14.084199999997509,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63406.249563416284,
+    "total": 21791.02737808421,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 35.15334474636294,
+    "etaMax": 211.24956341628422,
+    "ms": 25.205100000006496
+   },
+   "ils": {
+    "finish": 63406.249563416284,
+    "total": 21167.063630650126,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2409.2773000000016
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63406.249563416284,
+     "total": 21882.33921236761,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 30.977136898978266,
+     "etaMax": 211.24956341628422,
+     "ms": 10000.301199994283,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 39,
+   "diem": 11,
+   "don": 26,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 115.7,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61253.64444444445,
+    "total": 18208.56861975309,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61025.20333333333,
+    "total": 19050.11020424383,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 60614.416666666664,
+    "total": 19417.69469182098,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.7340000000112923,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 60614.416666666664,
+    "total": 19417.69469182098,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 2.544337606838011,
+    "etaMax": 15.466111111112696,
+    "ms": 3.6489999999903375
+   },
+   "ils": {
+    "finish": 60614.416666666664,
+    "total": 19417.69469182098,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1780.7603999999992
+   },
+   "ortools": {
+    "10s": {
+     "finish": 60614.416666666664,
+     "total": 19417.69469182098,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 2.544337606838011,
+     "etaMax": 15.466111111112696,
+     "ms": 10000.465199991595,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 40,
+   "diem": 35,
+   "don": 58,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 677.3000000000001,
+   "donChiXeTai": 8,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 64635.60595966702,
+    "total": 19379.45918503614,
+    "unassigned": 15,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64609.239117649,
+    "total": 20478.817278320188,
+    "unassigned": 16,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64585.239117649,
+    "total": 20265.45612011743,
+    "unassigned": 16,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 21.162799999990966,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64533.06149535344,
+    "total": 20641.37249123441,
+    "unassigned": 12,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 58.051185585614405,
+    "etaMax": 138.97264832246583,
+    "ms": 39.761899999997695
+   },
+   "ils": {
+    "finish": 64381.50891978683,
+    "total": 20202.54854505032,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2275.492200000008
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64039.001897582515,
+     "total": 18898.057969394955,
+     "unassigned": 12,
+     "viPham": 1,
+     "viPhamMau": [
+      "đơn 51 bắt đầu giao sau giờ muộn nhất"
+     ],
+     "etaMean": 36.529608483316025,
+     "etaMax": 101.36104153325141,
+     "ms": 9999.901799979853,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 41,
+   "diem": 19,
+   "don": 57,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 697.3,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64643.854014660494,
+    "total": 15092.416720771602,
+    "unassigned": 20,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64643.854014660494,
+    "total": 14462.215947464421,
+    "unassigned": 20,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63950.68252288291,
+    "total": 16585.34016314603,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 8.842000000004191,
+    "lyDo": [
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63950.68252288291,
+    "total": 16585.34016314603,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 32.22586486282346,
+    "etaMax": 85.68252288291114,
+    "ms": 5.951400000005378
+   },
+   "ils": {
+    "finish": 63457.39321159722,
+    "total": 17253.63614157986,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1302.2571999999927
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63950.68252288291,
+     "total": 16585.34016314603,
+     "unassigned": 10,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 32.22586486282346,
+     "etaMax": 85.68252288291114,
+     "ms": 10000.584699999308,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 42,
+   "diem": 43,
+   "don": 93,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 753.9999999999998,
+   "donChiXeTai": 7,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 64144.363956628105,
+    "total": 12004.144455785558,
+    "unassigned": 67,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64582.66537263898,
+    "total": 12710.983772650092,
+    "unassigned": 64,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64582.66537263898,
+    "total": 12710.983772650092,
+    "unassigned": 64,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 14.49330000000191,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64834.96663523299,
+    "total": 14459.281611977778,
+    "unassigned": 62,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "xe 2 về sau giờ hết ca"
+    ],
+    "etaMean": 54.22167842910482,
+    "etaMax": 129.31497674479033,
+    "ms": 8.388399999996182
+   },
+   "ils": {
+    "finish": 64233.153886544555,
+    "total": 12918.598187303483,
+    "unassigned": 58,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1669.2677000000112
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64482.266472247684,
+     "total": 13739.091909852556,
+     "unassigned": 57,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 64.01008318934207,
+     "etaMax": 144.8254376048717,
+     "ms": 10000.17640000442,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 43,
+   "diem": 26,
+   "don": 41,
+   "xeMay": 4,
+   "xeTai": 2,
+   "kg": 176.49999999999997,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62528.58697755936,
+    "total": 26101.156813659465,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61829.14386728933,
+    "total": 23948.951853787315,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61543.71686588215,
+    "total": 22722.588224079853,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 36.47839999999269,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61414.145439382366,
+    "total": 22446.24121891985,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 17.113393279577593,
+    "etaMax": 88.7411356074299,
+    "ms": 22.000799999994342
+   },
+   "ils": {
+    "finish": 61354.00652126828,
+    "total": 21605.24492643067,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2373.0715999999957
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61402.06008758562,
+     "total": 22029.342482963024,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 15.150314392176458,
+     "etaMax": 88.7411356074299,
+     "ms": 10000.130500004161,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 44,
+   "diem": 9,
+   "don": 27,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 181.4,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 62769,
+    "total": 13247.310327160492,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62769,
+    "total": 14733.148648148155,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62769,
+    "total": 14733.148648148155,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.8204999999870779,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62769,
+    "total": 14733.148648148155,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.0640249597437,
+    "etaMax": 89.14864814815519,
+    "ms": 0.71919999999227
+   },
+   "ils": {
+    "finish": 62769,
+    "total": 13121.584277777773,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1500.8166000000056
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62769,
+     "total": 13121.584277777773,
+     "unassigned": 4,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 3.9540338164243503,
+     "etaMax": 25.29166666666424,
+     "ms": 10000.222500006203,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 45,
+   "diem": 33,
+   "don": 73,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 672.5,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64765.670401761316,
+    "total": 22723.05919824622,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64765.670401761316,
+    "total": 23476.291686370605,
+    "unassigned": 23,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64318.980567776176,
+    "total": 25150.75559408284,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 58.22849999999744,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64148.44724880362,
+    "total": 25694.891082311413,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 39.46543018212869,
+    "etaMax": 128.03439250903466,
+    "ms": 31.168600000004517
+   },
+   "ils": {
+    "finish": 64420.727715351386,
+    "total": 24303.559675089607,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1576.6054000000004
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64174.08638501543,
+     "total": 24383.382103874283,
+     "unassigned": 15,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 54.081068827832624,
+     "etaMax": 277.08638501542737,
+     "ms": 10000.247000018135,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 46,
+   "diem": 16,
+   "don": 24,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 240.4,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 6,
+   "greedy": {
+    "finish": 61952,
+    "total": 18182.296693993856,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61952,
+    "total": 18367.84089503205,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61952,
+    "total": 17205.898939364226,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 7.050300000002608,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62011.97148940422,
+    "total": 15947.882691183491,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 15.25664279128614,
+    "etaMax": 66.97148940421903,
+    "ms": 4.827199999999721
+   },
+   "ils": {
+    "finish": 61952,
+    "total": 15854.48835873267,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1957.7455999999947
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61952,
+     "total": 15917.90917625287,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 12.148993692514523,
+     "etaMax": 48.366666203321074,
+     "ms": 10000.512099999469,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 47,
+   "diem": 40,
+   "don": 114,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 759.1000000000003,
+   "donChiXeTai": 6,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61475.939908243825,
+    "total": 3875.939908243825,
+    "unassigned": 102,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61475.939908243825,
+    "total": 3875.939908243825,
+    "unassigned": 102,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64710.040503449585,
+    "total": 7110.040503449585,
+    "unassigned": 100,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.492500000007567,
+    "lyDo": [
+     "Không kịp trong ca",
+     "Vượt số kiện xe chở được",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64710.040503449585,
+    "total": 7110.040503449585,
+    "unassigned": 100,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 55.767838968215074,
+    "etaMax": 145.04050344958523,
+    "ms": 1.022400000001653
+   },
+   "ils": {
+    "finish": 63825.27619025365,
+    "total": 6225.276190253651,
+    "unassigned": 96,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1806.3502000000008
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63216.01884851304,
+     "total": 5616.018848513042,
+     "unassigned": 96,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 31.007579375471526,
+     "etaMax": 89.01884851304203,
+     "ms": 10000.641400023596,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 48,
+   "diem": 23,
+   "don": 49,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 204.69999999999996,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 8,
+   "greedy": {
+    "finish": 63015,
+    "total": 27079.517990978246,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63015,
+    "total": 23159.350930981207,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63015,
+    "total": 20856.828437345328,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 30.182499999995343,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63015,
+    "total": 23113.25434441163,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 16.008537980135973,
+    "etaMax": 79.5471471079727,
+    "ms": 17.8804999999993
+   },
+   "ils": {
+    "finish": 63015,
+    "total": 19719.37661919593,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1989.296199999997
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63052.0356868716,
+     "total": 21925.786994195936,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 22.65425049953848,
+     "etaMax": 82.03568687159714,
+     "ms": 10000.085799983935,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 49,
+   "diem": 6,
+   "don": 8,
+   "xeMay": 4,
+   "xeTai": 2,
+   "kg": 82.4,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 59974.83833333333,
+    "total": 10623.622870370367,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 60089.680745833335,
+    "total": 10213.765468055557,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 59974.83833333333,
+    "total": 10623.622870370367,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.5362000000022817,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 59974.83833333333,
+    "total": 10623.622870370367,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 0.7716666666665333,
+    "etaMax": 6.173333333332266,
+    "ms": 0.42990000000281725
+   },
+   "ils": {
+    "finish": 59974.83833333333,
+    "total": 10623.622870370367,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1554.113400000002
+   },
+   "ortools": {
+    "10s": {
+     "finish": 59974.83833333333,
+     "total": 10623.622870370367,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 0.7716666666665333,
+     "etaMax": 6.173333333332266,
+     "ms": 10004.393599985633,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 50,
+   "diem": 31,
+   "don": 86,
+   "xeMay": 4,
+   "xeTai": 1,
+   "kg": 898.6999999999999,
+   "donChiXeTai": 8,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 64658.01173838885,
+    "total": 30864.766462725267,
+    "unassigned": 18,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64209.23202962963,
+    "total": 26968.91861998191,
+    "unassigned": 17,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64209.23202962963,
+    "total": 26020.629394029762,
+    "unassigned": 17,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 66.51480000000447,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65003.392692513116,
+    "total": 27004.640460325878,
+    "unassigned": 15,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 5 về sau giờ hết ca"
+    ],
+    "etaMean": 53.07370301389216,
+    "etaMax": 410.39269251311634,
+    "ms": 55.06019999999262
+   },
+   "ils": {
+    "finish": 64171.50237037037,
+    "total": 26045.751200885454,
+    "unassigned": 16,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1960.489499999996
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64849.743994290126,
+     "total": 30859.628215025034,
+     "unassigned": 15,
+     "viPham": 2,
+     "viPhamMau": [
+      "đơn 2 bắt đầu giao sau giờ muộn nhất",
+      "xe 5 về sau giờ hết ca"
+     ],
+     "etaMean": 22.359237316740277,
+     "etaMax": 103.74399429012556,
+     "ms": 10003.658300003735,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 51,
+   "diem": 14,
+   "don": 29,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 255.80000000000004,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62456.23055324074,
+    "total": 16118.196784119587,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61813.37565129123,
+    "total": 15332.25183024181,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61617.564123922326,
+    "total": 14486.05334425169,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.6995000000024447,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61643.09799815569,
+    "total": 15780.267622111976,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 20.94740997536202,
+    "etaMax": 131.91866774691152,
+    "ms": 17.668399999995017
+   },
+   "ils": {
+    "finish": 61534.983097222226,
+    "total": 15235.954833639094,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1925.8269
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61643.09799815569,
+     "total": 15665.460119217605,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 15.694545066201908,
+     "etaMax": 131.91866774691152,
+     "ms": 10000.646900007268,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 52,
+   "diem": 38,
+   "don": 52,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 310.6,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 64752.095470078035,
+    "total": 26707.674403178025,
+    "unassigned": 4,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64781.1972974376,
+    "total": 27574.007860924277,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64460.67757731833,
+    "total": 27228.098062070203,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 60.417800000010175,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64358.360586328716,
+    "total": 26190.072145373277,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 43.24661614886687,
+    "etaMax": 136.3407731707921,
+    "ms": 48.22870000000694
+   },
+   "ils": {
+    "finish": 63845.87738074657,
+    "total": 24241.477290133,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2508.662500000006
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63849.64823237424,
+     "total": 24661.986096742185,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 37.28863989510697,
+     "etaMax": 155.3407731707921,
+     "ms": 10000.180400005775,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 53,
+   "diem": 21,
+   "don": 57,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 219,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62438.68274287449,
+    "total": 4838.682742874487,
+    "unassigned": 43,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62438.68274287449,
+    "total": 4838.682742874487,
+    "unassigned": 43,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62438.68274287449,
+    "total": 4838.682742874487,
+    "unassigned": 43,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.9331999999994878,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62438.68274287449,
+    "total": 4838.682742874487,
+    "unassigned": 43,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.396716330249287,
+    "etaMax": 26.682742874487303,
+    "ms": 0.6857000000018161
+   },
+   "ils": {
+    "finish": 64046.95744259029,
+    "total": 6446.95744259029,
+    "unassigned": 40,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1753.4631999999983
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63760.502306273986,
+     "total": 6160.502306273986,
+     "unassigned": 42,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 37.07255166038619,
+     "etaMax": 84.5023062739856,
+     "ms": 9999.715600017225,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 54,
+   "diem": 45,
+   "don": 82,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 527.4000000000001,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 11,
+   "greedy": {
+    "finish": 64682.132771759265,
+    "total": 18705.32808525978,
+    "unassigned": 46,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64798.4707493103,
+    "total": 20676.268627030506,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64684.460433096705,
+    "total": 20087.797507194,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 42.83869999999297,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65197.4709944784,
+    "total": 22105.739480798344,
+    "unassigned": 31,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca"
+    ],
+    "etaMean": 132.46196559035388,
+    "etaMax": 358.4709944783972,
+    "ms": 26.435499999992317
+   },
+   "ils": {
+    "finish": 64761.801703827594,
+    "total": 21257.236926891557,
+    "unassigned": 33,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2046.649900000004
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64716.5246435259,
+     "total": 20927.40504622345,
+     "unassigned": 25,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 37.01576640731512,
+     "etaMax": 97.52464352590323,
+     "ms": 10000.611399998888,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 55,
+   "diem": 28,
+   "don": 36,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 363.99999999999994,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62290.53938276422,
+    "total": 21343.308315126684,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62430.235243055555,
+    "total": 22751.103841960445,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61867.69967304977,
+    "total": 20353.99270356996,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 52.13539999999921,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 61867.69967304977,
+    "total": 20353.99270356996,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.958141121949255,
+    "etaMax": 53.56950151694036,
+    "ms": 78.17859999999928
+   },
+   "ils": {
+    "finish": 61773.63436129128,
+    "total": 20093.799727320977,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2453.5504000000074
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61773.63436129128,
+     "total": 20093.799727320977,
+     "unassigned": 5,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 11.344010207590115,
+     "etaMax": 41.871392894019664,
+     "ms": 10001.056599983713,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 56,
+   "diem": 11,
+   "don": 29,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 231.8,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 1,
+   "greedy": {
+    "finish": 62791.66405339506,
+    "total": 14255.20798569102,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62791.66405339506,
+    "total": 13008.227721149036,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62791.66405339506,
+    "total": 13008.227721149036,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.6851000000024214,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62791.66405339506,
+    "total": 13008.227721149036,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 21.690213117043232,
+    "etaMax": 64.52477886508859,
+    "ms": 1.1105999999999767
+   },
+   "ils": {
+    "finish": 62791.66405339506,
+    "total": 12065.534685745835,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1712.477899999998
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62791.66405339506,
+     "total": 12065.534685745835,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 22.789791408396106,
+     "etaMax": 61.382300774988835,
+     "ms": 10000.47369999811,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 57,
+   "diem": 35,
+   "don": 67,
+   "xeMay": 1,
+   "xeTai": 1,
+   "kg": 654.1,
+   "donChiXeTai": 6,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64778.03918518518,
+    "total": 10653.082111265423,
+    "unassigned": 46,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64695.226114067904,
+    "total": 11181.009351909233,
+    "unassigned": 40,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64488.414435155195,
+    "total": 13669.734156309329,
+    "unassigned": 37,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 6.0099000000045635,
+    "lyDo": [
+     "Không kịp trong ca",
+     "Vượt số kiện xe chở được; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64994.83339591898,
+    "total": 14464.15311707311,
+    "unassigned": 35,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca"
+    ],
+    "etaMean": 71.59309031392945,
+    "etaMax": 311.83339591897675,
+    "ms": 1.6172000000078697
+   },
+   "ils": {
+    "finish": 64776.86769976247,
+    "total": 14155.819312507942,
+    "unassigned": 34,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1665.5917999999947
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64551.209133947545,
+     "total": 13899.040903748304,
+     "unassigned": 29,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 45.960221826364815,
+     "etaMax": 141.20913394754461,
+     "ms": 10000.127100007376,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 58,
+   "diem": 18,
+   "don": 22,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 115.19999999999999,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61149.38411780522,
+    "total": 22224.73270522373,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 60869.473333333335,
+    "total": 21214.074764213074,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 60869.473333333335,
+    "total": 19644.956926887375,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 6.229500000001281,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 60887.08649733334,
+    "total": 18218.414549576068,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 5.5635038151657765,
+    "etaMax": 16.527794664354587,
+    "ms": 7.884099999995669
+   },
+   "ils": {
+    "finish": 60869.473333333335,
+    "total": 18471.122905245655,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2298.6983000000037
+   },
+   "ortools": {
+    "10s": {
+     "finish": 60887.08649733334,
+     "total": 18218.414549576068,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 5.5635038151657765,
+     "etaMax": 16.527794664354587,
+     "ms": 10000.747099984437,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 59,
+   "diem": 42,
+   "don": 102,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 594.0999999999999,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64451.97784074074,
+    "total": 39197.66983428954,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63277.05109375,
+    "total": 37550.43306905825,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63127.52138635847,
+    "total": 36912.85344579598,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 42.03160000000207,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63278.37655529526,
+    "total": 37054.66474533141,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 31.97489442300831,
+    "etaMax": 338.3765552952609,
+    "ms": 74.25969999999506
+   },
+   "ils": {
+    "finish": 62824.43929930861,
+    "total": 35500.19382240408,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2029.6800999999978
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63007.64266472328,
+     "total": 36645.22226916952,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 33.355695797622374,
+     "etaMax": 337.6426647232802,
+     "ms": 10000.278799998341,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 60,
+   "diem": 26,
+   "don": 48,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 284.9,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 64335.72216199203,
+    "total": 25158.030665882354,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64164.85048,
+    "total": 23373.23095262434,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63823.13072,
+    "total": 23408.031104497153,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 15.087700000003679,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63386.91546058025,
+    "total": 22100.754156498617,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 59.52723742107734,
+    "etaMax": 248.1133276000037,
+    "ms": 13.799499999993714
+   },
+   "ils": {
+    "finish": 63130.8833628113,
+    "total": 21900.332679870786,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2311.5687000000034
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63474.035958333334,
+     "total": 21942.698802052313,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 22.610646973172607,
+     "etaMax": 72.62959068439523,
+     "ms": 10000.013199984096,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 61,
+   "diem": 9,
+   "don": 10,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 194.6,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62549.725,
+    "total": 13612.922968950617,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62549.725,
+    "total": 14161.123743108023,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62549.725,
+    "total": 14161.123743108023,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.4894999999960419,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62549.725,
+    "total": 14161.123743108023,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 24.779942232715985,
+    "etaMax": 68.68374310802756,
+    "ms": 0.37690000000293367
+   },
+   "ils": {
+    "finish": 62549.725,
+    "total": 13586.193424419369,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1584.253199999992
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62549.725,
+     "total": 13586.193424419369,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 16.54301256076433,
+     "etaMax": 45.724999999998545,
+     "ms": 10001.089199999114,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 62,
+   "diem": 33,
+   "don": 81,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 581.6,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 9,
+   "greedy": {
+    "finish": 64746.03108728806,
+    "total": 25371.033526923828,
+    "unassigned": 19,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64661.93784259259,
+    "total": 27297.105629719445,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64592.10896541281,
+    "total": 27047.383725997533,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 45.2042999999976,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Vượt số kiện xe chở được; Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64663.62754564266,
+    "total": 27449.262905518706,
+    "unassigned": 7,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 97.20864843055638,
+    "etaMax": 350.62754564265924,
+    "ms": 25.702999999994063
+   },
+   "ils": {
+    "finish": 64254.11516856944,
+    "total": 26278.902036724627,
+    "unassigned": 11,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1963.0369999999966
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64581.77357236349,
+     "total": 26939.645422346475,
+     "unassigned": 4,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 89.84228488624696,
+     "etaMax": 312.77357236349053,
+     "ms": 9999.43070000154,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 63,
+   "diem": 16,
+   "don": 28,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 103.5,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62584.72668888889,
+    "total": 16659.48419921451,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62139.619399228395,
+    "total": 16671.261601949358,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62025.35505392715,
+    "total": 16802.049097006005,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 7.790400000012596,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61733.218105546126,
+    "total": 15953.636235726131,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 13.98300734251695,
+    "etaMax": 47.88763710237254,
+    "ms": 4.164600000003702
+   },
+   "ils": {
+    "finish": 61716.30438044973,
+    "total": 16246.1329611185,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2241.5964999999997
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61733.218105546126,
+     "total": 15835.370136181918,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 15.126024245811484,
+     "etaMax": 37.34073930098384,
+     "ms": 10000.488000019686,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 64,
+   "diem": 40,
+   "don": 43,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 313.1,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 11,
+   "greedy": {
+    "finish": 64795.20058886426,
+    "total": 21368.14149587312,
+    "unassigned": 14,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64707,
+    "total": 21167.527983181324,
+    "unassigned": 20,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64755.52894035243,
+    "total": 21266.4010672562,
+    "unassigned": 11,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 31.9204000000027,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65064.60799996307,
+    "total": 21864.661700697834,
+    "unassigned": 8,
+    "viPham": 4,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca",
+     "đơn 21 bắt đầu giao sau giờ muộn nhất",
+     "đơn 42 bắt đầu giao sau giờ muộn nhất"
+    ],
+    "etaMean": 63.092313527363046,
+    "etaMax": 301.6079999630674,
+    "ms": 32.72720000000845
+   },
+   "ils": {
+    "finish": 64569.183099094,
+    "total": 20336.783149156632,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2273.137600000002
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64860.455143709536,
+     "total": 21314.96720368081,
+     "unassigned": 6,
+     "viPham": 2,
+     "viPhamMau": [
+      "xe 3 về sau giờ hết ca",
+      "đơn 42 bắt đầu giao sau giờ muộn nhất"
+     ],
+     "etaMean": 79.20725715161647,
+     "etaMax": 338.45514370953606,
+     "ms": 10000.528700009454,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 65,
+   "diem": 23,
+   "don": 55,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 304.00000000000006,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62800.55427937033,
+    "total": 20391.601285208875,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62443.5109356713,
+    "total": 22867.542284564952,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61894.74711153418,
+    "total": 20551.648392518473,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 66.48219999999856,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 61899.82862671521,
+    "total": 20507.661516032837,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 11.218339893328052,
+    "etaMax": 30.463172296294942,
+    "ms": 17.053799999994226
+   },
+   "ils": {
+    "finish": 61894.74711153418,
+    "total": 20551.648392518473,
+    "unassigned": 9,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2309.5622000000003
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61899.82862671521,
+     "total": 20507.661516032837,
+     "unassigned": 9,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 11.218339893328052,
+     "etaMax": 30.463172296294942,
+     "ms": 10004.43030000315,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 66,
+   "diem": 6,
+   "don": 10,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 165.49999999999997,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 1,
+   "greedy": {
+    "finish": 61469.7406065679,
+    "total": 10006.905719993832,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61469.7406065679,
+    "total": 10006.905719993832,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61469.7406065679,
+    "total": 10006.905719993832,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.22219999998924322,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61469.7406065679,
+    "total": 10006.905719993832,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.899291111112689,
+    "etaMax": 23.840622222225647,
+    "ms": 0.1902000000118278
+   },
+   "ils": {
+    "finish": 61469.7406065679,
+    "total": 10006.905719993832,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1633.8827999999921
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61469.7406065679,
+     "total": 10006.905719993832,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 10.899291111112689,
+     "etaMax": 23.840622222225647,
+     "ms": 10000.142999982927,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 67,
+   "diem": 30,
+   "don": 30,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 206.9,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64415.4045116367,
+    "total": 20219.44958134497,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64497.561360209875,
+    "total": 19557.604696446353,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63785.66651646319,
+    "total": 18457.353340743095,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 41.83859999998822,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63634.40241388811,
+    "total": 17573.551485225078,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 33.48567982982912,
+    "etaMax": 102.61041888086038,
+    "ms": 25.072099999990314
+   },
+   "ils": {
+    "finish": 63575.7026209,
+    "total": 17692.426345043918,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2438.0957000000053
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63411.78635665179,
+     "total": 17049.964111108085,
+     "unassigned": 1,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 31.420951893327583,
+     "etaMax": 96.50781938544242,
+     "ms": 10000.67300000228,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 68,
+   "diem": 13,
+   "don": 30,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 283.2,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 1,
+   "greedy": {
+    "finish": 64763.88521435185,
+    "total": 7163.8852143518525,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64763.88521435185,
+    "total": 7163.8852143518525,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64763.88521435185,
+    "total": 7163.8852143518525,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.479300000006333,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64763.88521435185,
+    "total": 7163.8852143518525,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 33.394113017430165,
+    "etaMax": 67.88521435185248,
+    "ms": 0.438800000003539
+   },
+   "ils": {
+    "finish": 63598.86281680216,
+    "total": 5998.8628168021605,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2009.235400000005
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63598.86281680216,
+     "total": 5998.8628168021605,
+     "unassigned": 13,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 20.686552837898915,
+     "etaMax": 87.86281680216052,
+     "ms": 10001.143499976024,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 69,
+   "diem": 38,
+   "don": 61,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 360.60000000000014,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62390.652493991,
+    "total": 30618.975311194845,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63302.140383820304,
+    "total": 36469.09641317676,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62162.24122571419,
+    "total": 31056.618779536162,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 129.90360000001965,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62310.50439614432,
+    "total": 30917.233073083786,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 31.634786584511634,
+    "etaMax": 378.1750126753177,
+    "ms": 98.65320000000065
+   },
+   "ils": {
+    "finish": 61954.58974400353,
+    "total": 29649.8611582542,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2312.4407000000065
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62184.09225862185,
+     "total": 29034.99476119205,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 36.54460046984807,
+     "etaMax": 417.0922586218512,
+     "ms": 10000.50170000759,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 70,
+   "diem": 21,
+   "don": 62,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 745.0000000000001,
+   "donChiXeTai": 7,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 64233.46692361111,
+    "total": 17939.06051170126,
+    "unassigned": 21,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63893.30436296296,
+    "total": 18796.050694853635,
+    "unassigned": 21,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63893.30436296296,
+    "total": 18796.050694853635,
+    "unassigned": 21,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 7.361899999988964,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63893.30436296296,
+    "total": 18796.050694853635,
+    "unassigned": 21,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 33.30204866101228,
+    "etaMax": 109.6262901234586,
+    "ms": 4.816800000000512
+   },
+   "ils": {
+    "finish": 63065.68535015239,
+    "total": 16106.707825545811,
+    "unassigned": 21,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1527.858200000017
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63065.68535015239,
+     "total": 16106.707825545811,
+     "unassigned": 21,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 18.106514246035303,
+     "etaMax": 59.76450730315264,
+     "ms": 10000.503599992953,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 71,
+   "diem": 45,
+   "don": 92,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 561.7,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64704.73393333333,
+    "total": 19248.523649948555,
+    "unassigned": 55,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64787.481944444444,
+    "total": 20891.313210263703,
+    "unassigned": 51,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64792.46402471576,
+    "total": 21548.1254713733,
+    "unassigned": 47,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 30.393300000025192,
+    "lyDo": [
+     "Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64983.80180011932,
+    "total": 21447.570982154815,
+    "unassigned": 38,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca"
+    ],
+    "etaMean": 76.46052946327688,
+    "etaMax": 257.8018001193195,
+    "ms": 36.998300000006566
+   },
+   "ils": {
+    "finish": 64373.96456566953,
+    "total": 20039.534235952313,
+    "unassigned": 37,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1921.4791999999725
+   },
+   "ortools": {
+    "10s": {
+     "finish": 65286.417411694456,
+     "total": 21469.93602441543,
+     "unassigned": 32,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 2 về sau giờ hết ca"
+     ],
+     "etaMean": 190.19857440296073,
+     "etaMax": 772.417411694456,
+     "ms": 10000.147000013385,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 72,
+   "diem": 28,
+   "don": 43,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 150.19999999999996,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 6,
+   "greedy": {
+    "finish": 64731.812946909726,
+    "total": 21256.95523923476,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64740.91445257018,
+    "total": 20979.836239551252,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64375.39964350551,
+    "total": 19987.462204187752,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 63.029899999994086,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65284.55792485211,
+    "total": 22268.139441347885,
+    "unassigned": 1,
+    "viPham": 3,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "xe 2 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca"
+    ],
+    "etaMean": 114.56154862108936,
+    "etaMax": 458.55792485210986,
+    "ms": 30.788899999985006
+   },
+   "ils": {
+    "finish": 64251.997495085736,
+    "total": 19464.479030970375,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2344.7451
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64534.530980982025,
+     "total": 20497.172321217462,
+     "unassigned": 1,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 70.81442213373487,
+     "etaMax": 323.53098098202463,
+     "ms": 10000.043699983507,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 73,
+   "diem": 11,
+   "don": 32,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 278.5,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64378.67841111111,
+    "total": 15820.525103239372,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62208.69616609259,
+    "total": 12892.489692886003,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62208.69616609259,
+    "total": 12887.306474628065,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.1538000000000466,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62317.61541455762,
+    "total": 13165.595041452885,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 18.830094039338974,
+    "etaMax": 69.1033520248966,
+    "ms": 1.3471999999892432
+   },
+   "ils": {
+    "finish": 62120.41720344496,
+    "total": 12551.546746062239,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1613.356700000004
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62317.61541455762,
+     "total": 13086.908892872947,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 16.225495706725724,
+     "etaMax": 63.41720344495843,
+     "ms": 10001.113400008762,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 74,
+   "diem": 35,
+   "don": 76,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 883.4999999999998,
+   "donChiXeTai": 7,
+   "diemCoKhungGio": 9,
+   "greedy": {
+    "finish": 64706.73399618673,
+    "total": 31535.64157383119,
+    "unassigned": 8,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64533.15329834446,
+    "total": 30882.3251053938,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64557.98630880556,
+    "total": 30976.72816170423,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 29.989300000015646,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64330.91682505208,
+    "total": 32273.657832856807,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 34.27446116313346,
+    "etaMax": 148.91682505208155,
+    "ms": 107.31070000000182
+   },
+   "ils": {
+    "finish": 64254,
+    "total": 31263.364056524304,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1934.2938999999897
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64641.70270524691,
+     "total": 30533.312507988696,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 27.567239601104646,
+     "etaMax": 95.5807658676058,
+     "ms": 10001.544400001876,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 75,
+   "diem": 18,
+   "don": 26,
+   "xeMay": 5,
+   "xeTai": 1,
+   "kg": 92.89999999999999,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61661.75997657806,
+    "total": 22386.394017575803,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61626.65723900399,
+    "total": 22684.028982312753,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61186.06271797839,
+    "total": 18267.49547878561,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 25.425400000007357,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61186.06271797839,
+    "total": 19475.174361746882,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 6.900125176875568,
+    "etaMax": 34.899379708505876,
+    "ms": 10.857399999978952
+   },
+   "ils": {
+    "finish": 61076.42670469534,
+    "total": 20267.376124836803,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2344.3508999999904
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61244.689542772634,
+     "total": 20648.230446922054,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 6.650787441132986,
+     "etaMax": 36.78657939967525,
+     "ms": 9999.931199999992,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 76,
+   "diem": 42,
+   "don": 112,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 1036.8,
+   "donChiXeTai": 10,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 64237.62056296296,
+    "total": 16789.036661283164,
+    "unassigned": 69,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64766.93199078574,
+    "total": 18419.148018474363,
+    "unassigned": 65,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64245.4801983373,
+    "total": 19780.68545887275,
+    "unassigned": 62,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 23.324099999997998,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt số kiện xe chở được; Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt số kiện xe chở được; Vượt tải của mọi xe phù hợp",
+     "Vượt tải của mọi xe phù hợp; Vượt số kiện xe chở được",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64748.897824760796,
+    "total": 21352.266588585888,
+    "unassigned": 57,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 51.02933309527302,
+    "etaMax": 143.89782476079563,
+    "ms": 34.9829000000027
+   },
+   "ils": {
+    "finish": 63887.72834320108,
+    "total": 18538.23209862456,
+    "unassigned": 59,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1529.2940999999992
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64304.47332222465,
+     "total": 20009.512384349742,
+     "unassigned": 55,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 40.88415859585943,
+     "etaMax": 131.47332222465047,
+     "ms": 10000.15180002083,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 77,
+   "diem": 25,
+   "don": 52,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 393.5999999999999,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 63900.394831747406,
+    "total": 22796.26754104266,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62853.20783414641,
+    "total": 18492.990848002242,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62332.53129268671,
+    "total": 18577.124781587925,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 33.66149999998743,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62332.6165510032,
+    "total": 18137.219281512356,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 20.45231072273171,
+    "etaMax": 72.61655100320058,
+    "ms": 9.366299999994226
+   },
+   "ils": {
+    "finish": 62276.11504525769,
+    "total": 18512.133419614373,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2238.4446999999927
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62352.77682775355,
+     "total": 18433.01181162353,
+     "unassigned": 13,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 17.410810831193373,
+     "etaMax": 91.7768277535506,
+     "ms": 9999.838699994143,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 78,
+   "diem": 9,
+   "don": 12,
+   "xeMay": 5,
+   "xeTai": 1,
+   "kg": 313,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 64722.15,
+    "total": 13667.061406913585,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64722.15,
+    "total": 15798.329382850374,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64722.15,
+    "total": 13667.061406913585,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.9101000000082422,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 65958.41444637346,
+    "total": 14903.325853287039,
+    "unassigned": 0,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 6 về sau giờ hết ca"
+    ],
+    "etaMean": 42.60349228009303,
+    "etaMax": 109.91140691358305,
+    "ms": 0.8417999999946915
+   },
+   "ils": {
+    "finish": 64722.15,
+    "total": 13667.061406913585,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1571.1658999999927
+   },
+   "ortools": {
+    "10s": {
+     "finish": 65958.41444637346,
+     "total": 14903.325853287039,
+     "unassigned": 0,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 6 về sau giờ hết ca"
+     ],
+     "etaMean": 42.60349228009303,
+     "etaMax": 109.91140691358305,
+     "ms": 10000.605900015216,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 79,
+   "diem": 33,
+   "don": 90,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 673.9,
+   "donChiXeTai": 7,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64648.2585828498,
+    "total": 18488.294612721074,
+    "unassigned": 35,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64710.752893223595,
+    "total": 20701.905904286454,
+    "unassigned": 32,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64694.42234154455,
+    "total": 20415.39839476365,
+    "unassigned": 29,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 12.46950000000652,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65195.63330913457,
+    "total": 20959.662249671353,
+    "unassigned": 27,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca"
+    ],
+    "etaMean": 116.0329879012481,
+    "etaMax": 394.6333091345732,
+    "ms": 28.346500000014203
+   },
+   "ils": {
+    "finish": 64758.83259859362,
+    "total": 20221.729382422905,
+    "unassigned": 29,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1709.7759999999835
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64774.21871400652,
+     "total": 19730.98636151426,
+     "unassigned": 25,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 78.95037754868815,
+     "etaMax": 434.2187140065216,
+     "ms": 10000.619700003881,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 80,
+   "diem": 16,
+   "don": 32,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 137.29999999999998,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 3,
+   "greedy": {
+    "finish": 62954,
+    "total": 20407.87145634131,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62646,
+    "total": 18167.23625354418,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62646,
+    "total": 15114.179038375936,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 6.045100000017555,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62646,
+    "total": 15926.41637092409,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 12.151063710676453,
+    "etaMax": 33.675948973082996,
+    "ms": 6.357300000003306
+   },
+   "ils": {
+    "finish": 62646,
+    "total": 14684.997373240985,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1974.044499999989
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62646,
+     "total": 14684.997373240985,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 18.37951135524372,
+     "etaMax": 69.32142426790233,
+     "ms": 10000.107600004412,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 81,
+   "diem": 40,
+   "don": 53,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 481.29999999999995,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 63773.74948105953,
+    "total": 28327.35832265816,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64024.35337864502,
+    "total": 31342.805402453603,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63532.22762513462,
+    "total": 28710.72552215105,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 96.4372999999905,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64096.8599119509,
+    "total": 31421.954687954312,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 47.364626152692544,
+    "etaMax": 248.85991195090173,
+    "ms": 43.40280000001076
+   },
+   "ils": {
+    "finish": 63220.647270863956,
+    "total": 27890.391286102655,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2248.0841000000073
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63168.916859642646,
+     "total": 27300.050524237384,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 41.49527624622344,
+     "etaMax": 167.91685964264616,
+     "ms": 10000.269699987257,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 82,
+   "diem": 23,
+   "don": 61,
+   "xeMay": 1,
+   "xeTai": 1,
+   "kg": 499.6000000000001,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 3,
+   "greedy": {
+    "finish": 64603.47420893338,
+    "total": 11258.270443308385,
+    "unassigned": 34,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64603.47420893338,
+    "total": 11258.270443308385,
+    "unassigned": 34,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64603.47420893338,
+    "total": 11258.270443308385,
+    "unassigned": 34,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.549300000013318,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65038.10726529112,
+    "total": 14711.907780805006,
+    "unassigned": 30,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "xe 2 về sau giờ hết ca"
+    ],
+    "etaMean": 110.12378067467004,
+    "etaMax": 318.1072652911171,
+    "ms": 1.8851999999897089
+   },
+   "ils": {
+    "finish": 64094.192204094325,
+    "total": 12959.368507383333,
+    "unassigned": 24,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1680.1159000000043
+   },
+   "ortools": {
+    "10s": {
+     "finish": 65057.44475496784,
+     "total": 14400.946731038406,
+     "unassigned": 21,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 2 về sau giờ hết ca"
+     ],
+     "etaMean": 46.45573522145442,
+     "etaMax": 228.44475496783707,
+     "ms": 10000.634899974102,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 83,
+   "diem": 6,
+   "don": 12,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 133.59999999999997,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 60949.040952721836,
+    "total": 6039.300552721834,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 60601.09046666667,
+    "total": 5186.563035185187,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 60601.09046666667,
+    "total": 5186.563035185187,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.31219999998575076,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 60601.09046666667,
+    "total": 5186.563035185187,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 3.9387777777767043,
+    "etaMax": 8.71333333333314,
+    "ms": 0.3177000000141561
+   },
+   "ils": {
+    "finish": 60601.09046666667,
+    "total": 5186.563035185187,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1683.352899999998
+   },
+   "ortools": {
+    "10s": {
+     "finish": 60601.09046666667,
+     "total": 5186.563035185187,
+     "unassigned": 2,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 3.9387777777767043,
+     "etaMax": 8.71333333333314,
+     "ms": 10001.021600008244,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 84,
+   "diem": 30,
+   "don": 37,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 282.3,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 61791.64994626794,
+    "total": 4191.649946267942,
+    "unassigned": 32,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61791.64994626794,
+    "total": 4191.649946267942,
+    "unassigned": 32,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64755.627427279825,
+    "total": 7155.6274272798255,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.026400000002468,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64914.627427279825,
+    "total": 7314.6274272798255,
+    "unassigned": 28,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 60.64880562899634,
+    "etaMax": 164.6274272798255,
+    "ms": 0.8730999999970663
+   },
+   "ils": {
+    "finish": 64486.092711531426,
+    "total": 6886.092711531426,
+    "unassigned": 24,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2111.5499999999884
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64509.43138948109,
+     "total": 6909.431389481091,
+     "unassigned": 22,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 57.75675359963546,
+     "etaMax": 164.43138948109117,
+     "ms": 10001.31859999965,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 85,
+   "diem": 13,
+   "don": 34,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 235.50000000000006,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 63617.47954950746,
+    "total": 13750.961792825903,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62373.201115173615,
+    "total": 13456.630519010207,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62103.70744055728,
+    "total": 13010.938142605992,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 8.000700000004144,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62103.70744055728,
+    "total": 13010.938142605992,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 15.218904772083173,
+    "etaMax": 45.69235555555497,
+    "ms": 4.842999999993481
+   },
+   "ils": {
+    "finish": 62051.92790042079,
+    "total": 13009.86416408034,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1759.350999999995
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62051.92790042079,
+     "total": 13009.86416408034,
+     "unassigned": 5,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 15.540568294025935,
+     "etaMax": 49.92790042079287,
+     "ms": 10000.064699997893,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 86,
+   "diem": 37,
+   "don": 69,
+   "xeMay": 1,
+   "xeTai": 1,
+   "kg": 434.3999999999999,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 64703.65532092721,
+    "total": 11767.371238816537,
+    "unassigned": 43,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64628.285349030346,
+    "total": 12454.847437315904,
+    "unassigned": 47,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64747.58141860082,
+    "total": 12574.14350688638,
+    "unassigned": 44,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 5.044300000008661,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65657.74583333333,
+    "total": 15126.34308766247,
+    "unassigned": 39,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca",
+     "đơn 7 bắt đầu giao sau giờ muộn nhất"
+    ],
+    "etaMean": 68.17765604344604,
+    "etaMax": 172.59725432913547,
+    "ms": 7.707699999999022
+   },
+   "ils": {
+    "finish": 64153.93933993156,
+    "total": 13045.188096322709,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1848.5263999999734
+   },
+   "ortools": {
+    "10s": {
+     "finish": 65059.633523896926,
+     "total": 13855.927676372354,
+     "unassigned": 29,
+     "viPham": 2,
+     "viPhamMau": [
+      "đơn 68 bắt đầu giao sau giờ muộn nhất",
+      "xe 2 về sau giờ hết ca"
+     ],
+     "etaMean": 65.46202681032901,
+     "etaMax": 306.6335238969259,
+     "ms": 9999.94589999551,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 87,
+   "diem": 20,
+   "don": 23,
+   "xeMay": 3,
+   "xeTai": 2,
+   "kg": 111.8,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61961.09259646447,
+    "total": 18580.273615978855,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62095.24458762199,
+    "total": 21363.179803100145,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61609.50597055556,
+    "total": 19387.396376367942,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 17.008600000001024,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62150.73814255401,
+    "total": 21126.602091497407,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 15.854984493470313,
+    "etaMax": 70.97560617284034,
+    "ms": 3.944599999987986
+   },
+   "ils": {
+    "finish": 61518.333819375475,
+    "total": 18915.361664641634,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2366.396999999997
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61518.333819375475,
+     "total": 18973.334180846912,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 13.422519121747705,
+     "etaMax": 98.12899037646275,
+     "ms": 10000.046299974201,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 88,
+   "diem": 45,
+   "don": 101,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 1057.5,
+   "donChiXeTai": 13,
+   "diemCoKhungGio": 9,
+   "greedy": {
+    "finish": 64722.44079861111,
+    "total": 19050.329020040823,
+    "unassigned": 55,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64766.64899327847,
+    "total": 21204.814129809623,
+    "unassigned": 51,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64698.92712156298,
+    "total": 20911.28917383517,
+    "unassigned": 49,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 45.35579999999027,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca; Không kịp khung giờ khách hẹn",
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca; Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64732,
+    "total": 20783.255723193375,
+    "unassigned": 49,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 30.036108269111608,
+    "etaMax": 138.14586691100703,
+    "ms": 31.351499999989755
+   },
+   "ils": {
+    "finish": 64134.21692793907,
+    "total": 19499.219558675162,
+    "unassigned": 50,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1829.2227999999886
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64945.81948897744,
+     "total": 21426.16413126453,
+     "unassigned": 37,
+     "viPham": 2,
+     "viPhamMau": [
+      "xe 2 về sau giờ hết ca",
+      "xe 3 về sau giờ hết ca"
+     ],
+     "etaMean": 53.31533898283544,
+     "etaMax": 150.8194889774386,
+     "ms": 10000.261400011368,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 89,
+   "diem": 28,
+   "don": 50,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 316.4000000000001,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62725.707793538706,
+    "total": 5125.707793538706,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62725.707793538706,
+    "total": 5125.707793538706,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62725.707793538706,
+    "total": 5125.707793538706,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.1523000000161119,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64874.51361164062,
+    "total": 7274.513611640621,
+    "unassigned": 38,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 74.7793061979143,
+    "etaMax": 165.5136116406211,
+    "ms": 0.8554000000003725
+   },
+   "ils": {
+    "finish": 64250.32954589302,
+    "total": 6650.329545893022,
+    "unassigned": 32,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1840.4249999999884
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64734.848930770066,
+     "total": 7134.848930770066,
+     "unassigned": 32,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 80.362207844853,
+     "etaMax": 164.84893077006564,
+     "ms": 10000.356900010956,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 90,
+   "diem": 11,
+   "don": 12,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 39.9,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 62224.94640324074,
+    "total": 12299.126353555861,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61682.53652886728,
+    "total": 11184.140387122767,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61662.388900520666,
+    "total": 11128.840861364282,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.1441000000049826,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62209.36739052679,
+    "total": 13171.601433538453,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 21.885804192205494,
+    "etaMax": 129.36739052679332,
+    "ms": 0.7082999999984168
+   },
+   "ils": {
+    "finish": 61662.388900520666,
+    "total": 11128.840861364282,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1713.6600000000035
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61662.388900520666,
+     "total": 11199.824582002148,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 13.981596241303123,
+     "etaMax": 74.25,
+     "ms": 10000.087700027507,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 91,
+   "diem": 35,
+   "don": 85,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 484.9999999999999,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64739.08783451003,
+    "total": 15601.322653308489,
+    "unassigned": 41,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64793.64945020116,
+    "total": 17233.477870303774,
+    "unassigned": 44,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64797.33208879887,
+    "total": 20659.601349442768,
+    "unassigned": 37,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 8.920000000012806,
+    "lyDo": [
+     "Không kịp trong ca; Vượt tải của mọi xe phù hợp",
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65037.603302699215,
+    "total": 21390.39103729606,
+    "unassigned": 34,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 3 về sau giờ hết ca"
+    ],
+    "etaMean": 133.88198027422456,
+    "etaMax": 449.6033026992154,
+    "ms": 16.860799999994924
+   },
+   "ils": {
+    "finish": 64631.36052589454,
+    "total": 21064.26069568062,
+    "unassigned": 28,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1615.4335999999894
+   },
+   "ortools": {
+    "10s": {
+     "finish": 65587.25975276994,
+     "total": 21855.727118124763,
+     "unassigned": 23,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 3 về sau giờ hết ca"
+     ],
+     "etaMean": 154.64435136997946,
+     "etaMax": 975.25975276994,
+     "ms": 10000.119200005429,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 92,
+   "diem": 18,
+   "don": 31,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 242.39999999999998,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 5,
+   "greedy": {
+    "finish": 63683.07761574799,
+    "total": 17060.09666885255,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63465.242466489195,
+    "total": 16983.412806311928,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63465.242466489195,
+    "total": 16983.412806311928,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.8932999999960884,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63877.74863448079,
+    "total": 18056.754181664073,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 64.37598675427346,
+    "etaMax": 549.7486344807912,
+    "ms": 14.354300000006333
+   },
+   "ils": {
+    "finish": 63272.34847183895,
+    "total": 16698.998689608496,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2007.2694999999949
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63424.39359960405,
+     "total": 16949.466143716818,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 24.391736037208652,
+     "etaMax": 132.39359960405272,
+     "ms": 10000.287700007902,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 93,
+   "diem": 42,
+   "don": 43,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 271.7,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62038.328736740645,
+    "total": 4438.328736740645,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62038.328736740645,
+    "total": 4438.328736740645,
+    "unassigned": 36,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64722.001337744296,
+    "total": 7122.001337744296,
+    "unassigned": 34,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.291899999981979,
+    "lyDo": [
+     "Không kịp trong ca",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64943.86836863831,
+    "total": 7343.868368638308,
+    "unassigned": 33,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 71.73573848999222,
+    "etaMax": 164.8683686383083,
+    "ms": 1.61099999997532
+   },
+   "ils": {
+    "finish": 64721.189759809386,
+    "total": 7121.189759809386,
+    "unassigned": 29,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2141.060199999978
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64808.65633747411,
+     "total": 7208.656337474109,
+     "unassigned": 28,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 1 về sau giờ hết ca"
+     ],
+     "etaMean": 67.60198009448116,
+     "etaMax": 157.65633747410902,
+     "ms": 10001.31560000591,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 94,
+   "diem": 25,
+   "don": 59,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 490.9,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 5,
+   "greedy": {
+    "finish": 64049.01475192901,
+    "total": 24769.541816516896,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64298.555292137964,
+    "total": 23787.59718229204,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63837.00445200618,
+    "total": 23048.92821743329,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 29.61019999999553,
+    "lyDo": [
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64277.36256049383,
+    "total": 23781.35092521667,
+    "unassigned": 2,
+    "viPham": 1,
+    "viPhamMau": [
+     "đơn 54 bắt đầu giao sau giờ muộn nhất"
+    ],
+    "etaMean": 53.29416673819268,
+    "etaMax": 556.3625604938279,
+    "ms": 31.41940000001341
+   },
+   "ils": {
+    "finish": 63837.00445200618,
+    "total": 22589.817277500784,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2096.315799999982
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64277.36256049383,
+     "total": 22730.21368286061,
+     "unassigned": 2,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 50.37878849489623,
+     "etaMax": 556.3625604938279,
+     "ms": 10000.550899974769,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 95,
+   "diem": 8,
+   "don": 13,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 36.6,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61295.255,
+    "total": 12671.17634340078,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61295.255,
+    "total": 12759.57849773534,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61295.255,
+    "total": 12147.39114111106,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.143899999995483,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61295.255,
+    "total": 12147.39114111106,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 3.341483140496376,
+    "etaMax": 21.412767576453916,
+    "ms": 1.0425000000104774
+   },
+   "ils": {
+    "finish": 61295.255,
+    "total": 12147.39114111106,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1662.1867999999959
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61295.255,
+     "total": 12147.39114111106,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 3.341483140496376,
+     "etaMax": 21.412767576453916,
+     "ms": 10000.261399982264,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 96,
+   "diem": 32,
+   "don": 95,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 950.8,
+   "donChiXeTai": 8,
+   "diemCoKhungGio": 12,
+   "greedy": {
+    "finish": 64259,
+    "total": 17340.741753797112,
+    "unassigned": 47,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64657.29879563722,
+    "total": 20872.528095090027,
+    "unassigned": 42,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64423.011082248275,
+    "total": 19727.07872410296,
+    "unassigned": 38,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 26.263699999981327,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn",
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp trong ca; Không kịp khung giờ khách hẹn"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64639.18000601242,
+    "total": 20657.504535762724,
+    "unassigned": 33,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 41.62120828370673,
+    "etaMax": 126.77943750000122,
+    "ms": 32.40249999999651
+   },
+   "ils": {
+    "finish": 64137,
+    "total": 19281.803473886648,
+    "unassigned": 39,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1595.031799999997
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64948.21878810716,
+     "total": 20322.369431255305,
+     "unassigned": 36,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 3 về sau giờ hết ca"
+     ],
+     "etaMean": 129.2289228345776,
+     "etaMax": 491.2187881071586,
+     "ms": 10000.695199996699,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 97,
+   "diem": 16,
+   "don": 36,
+   "xeMay": 4,
+   "xeTai": 1,
+   "kg": 312,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61714.10990885417,
+    "total": 18555.874837417316,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61714.10990885417,
+    "total": 16923.158809177687,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61714.10990885417,
+    "total": 16918.026791886958,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.3043999999936204,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 61714.10990885417,
+    "total": 17073.55687315957,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 42.382291466208294,
+    "etaMax": 246.00156250000146,
+    "ms": 2.1555999999982305
+   },
+   "ils": {
+    "finish": 61714.10990885417,
+    "total": 16610.875097910233,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1910.8203000000212
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61714.10990885417,
+     "total": 16855.974565474477,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 42.32021721856836,
+     "etaMax": 246.00156250000146,
+     "ms": 10000.493100000313,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 98,
+   "diem": 40,
+   "don": 63,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 468.60000000000014,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 9,
+   "greedy": {
+    "finish": 64623.58527963116,
+    "total": 23804.43412668341,
+    "unassigned": 17,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64646.578055555554,
+    "total": 28057.833231440476,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64646.578055555554,
+    "total": 28102.13747502979,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 68.11050000000978,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Vượt số kiện xe chở được; Không kịp trong ca",
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65021.436318814835,
+    "total": 29101.10575894639,
+    "unassigned": 2,
+    "viPham": 3,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca",
+     "xe 4 về sau giờ hết ca"
+    ],
+    "etaMean": 78.55153478324935,
+    "etaMax": 308.4363188148345,
+    "ms": 128.04329999999027
+   },
+   "ils": {
+    "finish": 64119.82939423168,
+    "total": 25479.619499016546,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2195.4695000000065
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64966.90886427083,
+     "total": 27801.000137552946,
+     "unassigned": 0,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 4 về sau giờ hết ca"
+     ],
+     "etaMean": 105.37271646197469,
+     "etaMax": 473.90886427083024,
+     "ms": 10000.058100005845,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 99,
+   "diem": 23,
+   "don": 67,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 688.8999999999999,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64245.142596298356,
+    "total": 23646.852594923315,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63012.601144094944,
+    "total": 21028.014661766705,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62884.45110076475,
+    "total": 20690.130324167767,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 9.91380000000936,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62884.45110076475,
+    "total": 20690.130324167767,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 20.246460997407546,
+    "etaMax": 71.45110076475248,
+    "ms": 5.763399999996182
+   },
+   "ils": {
+    "finish": 62884.45110076475,
+    "total": 20617.941455000066,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2043.8077999999805
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62884.45110076475,
+     "total": 20617.941455000066,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 21.60013850149134,
+     "etaMax": 71.45110076475248,
+     "ms": 10000.28680000105,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 100,
+   "diem": 6,
+   "don": 13,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 27.8,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 62242.55492916667,
+    "total": 10525.377845833333,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62161,
+    "total": 12652.020495562509,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62161,
+    "total": 12652.020495562509,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.31630000000586733,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62667.1327037037,
+    "total": 12365.896245370364,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 19.31512820512804,
+    "etaMax": 72.18888888888614,
+    "ms": 0.4364999999816064
+   },
+   "ils": {
+    "finish": 62161,
+    "total": 8718.61898054913,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1754.4049000000232
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62161,
+     "total": 8718.61898054913,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 12.18863226495887,
+     "etaMax": 28.573332407409907,
+     "ms": 10000.073400005931,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 101,
+   "diem": 30,
+   "don": 45,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 389.09999999999997,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64787.03359575097,
+    "total": 12452.62657035573,
+    "unassigned": 21,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64774.685013585695,
+    "total": 14002.806052422668,
+    "unassigned": 12,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64774.685013585695,
+    "total": 13993.218575211213,
+    "unassigned": 12,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 6.926000000006752,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp",
+     "Không kịp trong ca; Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64807.08745511338,
+    "total": 14303.097412753319,
+    "unassigned": 11,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca"
+    ],
+    "etaMean": 34.499143293180914,
+    "etaMax": 99.08745511338202,
+    "ms": 7.050500000012107
+   },
+   "ils": {
+    "finish": 64774.8163186099,
+    "total": 14166.170449487152,
+    "unassigned": 10,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1865.796399999992
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64037.33308335091,
+     "total": 12699.05282985553,
+     "unassigned": 17,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 40.6739936052979,
+     "etaMax": 161.33308335090987,
+     "ms": 10000.339899997925,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 102,
+   "diem": 13,
+   "don": 37,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 225.1,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 62610,
+    "total": 7696.75,
+    "unassigned": 23,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62610,
+    "total": 8014.175811201989,
+    "unassigned": 20,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62534.01337439489,
+    "total": 9829.422926478226,
+    "unassigned": 12,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.440600000001723,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62504.06440719843,
+    "total": 9342.411920545586,
+    "unassigned": 12,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 24.947778520575085,
+    "etaMax": 61.06440719842794,
+    "ms": 2.2119999999995343
+   },
+   "ils": {
+    "finish": 62415.41080766011,
+    "total": 9255.838001275406,
+    "unassigned": 12,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1241.1730999999854
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62415.41080766011,
+     "total": 9255.838001275406,
+     "unassigned": 12,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 15.913406121620792,
+     "etaMax": 78.42719361529453,
+     "ms": 10000.285500020254,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 103,
+   "diem": 37,
+   "don": 78,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 519.3999999999997,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64057.841944444444,
+    "total": 6457.841944444444,
+    "unassigned": 67,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64057.841944444444,
+    "total": 6457.841944444444,
+    "unassigned": 67,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64620.80299271073,
+    "total": 7020.802992710727,
+    "unassigned": 64,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.7712000000174157,
+    "lyDo": [
+     "Không kịp trong ca",
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64894.265126311315,
+    "total": 7294.265126311315,
+    "unassigned": 63,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 49.01384357113226,
+    "etaMax": 160.26512631131482,
+    "ms": 1.0020999999833293
+   },
+   "ils": {
+    "finish": 64487.599406321046,
+    "total": 6887.5994063210455,
+    "unassigned": 60,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1916.4481999999844
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64390.81428851967,
+     "total": 6790.814288519672,
+     "unassigned": 60,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 39.11955572386594,
+     "etaMax": 150.81428851967212,
+     "ms": 9999.784799991176,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 104,
+   "diem": 20,
+   "don": 28,
+   "xeMay": 5,
+   "xeTai": 1,
+   "kg": 288.99999999999994,
+   "donChiXeTai": 4,
+   "diemCoKhungGio": 4,
+   "greedy": {
+    "finish": 64051.111541290506,
+    "total": 21343.059930831434,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63921.190079685184,
+    "total": 19939.88229507849,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63921.190079685184,
+    "total": 17422.12476019255,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 21.491099999984726,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63992.84692823045,
+    "total": 17365.781608737816,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 36.35477606221488,
+    "etaMax": 106.84692823045043,
+    "ms": 29.31380000000354
+   },
+   "ils": {
+    "finish": 62751.125,
+    "total": 17053.36440568386,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2037.2427000000025
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62751.125,
+     "total": 18112.949042059787,
+     "unassigned": 2,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 42.825005522009,
+     "etaMax": 141.125,
+     "ms": 10000.54559999262,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 105,
+   "diem": 44,
+   "don": 110,
+   "xeMay": 1,
+   "xeTai": 2,
+   "kg": 552.0999999999998,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64780.05886219374,
+    "total": 18824.664882556026,
+    "unassigned": 66,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64747.299258101855,
+    "total": 21313.45118391874,
+    "unassigned": 59,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64770.299258101855,
+    "total": 21337.36547245257,
+    "unassigned": 53,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 11.636999999987893,
+    "lyDo": [
+     "Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp trong ca",
+     "Vượt số kiện xe chở được; Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65580.2159511019,
+    "total": 22400.88999830497,
+    "unassigned": 50,
+    "viPham": 2,
+    "viPhamMau": [
+     "xe 2 về sau giờ hết ca",
+     "xe 3 về sau giờ hết ca"
+    ],
+    "etaMean": 151.01061614950547,
+    "etaMax": 653.2159511018981,
+    "ms": 19.470200000010664
+   },
+   "ils": {
+    "finish": 64719.16219463454,
+    "total": 21264.64742215338,
+    "unassigned": 54,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1674.757500000007
+   },
+   "ortools": {
+    "10s": {
+     "finish": 65280.24186507466,
+     "total": 21026.444558934454,
+     "unassigned": 38,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 3 về sau giờ hết ca"
+     ],
+     "etaMean": 136.3717713967734,
+     "etaMax": 921.2418650746622,
+     "ms": 10000.014999997802,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 106,
+   "diem": 28,
+   "don": 57,
+   "xeMay": 5,
+   "xeTai": 0,
+   "kg": 303.9000000000001,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 10,
+   "greedy": {
+    "finish": 63909.382582371436,
+    "total": 29352.664839615107,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63871.66377395969,
+    "total": 29497.414286184634,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63114,
+    "total": 26082,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 38.57439999998314,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63120,
+    "total": 25884.277068764233,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.082515767948102,
+    "etaMax": 50,
+    "ms": 56.01170000000275
+   },
+   "ils": {
+    "finish": 63114,
+    "total": 26082,
+    "unassigned": 6,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2196.4809999999998
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63150.546996677156,
+     "total": 26520.604871677155,
+     "unassigned": 6,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 10.149237838432372,
+     "etaMax": 50,
+     "ms": 9999.920000002021,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 107,
+   "diem": 11,
+   "don": 15,
+   "xeMay": 3,
+   "xeTai": 1,
+   "kg": 36.4,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 60907.11830445313,
+    "total": 12045.975956600952,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 61044.307254843276,
+    "total": 12322.19295019201,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 60907.11830445313,
+    "total": 12849.323910818588,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.280899999983376,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 60907.11830445313,
+    "total": 12868.18367625068,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 12.326157945557012,
+    "etaMax": 39.150000000001455,
+    "ms": 3.885500000003958
+   },
+   "ils": {
+    "finish": 60790.337118843665,
+    "total": 12613.27172530457,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1866.1092999999819
+   },
+   "ortools": {
+    "10s": {
+     "finish": 60790.434372530864,
+     "total": 12240.645009026412,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 6.8399691505920295,
+     "etaMax": 32.72027777777839,
+     "ms": 10000.424400001066,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 108,
+   "diem": 35,
+   "don": 93,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 949.4999999999998,
+   "donChiXeTai": 8,
+   "diemCoKhungGio": 15,
+   "greedy": {
+    "finish": 63620.70276472222,
+    "total": 19858.689260511564,
+    "unassigned": 46,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64401.59960423714,
+    "total": 23334.884719463473,
+    "unassigned": 35,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64160.027897879525,
+    "total": 23020.015397879528,
+    "unassigned": 35,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 37.2785000000149,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64748.31115277777,
+    "total": 26639.08911272022,
+    "unassigned": 30,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 45.87361643493147,
+    "etaMax": 148.88885140785715,
+    "ms": 22.11030000000028
+   },
+   "ils": {
+    "finish": 63179.9965478112,
+    "total": 21439.87059930837,
+    "unassigned": 33,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1450.9394999999786
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63221,
+     "total": 22178.668391329637,
+     "unassigned": 31,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 17.565885579478604,
+     "etaMax": 82.48071552029432,
+     "ms": 10000.895000004675,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 109,
+   "diem": 18,
+   "don": 35,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 277.99999999999994,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 61905.547241859575,
+    "total": 15308.471323691461,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62475.22416666667,
+    "total": 17333.72902716312,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 61533.893016011934,
+    "total": 15036.964250952456,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 19.85209999998915,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 61533.893016011934,
+    "total": 15036.964250952456,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 7.540320726343877,
+    "etaMax": 28.598401278788515,
+    "ms": 11.96860000002198
+   },
+   "ils": {
+    "finish": 61482.55195833334,
+    "total": 14804.782424079865,
+    "unassigned": 5,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2226.233199999988
+   },
+   "ortools": {
+    "10s": {
+     "finish": 61482.55195833334,
+     "total": 14804.782424079865,
+     "unassigned": 5,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 8.344228090895436,
+     "etaMax": 29.280874363430485,
+     "ms": 10000.201499991817,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 110,
+   "diem": 42,
+   "don": 52,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 269.9,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 5,
+   "greedy": {
+    "finish": 64793.62497601651,
+    "total": 25637.600317412813,
+    "unassigned": 13,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64369.04915187603,
+    "total": 26161.537553570182,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 63849.798298752714,
+    "total": 24691.75473728073,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 230.56100000001607,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 63994.15108127826,
+    "total": 24809.746760969552,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 33.053415055974476,
+    "etaMax": 141.70700153035432,
+    "ms": 147.74619999999413
+   },
+   "ils": {
+    "finish": 63455.33285746458,
+    "total": 22910.824867476833,
+    "unassigned": 2,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2406.0041999999958
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63487.420540538595,
+     "total": 22830.396845297095,
+     "unassigned": 2,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 31.090281311009605,
+     "etaMax": 97.77693646092666,
+     "ms": 10000.007899972843,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 111,
+   "diem": 25,
+   "don": 65,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 382.8999999999999,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62068.83302916086,
+    "total": 4468.833029160858,
+    "unassigned": 52,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62068.83302916086,
+    "total": 4468.833029160858,
+    "unassigned": 52,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62068.83302916086,
+    "total": 4468.833029160858,
+    "unassigned": 52,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1.0883999999787193,
+    "lyDo": [
+     "Không có xe phù hợp loại xe",
+     "Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 62068.83302916086,
+    "total": 4468.833029160858,
+    "unassigned": 52,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 10.431043655032855,
+    "etaMax": 22.185880169752636,
+    "ms": 0.5179999999818392
+   },
+   "ils": {
+    "finish": 64151.268012906294,
+    "total": 6551.268012906294,
+    "unassigned": 50,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1893.4649999999965
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64390.92744767388,
+     "total": 6790.927447673879,
+     "unassigned": 48,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 37.74450625437706,
+     "etaMax": 143.92744767387921,
+     "ms": 10000.660199992126,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 112,
+   "diem": 8,
+   "don": 15,
+   "xeMay": 4,
+   "xeTai": 0,
+   "kg": 33.5,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 1,
+   "greedy": {
+    "finish": 62414,
+    "total": 13183.331294753087,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62414,
+    "total": 12817.360918987906,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62414,
+    "total": 10554.360375000004,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.087200000009034,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62414,
+    "total": 9465.102473662555,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 9.829367812070995,
+    "etaMax": 52.102473662554985,
+    "ms": 1.7771000000066124
+   },
+   "ils": {
+    "finish": 62414,
+    "total": 9465.102473662555,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1709.5874999999942
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62414,
+     "total": 9465.102473662555,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 9.48462120713375,
+     "etaMax": 52.102473662554985,
+     "ms": 9999.999300023774,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 113,
+   "diem": 32,
+   "don": 38,
+   "xeMay": 3,
+   "xeTai": 0,
+   "kg": 308.40000000000003,
+   "donChiXeTai": 2,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 64529.2860876131,
+    "total": 19412.704918397234,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64571.234687320015,
+    "total": 20665.594357613052,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64497.43761736816,
+    "total": 20408.35410903561,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 20.848399999988033,
+    "lyDo": [
+     "Không có xe phù hợp loại xe"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64226.14676110972,
+    "total": 19417.79604281315,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 49.39727842379403,
+    "etaMax": 161.14676110971777,
+    "ms": 33.199600000021746
+   },
+   "ils": {
+    "finish": 63718.10353553167,
+    "total": 17977.581908686072,
+    "unassigned": 3,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2225.78409999999
+   },
+   "ortools": {
+    "10s": {
+     "finish": 63885.059316115716,
+     "total": 18273.652717637415,
+     "unassigned": 3,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 35.67416525007762,
+     "etaMax": 88.05931611571577,
+     "ms": 10000.786799995694,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 114,
+   "diem": 15,
+   "don": 38,
+   "xeMay": 2,
+   "xeTai": 1,
+   "kg": 540.1999999999999,
+   "donChiXeTai": 5,
+   "diemCoKhungGio": 2,
+   "greedy": {
+    "finish": 64527.672973806584,
+    "total": 18164.234556146483,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64527.672973806584,
+    "total": 16470.091089169597,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64527.672973806584,
+    "total": 16406.599338702603,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.0982999999832828,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64527.672973806584,
+    "total": 16406.599338702603,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 54.44731259402397,
+    "etaMax": 185.6729738065842,
+    "ms": 1.3914999999979045
+   },
+   "ils": {
+    "finish": 64527.672973806584,
+    "total": 16406.599338702603,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1640.3905999999843
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64527.672973806584,
+     "total": 16406.599338702603,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 54.44731259402397,
+     "etaMax": 185.6729738065842,
+     "ms": 10000.89160000789,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 115,
+   "diem": 39,
+   "don": 71,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 321.1,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 63419.97927160494,
+    "total": 5819.9792716049415,
+    "unassigned": 61,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63419.97927160494,
+    "total": 5819.9792716049415,
+    "unassigned": 61,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64776.24265352209,
+    "total": 7176.2426535220875,
+    "unassigned": 58,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2.5540000000037253,
+    "lyDo": [
+     "Không kịp trong ca"
+    ]
+   },
+   "engineStatic": {
+    "finish": 64915.24749049888,
+    "total": 7315.247490498878,
+    "unassigned": 57,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 1 về sau giờ hết ca"
+    ],
+    "etaMean": 47.2281005070867,
+    "etaMax": 111.2474904988776,
+    "ms": 0.9728999999933876
+   },
+   "ils": {
+    "finish": 64515.57479135231,
+    "total": 6915.574791352308,
+    "unassigned": 54,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1936.6821000000054
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64983.67053345019,
+     "total": 7383.670533450189,
+     "unassigned": 54,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 1 về sau giờ hết ca"
+     ],
+     "etaMean": 56.67411635127535,
+     "etaMax": 167.6705334501894,
+     "ms": 10000.644399988232,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 116,
+   "diem": 23,
+   "don": 25,
+   "xeMay": 4,
+   "xeTai": 2,
+   "kg": 236.09999999999997,
+   "donChiXeTai": 1,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 63219.840722222216,
+    "total": 30530.90940777128,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62860,
+    "total": 24048.13613340281,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62860,
+    "total": 19752.58114919036,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 28.10099999999511,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 63036.922193581886,
+    "total": 19202.342947811783,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 23.16397786579968,
+    "etaMax": 176.92219358188595,
+    "ms": 24.06830000001355
+   },
+   "ils": {
+    "finish": 62860,
+    "total": 19052.376662077193,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2449.0166000000027
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62879.52529672614,
+     "total": 19717.292297284803,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 15.019947643786436,
+     "etaMax": 76.7670005586624,
+     "ms": 10000.614699994912,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 117,
+   "diem": 6,
+   "don": 15,
+   "xeMay": 1,
+   "xeTai": 0,
+   "kg": 50.099999999999994,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 63469.69558088066,
+    "total": 5869.69558088066,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 63469.69558088066,
+    "total": 5869.69558088066,
+    "unassigned": 1,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64529.971938824594,
+    "total": 6929.971938824594,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 0.29469999999855645,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 64529.971938824594,
+    "total": 6929.971938824594,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 70.84793139403628,
+    "etaMax": 186.97193882459396,
+    "ms": 0.202499999984866
+   },
+   "ils": {
+    "finish": 64338.58222646177,
+    "total": 6738.582226461767,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1769.847299999994
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64338.58222646177,
+     "total": 6738.582226461767,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 43.707850794756084,
+     "etaMax": 75.58222646176728,
+     "ms": 10000.87540000095,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 118,
+   "diem": 30,
+   "don": 52,
+   "xeMay": 5,
+   "xeTai": 2,
+   "kg": 419.2,
+   "donChiXeTai": 3,
+   "diemCoKhungGio": 7,
+   "greedy": {
+    "finish": 62324,
+    "total": 28193.148034088532,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62324,
+    "total": 30021.221292596616,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62324,
+    "total": 25463.001372371524,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 52.90080000000307,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62353.842848783905,
+    "total": 25732.674284948036,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 15.072626799291426,
+    "etaMax": 48.05999999999767,
+    "ms": 26.873099999997066
+   },
+   "ils": {
+    "finish": 62324,
+    "total": 23491.9251627868,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 2400.3505000000005
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62324,
+     "total": 23425.009157603592,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 16.365419005527237,
+     "etaMax": 87.24636336673575,
+     "ms": 10001.281100005144,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 119,
+   "diem": 13,
+   "don": 13,
+   "xeMay": 2,
+   "xeTai": 0,
+   "kg": 35.300000000000004,
+   "donChiXeTai": 0,
+   "diemCoKhungGio": 0,
+   "greedy": {
+    "finish": 62902.5320362092,
+    "total": 10026.246733698594,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 62910.39069065216,
+    "total": 9949.967016204362,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 62590.71469748939,
+    "total": 9752.246733698594,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 3.8852999999944586,
+    "lyDo": []
+   },
+   "engineStatic": {
+    "finish": 62590.71469748939,
+    "total": 9752.246733698594,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "etaMean": 30.420229863036813,
+    "etaMax": 86.71469748939126,
+    "ms": 3.1916999999957625
+   },
+   "ils": {
+    "finish": 62590.71469748939,
+    "total": 9752.246733698594,
+    "unassigned": 0,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1996.1728000000003
+   },
+   "ortools": {
+    "10s": {
+     "finish": 62590.71469748939,
+     "total": 9752.246733698594,
+     "unassigned": 0,
+     "viPham": 0,
+     "viPhamMau": [],
+     "etaMean": 30.420229863036813,
+     "etaMax": 86.71469748939126,
+     "ms": 10000.67969999509,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "seed": 120,
+   "diem": 37,
+   "don": 87,
+   "xeMay": 2,
+   "xeTai": 2,
+   "kg": 811.4,
+   "donChiXeTai": 8,
+   "diemCoKhungGio": 13,
+   "greedy": {
+    "finish": 64762.20619322124,
+    "total": 25449.040796806243,
+    "unassigned": 25,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "regret2": {
+    "finish": 64761.14958981481,
+    "total": 26901.672607197434,
+    "unassigned": 20,
+    "viPham": 0,
+    "viPhamMau": []
+   },
+   "engine": {
+    "finish": 64756.173533333334,
+    "total": 25646.097454944174,
+    "unassigned": 18,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 49.12239999999292,
+    "lyDo": [
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp khung giờ khách hẹn",
+     "Vượt tải của mọi xe phù hợp; Không kịp khung giờ khách hẹn; Không kịp trong ca",
+     "Không kịp khung giờ khách hẹn; Vượt tải của mọi xe phù hợp; Không kịp trong ca",
+     "Không kịp khung giờ khách hẹn; Không kịp trong ca; Vượt tải của mọi xe phù hợp"
+    ]
+   },
+   "engineStatic": {
+    "finish": 65186.575964342075,
+    "total": 26131.05999816268,
+    "unassigned": 17,
+    "viPham": 1,
+    "viPhamMau": [
+     "xe 4 về sau giờ hết ca"
+    ],
+    "etaMean": 36.529815546755295,
+    "etaMax": 534.5759643420752,
+    "ms": 53.79790000000503
+   },
+   "ils": {
+    "finish": 63724.79351060945,
+    "total": 23815.57444095066,
+    "unassigned": 19,
+    "viPham": 0,
+    "viPhamMau": [],
+    "ms": 1999.554999999993
+   },
+   "ortools": {
+    "10s": {
+     "finish": 64849.87295256191,
+     "total": 27660.782523591464,
+     "unassigned": 7,
+     "viPham": 1,
+     "viPhamMau": [
+      "xe 3 về sau giờ hết ca"
+     ],
+     "etaMean": 53.27254640502706,
+     "etaMax": 444.24468047286064,
+     "ms": 10001.282500015805,
+     "status": "ok"
+    }
+   }
+  }
+ ],
+ "ortools_luc": "2026-12-01T06:43:05.311Z"
+}

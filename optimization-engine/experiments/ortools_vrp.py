@@ -23,6 +23,8 @@ DROP_PENALTY = 10**9
 
 
 def solve(bt, limit):
+    # Đội xe riêng của từng bài toán (kịch bản ngẫu nhiên, 01/12), nếu không có thì dùng đội xe chung
+    vehicles = bt.get('vehicles') or data['vehicles']
     day = data['ngay'][bt['ngay']]
     idx = {p: i for i, p in enumerate(day['diem'])}
     groups = bt['nhom']
