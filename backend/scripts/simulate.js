@@ -263,17 +263,21 @@ async function incident() {
 
 /**
  * Chờ hệ thống tự đổi tuyến sau khi có ùn tắc. Kiểm tra định kỳ của Backend thường đổi tuyến trong một chu kỳ;
- * nếu Backend tắt kiểm tra định kỳ thì sau 20 giây công cụ tự chạy một lần kiểm tra như Backend.
+ * nếu Backend tắt kiểm tra định kỳ thì sau 20 giây công cụ tự chạy một lần kiểm tra như Backend. Xe đang mất sóng thì
+ * vị trí cũ quá POSITION_MAX_AGE_SECONDS và Backend chưa xét (stale_position): chờ GPS có lại rồi kiểm tra lại.
  * Trả về lần đổi tuyến, hoặc null nếu hệ thống giữ tuyến hiện hành.
  */
 async function waitReplan(tripId, version, pos, log) {
-  for (let waited = 0; waited < 60_000; waited += TICK_MS) {
+  let askAt = 20_000;
+  for (let waited = 0; waited < 150_000; waited += TICK_MS) {
     const trip = await loadTrip(tripId);
     if (trip.routeVersion?.id !== version) return trip.lastReplan;
-    if (waited === 20_000) {
-      log('sau 20 giây tuyến chưa đổi, tự chạy một lần kiểm tra để lấy lý do');
+    if (waited >= askAt) {
+      log(`sau ${Math.round(waited / 1000)} giây tuyến chưa đổi, tự chạy một lần kiểm tra để lấy lý do`);
       const r = (await periodicRerouteCheck().catch(err => [{ tripId, outcome: 'kept', reason: err.message }])).find(x => x.tripId === tripId);
-      if (r && r.outcome !== 'applied') { log(`giữ tuyến hiện hành: ${r.reason}`); return null; }
+      if (r?.reason === 'stale_position') { log('vị trí xe chưa cập nhật vì mất sóng, chờ GPS có lại'); askAt = waited + 20_000; }
+      else if (r && r.outcome !== 'applied') { log(`giữ tuyến hiện hành: ${r.reason}`); return null; }
+      else askAt = Infinity;
     }
     await writePosition(tripId, pos);
     await sleep(TICK_MS);
@@ -303,6 +307,22 @@ async function customersDefer(trips, count, log) {
   }
 }
 
+/**
+ * Điểm gặp ùn tắc của chuyến: điểm có chặng phía sau dài nhất, còn ít nhất 3 địa điểm khác nhau tính từ điểm đó
+ * (createIncident cần vậy, nhiều đơn chung một địa chỉ nên phải đếm địa điểm, không đếm lượt dừng), để đoạn ùn tắc
+ * thấy rõ trên bản đồ. Trả về 0 khi chuyến không đủ địa điểm.
+ */
+function jamStopOf(trip) {
+  const ordered = trip.stops.filter(s => s.status === 'pending').sort((a, b) => a.seq - b.seq);
+  const place = s => locationKey(s.order.lat, s.order.lon);
+  let best = -1;
+  for (let i = 1; i + 1 < ordered.length && new Set(ordered.slice(i).map(place)).size >= 3; i++) {
+    const d = haversineM(ordered[i].order, ordered[i + 1].order);
+    if (best < 0 || d > haversineM(ordered[best].order, ordered[best + 1].order)) best = i;
+  }
+  return best >= 0 ? ordered[best].seq : 0;
+}
+
 async function runTrip(tripId, { jamAt: jamOpt, factor, lead, failRate }) {
   let jamAt = jamOpt;
   let trip = await loadTrip(tripId);
@@ -317,20 +337,12 @@ async function runTrip(tripId, { jamAt: jamOpt, factor, lead, failRate }) {
   let here = null;
   let fromKey = null;
   const filled = new Set();
+  const waited = new Set();
   let jammed = !lead || has('no-jam');
   if (!jammed && !jamAt) {
-    // Chọn điểm có chặng phía sau dài nhất, còn ít nhất 3 địa điểm khác nhau tính từ điểm đó (createIncident cần vậy,
-    // nhiều đơn chung một địa chỉ nên phải đếm địa điểm, không đếm lượt dừng), để đoạn ùn tắc thấy rõ trên bản đồ
-    const ordered = [...trip.stops].sort((a, b) => a.seq - b.seq);
-    const place = s => locationKey(s.order.lat, s.order.lon);
-    let best = -1;
-    for (let i = 1; i + 1 < ordered.length && new Set(ordered.slice(i).map(place)).size >= 3; i++) {
-      const d = haversineM(ordered[i].order, ordered[i + 1].order);
-      if (best < 0 || d > haversineM(ordered[best].order, ordered[best + 1].order)) best = i;
-    }
-    jamAt = best >= 0 ? ordered[best].seq : 0;
+    jamAt = jamStopOf(trip);
     jammed = !jamAt;
-    if (jamAt) log(`sẽ gặp ùn tắc sau điểm ${jamAt}`);
+    log(jamAt ? `sẽ gặp ùn tắc sau điểm ${jamAt}` : 'không đủ địa điểm để tạo ùn tắc, chạy không có ùn tắc');
   }
   while (true) {
     trip = await loadTrip(tripId);
@@ -398,9 +410,11 @@ async function runTrip(tripId, { jamAt: jamOpt, factor, lead, failRate }) {
       else log('hệ thống giữ tuyến hiện hành');
       continue;   // thiết bị nhận tuyến mới rồi giao điểm đang đứng
     }
-    // Khách hẹn giờ: đến sớm thì chờ tới giờ hẹn
+    // Khách hẹn giờ: đến sớm thì chờ tới giờ hẹn. hold rút ngắn thời gian chờ theo --speed nên mỗi điểm chỉ chờ một lần,
+    // nếu tính lại theo đồng hồ thật thì lại còn thời gian chờ và xe đứng tới đúng giờ hẹn thật
     const waitSeconds = next.order.notBeforeAt ? (new Date(next.order.notBeforeAt) - Date.now()) / 1000 : 0;
-    if (waitSeconds > 0) {
+    if (waitSeconds > 0 && !waited.has(next.id)) {
+      waited.add(next.id);
       log(`chờ khách hẹn ${clockText(next.order.notBeforeAt)} (${Math.round(waitSeconds / 60)} phút)`);
       await hold(tripId, here, waitSeconds);
       continue;
@@ -463,7 +477,17 @@ async function demo() {
     tripIds = rows.map(r => r.id);
     if (!tripIds.length) throw new Error('Không có chuyến nào đang chờ xuất phát hoặc đang giao, chạy prepare trước');
   }
-  console.log(`Demo chuyến ${tripIds.join(', ')}, tốc độ ×${speed}${has('no-jam') ? '' : `, chuyến ${tripIds[0]} sẽ gặp ùn tắc`}. Ctrl + C để dừng.`);
+  // Chuyến gặp ùn tắc đi đầu: chuyến đầu tiên còn đủ địa điểm để đặt ùn tắc (đếm địa điểm, không đếm đơn)
+  let jamTrip = null;
+  if (!has('no-jam')) {
+    for (const id of tripIds) {
+      const t = await loadTrip(id);
+      if (t && (settings.jamAt || jamStopOf(t))) { jamTrip = id; break; }
+    }
+    if (jamTrip != null) tripIds = [jamTrip, ...tripIds.filter(id => id !== jamTrip)];
+  }
+  const jamText = has('no-jam') ? '' : jamTrip != null ? `, chuyến ${jamTrip} sẽ gặp ùn tắc` : ', không chuyến nào đủ địa điểm để tạo ùn tắc';
+  console.log(`Demo chuyến ${tripIds.join(', ')}, tốc độ ×${speed}${jamText}. Ctrl + C để dừng.`);
   // Khách hẹn giờ sau khi các chuyến đã xuất phát và có giờ dự kiến
   const deferring = (async () => {
     const count = opt('defer', 1);
@@ -477,7 +501,7 @@ async function demo() {
     await customersDefer(trips, count, msg => console.log(`${new Date().toLocaleTimeString('vi-VN')} ${msg}`));
   })();
   // Chờ mọi chuyến chạy xong (kể cả khi một chuyến lỗi) rồi mới đóng kết nối cơ sở dữ liệu
-  const outcomes = await Promise.allSettled([...tripIds.map((id, i) => runTrip(id, { ...settings, lead: i === 0 })), deferring]);
+  const outcomes = await Promise.allSettled([...tripIds.map((id, i) => runTrip(id, { ...settings, lead: i === 0 && jamTrip != null })), deferring]);
   const failed = outcomes.slice(0, tripIds.length).map((o, i) => [tripIds[i], o]).filter(([, o]) => o.status === 'rejected');
   for (const [id, o] of failed) console.error(`Chuyến ${id} dừng do lỗi: ${o.reason?.message ?? o.reason}`);
   if (failed.length) process.exitCode = 1;
