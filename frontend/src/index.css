@@ -344,19 +344,13 @@ code, .mono { font-family: var(--mono); font-size: 0.93em; }
   .grid-metrics { flex-wrap: wrap; }
   .grid-metrics > * { flex-basis: 50%; }
 }
-/* A01 Đăng nhập: bảng tối bên trái cùng tông thanh điều hướng, form bên phải; điện thoại thu bảng tối thành dải trên cùng */
-.login { min-height: 100vh; display: grid; grid-template-columns: minmax(320px, 5fr) 7fr; background: var(--surface); }
-.login-side { background: var(--ink); color: var(--text-inv); display: flex; flex-direction: column; justify-content: space-between; padding: 40px; overflow: hidden; }
-.login-mark { width: min(100%, 320px); height: auto; margin: 12vh 0 0 -8px; }
-.login-mark-sm { display: none; }
-.login-title { display: flex; align-items: center; gap: 12px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em; }
-.login-main { display: grid; place-items: center; padding: 40px 24px; }
-.login-form { width: min(360px, 100%); display: flex; flex-direction: column; gap: 24px; }
-@media (max-width: 860px) {
-  .login { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-  .login-side { padding: 20px 16px; }
-  .login-mark { display: none; }
-  .login-mark-sm { display: block; }
-  .login-title { font-size: 18px; line-height: 26px; }
-  .login-main { place-items: start center; padding: 32px 16px; }
-}
+/* A01 Đăng nhập: cột hẹp giữa trang, logo và tiêu đề căn giữa */
+.login { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 14vh 20px 48px; background: var(--surface); }
+.login-col { width: min(340px, 100%); }
+.login-brand { display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 16px; line-height: 24px; font-weight: 600; color: var(--ink-2, var(--ink)); }
+.login-h1 { margin: 28px 0 24px; text-align: center; font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; }
+.login-form { display: flex; flex-direction: column; gap: 16px; }
+.login-form .input { height: 40px; padding: 0 12px; font-size: 15px; }
+.login-form button[type="submit"] { height: 42px; margin-top: 4px; font-size: 15px; }
+@media (max-width: 480px) { .login { padding-top: 56px; } }
+

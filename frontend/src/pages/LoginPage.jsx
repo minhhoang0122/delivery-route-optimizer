@@ -32,28 +32,24 @@ export default function LoginPage() {
 
   return (
     <div className="login">
-      <aside className="login-side">
-        <BrandMark className="login-mark" size={240} stroke={1.1} />
-        <div className="login-title">
-          <BrandMark className="login-mark-sm" size={28} />
+      <div className="login-col">
+        <div className="login-brand">
+          <BrandMark size={44} />
           <span>Điều hành giao hàng</span>
         </div>
-      </aside>
-      <main className="login-main">
+        <h1 className="login-h1">Đăng nhập</h1>
         <form className="login-form" onSubmit={submit}>
-          <h1 className="h1">Đăng nhập</h1>
-          <div className="stack">
-            <Field label="Tên đăng nhập">
-              <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
-            </Field>
-            <Field label="Mật khẩu">
-              <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
-            </Field>
-          </div>
+          <Field label="Tên đăng nhập">
+            <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
+          </Field>
+          <Field label="Mật khẩu">
+            <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
+          </Field>
           {error && <Alert tone="danger" title={error} />}
           <Button type="submit" block loading={busy}>Đăng nhập</Button>
         </form>
-      </main>
+      </div>
     </div>
   )
 }
+

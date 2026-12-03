@@ -27,7 +27,7 @@ export default function CreateAccountPage() {
               <input className="input" value={form.username} onChange={set('username')} required minLength={3} maxLength={50} placeholder="driver6" />
             </Field>
             <Field label="Họ tên">
-              <input className="input" value={form.fullName} onChange={set('fullName')} required maxLength={100} />
+              <input className="input" placeholder="Nguyễn Văn An" value={form.fullName} onChange={set('fullName')} required maxLength={100} />
             </Field>
             <Field label="Vai trò">
               <select className="select" value={form.role} onChange={set('role')}>
@@ -37,7 +37,7 @@ export default function CreateAccountPage() {
               </select>
             </Field>
             <Field label="Mật khẩu ban đầu" helper="Ít nhất 8 ký tự">
-              <input className="input" type="password" autoComplete="new-password" value={form.password} onChange={set('password')} required minLength={8} />
+              <input className="input" type="password" autoComplete="new-password" placeholder="Nhập mật khẩu ban đầu" value={form.password} onChange={set('password')} required minLength={8} />
             </Field>
           </div>
           <ErrorBox error={action.error} />

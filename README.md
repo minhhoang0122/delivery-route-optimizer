@@ -55,6 +55,14 @@ npm run dev:phone
 
 Lệnh này mở Vite cho các máy trong mạng LAN với chứng chỉ HTTPS tự ký (`@vitejs/plugin-basic-ssl`) và in địa chỉ `Network: https://<IP máy tính>:5173`. Trên điện thoại mở địa chỉ đó, chấp nhận cảnh báo chứng chỉ (Nâng cao → Tiếp tục), đăng nhập tài khoản tài xế và cho phép truy cập vị trí. Backend vẫn chạy trên máy tính; Vite chuyển tiếp `/api` về `localhost:3000`, nên điện thoại không cần mở cổng 3000. Nếu điện thoại không vào được, cho phép Node.js qua Windows Firewall (mạng Private). Khi chuyến đang giao, ứng dụng giữ màn hình sáng (Screen Wake Lock); tài xế chuyển sang Google Maps để chỉ đường thì trình duyệt ngừng gửi vị trí, điều phối viên chỉ thấy cảnh báo khi vị trí cũ hơn `POSITION_STALE_SECONDS` (mặc định 3 phút).
 
+**Mở cho máy ngoài mạng (Cloudflare Tunnel).** Để điện thoại dùng 4G hoặc người khác truy cập khi demo, đưa cổng 5173 ra Internet qua Cloudflare Tunnel, có sẵn HTTPS nên điện thoại lấy được vị trí mà không cần chứng chỉ tự ký:
+
+```
+cloudflared tunnel --url http://localhost:5173
+```
+
+Lệnh này cho một địa chỉ ngẫu nhiên `https://<tên ngẫu nhiên>.trycloudflare.com`. Muốn địa chỉ cố định trên tên miền riêng, tạo named tunnel (`cloudflared tunnel create`, `cloudflared tunnel route dns`) với `ingress` trỏ hostname về `http://localhost:5173`, rồi thêm tên miền đó vào `server.allowedHosts` trong `frontend/vite.config.js` (Vite từ chối host lạ). Tunnel chỉ chuyển tiếp tới cổng của Vite; Backend và PostgreSQL không được đưa ra Internet.
+
 ## Xử lý ngoại lệ
 
 | Tình huống | Ai làm | Hệ thống làm gì |
@@ -80,11 +88,14 @@ Tổng quan ca làm việc liệt kê việc cần xử lý: vị trí xe cũ, c
 |---|---|
 | `npm run simulate -- drive --trip 3` | Cho xe của chuyến 3 chạy theo đường đi của tuyến, mỗi chặng đúng thời gian theo dữ liệu giao thông, ghi vị trí mỗi giây dọc đường đi (nguồn `simulator`); tài xế tự ghi kết quả trên ứng dụng |
 | `npm run simulate -- incident --trip 3 --factor 3` | Tạo "sự cố giả định" làm chặng phía trước chậm đi, để thử tự đổi tuyến |
-| `npm run simulate -- prepare` | Chuẩn bị một lượt demo mà không xóa dữ liệu: chốt chuyến đã về kho, tạo 12 đơn mới trên các điểm giao của kịch bản, lập kế hoạch (ca bắt đầu bây giờ) và giao chuyến |
-| `npm run simulate -- demo --trip active` | Chạy trọn các chuyến: xe chạy theo đường thật, dừng và giao đúng thời gian phục vụ, khoảng 10% điểm chưa giao được (`--fail`), `--defer` khách (mặc định 1) hẹn giao sau trên trang theo dõi đơn, chuyến nhiều điểm nhất gặp ùn tắc (`--no-jam` để bỏ), hệ thống tự đổi tuyến, xe về kho |
+| `npm run simulate -- prepare` | Chuẩn bị một lượt demo mà không xóa dữ liệu: chốt chuyến đã về kho, tạo 12 đơn mới (`--orders`) trên các điểm giao của kịch bản với người nhận mới không trùng tên đơn đang chờ, lập kế hoạch (ca bắt đầu bây giờ) và giao chuyến |
+| `npm run simulate -- demo --trip active` | Chạy trọn các chuyến: xe chạy theo đường thật, dừng và giao đúng thời gian phục vụ, khoảng 10% điểm chưa giao được (`--fail`), `--defer` khách (mặc định 1) hẹn giao sau trên trang theo dõi đơn, chuyến nhiều điểm nhất gặp ùn tắc (`--no-jam` để bỏ), hệ thống tự đổi tuyến, xe về kho. Thêm `--gps` để vị trí giống điện thoại thật |
 | `npm run test:flow` | Kiểm thử nghiệp vụ và phân quyền qua API (127 kiểm tra), chạy sau `npm run seed -- --reset`, chỉ trên cơ sở dữ liệu thử (xem dưới) |
 | `npm test` (trong `optimization-engine`) | Kiểm thử thuật toán trên ma trận TomTom đã ghi |
 | `npm run experiments` (trong `optimization-engine`) | Thí nghiệm cho Chương 4 (mục 4.4), in bảng kết quả và ghi `experiments/ket_qua.json` |
+| `node experiments/vet_can.js`, rồi `python experiments/vet_can.py` (trong `optimization-engine`) | Đối chiếu với lời giải tối ưu: tạo các bài nhỏ 6–12 điểm trên ma trận TomTom đã ghi, engine lập kế hoạch, rồi một chương trình Python viết riêng (không dùng mã của engine) vét cạn tìm lời giải tối ưu và chấm lại kế hoạch của engine. Kết quả ở `experiments/ket_qua_vet_can.json` |
+| `node experiments/solomon.js [--lon]`, rồi `python experiments/solomon_cham.py` (trong `optimization-engine`) | Chạy engine trên 56 bài Solomon VRPTW 100 khách (`experiments/solomon/`, lấy từ PyVRP/Instances) và chấm độc lập bằng Python, so với lời giải tốt nhất đã công bố. `--lon` cho engine chạy lâu hơn. Kết quả ở `experiments/ket_qua_solomon.json` và `ket_qua_solomon_lon.json` |
+| `node experiments/so_sanh_ortools.js --xuat …`, `python experiments/ortools_vrp.py …`, `node experiments/so_sanh_ortools.js --cham …` | So sánh với Google OR-Tools trên cùng ma trận (cách chạy ghi ở đầu `so_sanh_ortools.js`), kết quả ở `experiments/ket_qua_ortools.json` |
 
 Công cụ mô phỏng chỉ chạy trong 07:00–21:00 giờ địa phương (thêm `--force` để chạy ngoài giờ đó). `--speed 1` (mặc định) cho giờ trên màn hình khớp với xe, dùng khi chụp màn hình. `--speed N` tua nhanh N lần: xe đi, dừng và chờ nhanh hơn N lần nhưng vị trí và kết quả vẫn ghi theo giờ đồng hồ thật, nên giờ dự kiến trên màn hình (theo giao thông thật) chậm hơn xe N lần.
 
@@ -111,4 +122,17 @@ Mở ba cửa sổ dòng lệnh:
 3. `backend`: `npm run simulate -- prepare`, rồi `npm run simulate -- demo --trip active`.
 
 Mở chi tiết chuyến đứng đầu danh sách mà lệnh demo in ra. Xe chạy theo đường đi TomTom, vệt xám là quãng đã đi. Đến điểm có chặng phía sau dài nhất thì chặng đó bị ùn tắc (vẽ đỏ). Kiểm tra định kỳ phát hiện chặng chậm và tự đổi tuyến, công cụ đóng vai thiết bị tài xế tự nhận tuyến mới và xe chạy theo tuyến mới. `--speed` đổi hệ số tua nhanh (mặc định 1). Đơn mới của `prepare` nằm trên các điểm giao đã có, nên không tốn thêm yêu cầu ma trận ở nguồn `replay`.
+
+Mặc định công cụ ghi vị trí chính xác mỗi giây nên xe trôi mượt trên đường. Thêm `--gps` (với `demo` hoặc `drive`) để vị trí giống điện thoại thật: gửi 10 giây một lần như ứng dụng tài xế, sai số 4–20 m trôi dần, khoảng 3% lần đo là định vị theo trạm di động sai số 120–400 m (Backend bỏ vì quá `POSITION_MAX_ACCURACY_M`), thỉnh thoảng mất sóng 20–60 giây, đến Backend trễ 0,5–3 giây. Vị trí đi qua cùng hàm ghi vị trí của Backend như vị trí từ điện thoại, nên được lọc và xét lệch tuyến giống hệt. Xe trên bản đồ khi đó nhảy từng quãng 10 giây.
+
+### Vệt di chuyển trên bản đồ
+
+Vị trí GPS gốc lưu nguyên trong `vehicle_positions` và dùng cho giờ dự kiến, xét lệch tuyến, khoảng cách tới điểm giao. Riêng phần vẽ (`drawTrail` trong `backend/src/services/geometry.js`) làm sạch trước khi gửi cho bản đồ:
+
+- Bỏ vị trí sai số trên 50 m.
+- Bỏ vị trí nhiễu khi xe đứng yên: vị trí mới cách vị trí đã giữ dưới 25 m (hoặc dưới tổng sai số hai lần đo) không vẽ, nên lúc dừng giao hàng không thành hình rối quanh điểm giao.
+- Vị trí cách đường đi của phiên bản tuyến đang dùng lúc đó trong 40 m được đặt lên đường, hai vị trí liền nhau nối theo đường đi thay vì đường thẳng. Chỉ xét phần đường phía trước vị trí trước đó, nên đường hai chiều hay vòng xoay không bị khớp nhầm sang chiều kia.
+- Vị trí xa đường đi hơn 40 m (xe lệch tuyến) giữ nguyên để điều phối viên thấy xe đi đường khác.
+
+Biểu tượng xe đặt ở vị trí đã đặt lên đường (`position.display`). Bản đồ tự căn lại khung nhìn khi khung bản đồ đổi kích thước (thẻ khác chèn vào trang, cửa sổ co giãn), trừ khi người dùng đã tự kéo hoặc zoom. Trên bản đồ, điểm đã giao tô xám, điểm chưa giao được tô đỏ, để không trùng màu tuyến của xe nào.
 

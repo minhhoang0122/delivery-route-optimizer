@@ -9,7 +9,7 @@ import { config } from '../config.js';
 import { query, transaction } from '../db.js';
 import { badRequest, conflict, forbidden, HttpError, notFound } from '../errors.js';
 import { atSeconds, localMidnight, secondsFrom } from './clock.js';
-import { distanceToLine } from './geometry.js';
+import { distanceToLine, drawTrail } from './geometry.js';
 import { buildMatrix, combineMatrices, estimateSeconds, haversineM, loadBatches, locationKey, pointKey, storedTravel } from './matrix.js';
 import { routeGeometry } from './tomtom.js';
 import { clockLabel, windowSeconds } from './window.js';
@@ -187,11 +187,13 @@ export async function loadTrip(id, { withEvents = false } = {}) {
     `SELECT id, latitude, longitude, observed_at, received_at, accuracy_m, source
        FROM vehicle_positions WHERE trip_id = $1 ORDER BY observed_at DESC LIMIT 1`, [id])).rows[0] || null;
 
-  // Vệt di chuyển của xe, rút gọn còn tối đa khoảng 400 điểm
+  // Vệt di chuyển của xe để vẽ: bỏ nhiễu GPS lúc đứng yên, đặt lên đường đi của tuyến (drawTrail), rút gọn còn tối đa
+  // khoảng 2000 điểm. display là chỗ đặt biểu tượng xe trên bản đồ; vị trí gốc (pos) vẫn dùng cho mọi tính toán
   const trailRows = ['in_progress', 'awaiting_reconciliation'].includes(t.status) ? (await query(
-    'SELECT latitude, longitude FROM vehicle_positions WHERE trip_id = $1 ORDER BY observed_at', [id])).rows : [];
-  const every = Math.ceil(trailRows.length / 400) || 1;
-  const trail = trailRows.filter((_, i) => i % every === 0 || i === trailRows.length - 1).map(r => [r.longitude, r.latitude]);
+    'SELECT latitude, longitude, accuracy_m, observed_at FROM vehicle_positions WHERE trip_id = $1 ORDER BY observed_at', [id])).rows : [];
+  const drawn = drawTrail(trailRows, versions);
+  const every = Math.ceil(drawn.coords.length / 2000) || 1;
+  const trail = drawn.coords.filter((_, i) => i % every === 0 || i === drawn.coords.length - 1);
 
   const reports = (await query(
     `SELECT id, event_type, payload, created_at FROM trip_events
@@ -309,6 +311,7 @@ export async function loadTrip(id, { withEvents = false } = {}) {
     position: pos && {
       id: pos.id, lat: pos.latitude, lon: pos.longitude, observedAt: pos.observed_at,
       receivedAt: pos.received_at, accuracyM: pos.accuracy_m, source: pos.source,
+      display: drawn.display,
     },
     trail,
     congestion: t.status === 'in_progress' ? await congestionOf(t, stops, versions) : [],

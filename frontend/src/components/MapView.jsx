@@ -4,6 +4,7 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { useEffect, useRef } from 'react'
 import { LIVE_MS } from '../hooks.js'
+import { STOP_DONE_HEX, STOP_FAILED_HEX } from './tripMap.js'
 
 const DA_NANG = [16.0544, 108.2022]
 let tileSource = null
@@ -14,7 +15,7 @@ function icon(html, size) {
 // Leaflet gán nội dung tooltip dạng chuỗi bằng innerHTML, nên tên người nhận, tên kho phải được thoát ký tự HTML
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
 
-const STOP_COLORS = { done: '#2b7a3b', failed: '#c0392b' }
+const STOP_COLORS = { done: STOP_DONE_HEX, failed: STOP_FAILED_HEX }
 const WAREHOUSE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12"/><path d="M6 14h12"/><rect width="12" height="12" x="6" y="10"/></svg>'
 const VEHICLE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>'
 
@@ -26,6 +27,14 @@ const VEHICLE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"
  * pin:      { lat, lon } điểm đang chọn (tạo đơn)
  * fitKey:   đổi giá trị này thì bản đồ căn lại khung nhìn; tải lại dữ liệu theo chu kỳ thì không căn lại
  */
+/** Căn khung nhìn theo các điểm; cờ fitting để sự kiện zoom do chính việc căn khung không bị tính là người dùng zoom. */
+function fitTo(m, bounds, animate, fitting) {
+  m.stop()
+  fitting.current = true
+  if (bounds.length === 1) m.setView(bounds[0], 15, { animate })
+  else m.fitBounds(bounds, { padding: [40, 40], maxZoom: 16, animate })
+}
+
 export default function MapView({ height = 480, depot, routes = [], stops = [], vehicles = [], pin, onClick, fitKey, children }) {
   const box = useRef(null)
   const map = useRef(null)
@@ -33,6 +42,11 @@ export default function MapView({ height = 480, depot, routes = [], stops = [], 
   const carLayer = useRef(null)
   const cars = useRef(new Map())
   const fitted = useRef(null)
+  // Khung đã căn gần nhất và người dùng đã tự kéo hoặc zoom chưa: khung bản đồ đổi kích thước (thẻ khác chèn vào trang,
+  // cột co giãn) thì căn lại theo khung đó, trừ khi người dùng đã tự di chuyển bản đồ
+  const lastFit = useRef(null)
+  const userMoved = useRef(false)
+  const fitting = useRef(false)
   // Chữ ký của lớp tĩnh (tuyến, điểm dừng, kho, ghim) đã vẽ: trang vẽ lại mỗi giây (đồng hồ "x giây trước")
   // nhưng dữ liệu không đổi thì không xóa và vẽ lại
   const drawn = useRef(null)
@@ -45,6 +59,15 @@ export default function MapView({ height = 480, depot, routes = [], stops = [], 
     layer.current = L.layerGroup().addTo(m)
     carLayer.current = L.layerGroup().addTo(m)
     m.on('click', e => click.current?.({ lat: e.latlng.lat, lon: e.latlng.lng }))
+    m.on('dragstart', () => { userMoved.current = true })
+    m.on('zoomstart', () => { if (!fitting.current) userMoved.current = true })
+    m.on('moveend', () => { fitting.current = false })
+    const ro = new ResizeObserver(() => {
+      if (map.current !== m) return
+      m.invalidateSize({ pan: false })
+      if (lastFit.current && !userMoved.current) fitTo(m, lastFit.current, false, fitting)
+    })
+    ro.observe(box.current)
     const addTiles = src => {
       // Lần tải nguồn ô bản đồ có thể xong sau khi bản đồ đã bị gỡ (ví dụ khi chuyển trang)
       if (map.current !== m) return
@@ -57,6 +80,7 @@ export default function MapView({ height = 480, depot, routes = [], stops = [], 
     else fetch('/api/map/source').then(r => r.json()).then(d => { tileSource = d.tiles; addTiles(tileSource) }).catch(() => addTiles('openstreetmap'))
     const carMap = cars.current
     return () => {
+      ro.disconnect()
       for (const c of carMap.values()) cancelAnimationFrame(c.frame)
       carMap.clear()
       // Dừng hiệu ứng zoom đang chạy trước khi gỡ, nếu không Leaflet báo lỗi _leaflet_pos khi rời trang giữa lúc căn khung
@@ -144,8 +168,9 @@ export default function MapView({ height = 480, depot, routes = [], stops = [], 
     const key = fitKey ?? 'once'
     if (fitted.current !== key && bounds.length) {
       fitted.current = key
-      if (bounds.length === 1) map.current.setView(bounds[0], 15)
-      else map.current.fitBounds(bounds, { padding: [40, 40], maxZoom: 16 })
+      lastFit.current = bounds
+      userMoved.current = false
+      fitTo(map.current, bounds, true, fitting)
     }
   }, [depot, routes, stops, vehicles, pin, fitKey])
 

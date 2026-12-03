@@ -99,8 +99,8 @@ function OrderForm({ id, order, initial, depot: d }) {
         <Card title="Thông tin đơn">
           <fieldset disabled={readOnly} className="stack" style={{ border: 0, padding: 0, margin: 0 }}>
             <Field label="Mã đơn"><input className="input" value={form.code} onChange={set('code')} required maxLength={20} placeholder="DH-1050" /></Field>
-            <Field label="Người nhận"><input className="input" value={form.recipientName} onChange={set('recipientName')} required maxLength={100} /></Field>
-            <Field label="Số điện thoại"><input className="input" value={form.phone} onChange={set('phone')} required maxLength={20} inputMode="tel" /></Field>
+            <Field label="Người nhận"><input className="input" placeholder="Nguyễn Thị Lan" value={form.recipientName} onChange={set('recipientName')} required maxLength={100} /></Field>
+            <Field label="Số điện thoại"><input className="input" placeholder="0905123456" value={form.phone} onChange={set('phone')} required maxLength={20} inputMode="tel" /></Field>
             <Field label="Địa chỉ">
               <div className="row" style={{ gap: 8 }}>
                 <input className="input" value={form.address} onChange={setAddress} required maxLength={255} placeholder="Số nhà, đường, phường" />
@@ -121,10 +121,10 @@ function OrderForm({ id, order, initial, depot: d }) {
               </div>
             )}
             <Field label="Khối lượng (kg)" error={weightError}>
-              <input className={`input${weightError ? ' invalid' : ''}`} value={form.weightKg} onChange={set('weightKg')} inputMode="decimal" required />
+              <input className={`input${weightError ? ' invalid' : ''}`} placeholder="2,5" value={form.weightKg} onChange={set('weightKg')} inputMode="decimal" required />
             </Field>
             <Field label="Số kiện" error={parcelsError}>
-              <input className={`input${parcelsError ? ' invalid' : ''}`} value={form.parcels} onChange={set('parcels')} inputMode="numeric" required />
+              <input className={`input${parcelsError ? ' invalid' : ''}`} placeholder="1" value={form.parcels} onChange={set('parcels')} inputMode="numeric" required />
             </Field>
             <Field label="Loại xe được phép" error={typeError} group>
               <div className="row" style={{ gap: 24 }}>

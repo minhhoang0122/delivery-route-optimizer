@@ -3,7 +3,7 @@ import { ClipboardCheck, Clock, Hourglass, Navigation, Package, PhoneCall, Route
 import { Link, useNavigate } from 'react-router'
 import { api } from '../../api.js'
 import MapView, { Legend, MapOverlay } from '../../components/MapView.jsx'
-import { CONGESTION_HEX, isStale, NO_ROAD_LEGEND, staleAfter, tripLayers } from '../../components/tripMap.js'
+import { CONGESTION_HEX, isStale, NO_ROAD_LEGEND, STOP_LEGEND, staleAfter, tripLayers } from '../../components/tripMap.js'
 import { Badge, Button, Card, Dot, ErrorBox, Loading, Metric, PageHeader, Progress, StatusBadge } from '../../components/ui.jsx'
 import { ago, duration, longDate, routeHex, time, TRIP_STATUS } from '../../format.js'
 import { LIVE_MS, useLoad, useNow } from '../../hooks.js'
@@ -87,7 +87,7 @@ export default function DashboardPage() {
             routes={layers.flatMap(l => l.routes)} stops={layers.flatMap(l => l.stops)} vehicles={layers.flatMap(l => l.vehicles)}
             fitKey={active.map(t => t.id).join(',')}>
             {active.length > 0 && (
-              <MapOverlay><Legend items={[...active.map(t => ({ color: routeHex(t.vehicle.id), label: t.code })), { color: '#2b7a3b', label: 'Đã giao' }, { color: '#c0392b', label: 'Chưa giao được' }, ...(active.some(t => t.congestion?.length) ? [{ color: CONGESTION_HEX, label: 'Ùn tắc', line: true }] : []), ...(layers.some(l => l.noRoad) ? [NO_ROAD_LEGEND] : [])]} /></MapOverlay>
+              <MapOverlay><Legend items={[...active.map(t => ({ color: routeHex(t.vehicle.id), label: t.code })), ...STOP_LEGEND, ...(active.some(t => t.congestion?.length) ? [{ color: CONGESTION_HEX, label: 'Ùn tắc', line: true }] : []), ...(layers.some(l => l.noRoad) ? [NO_ROAD_LEGEND] : [])]} /></MapOverlay>
             )}
           </MapView>
         </div>

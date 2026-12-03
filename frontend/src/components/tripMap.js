@@ -14,6 +14,11 @@ export const stopState = (stop, nextStopId) =>
 
 export const CONGESTION_HEX = '#d92d20'
 
+// Màu điểm dừng đã xử lý: đã giao tô xám (điểm đã đi qua) để không trùng màu tuyến nào, chưa giao được tô đỏ
+export const STOP_DONE_HEX = '#7b8494'
+export const STOP_FAILED_HEX = '#c0392b'
+export const STOP_LEGEND = [{ color: STOP_DONE_HEX, label: 'Đã giao' }, { color: STOP_FAILED_HEX, label: 'Chưa giao được' }]
+
 // Chưa lấy được đường đi thật: nối các điểm theo thứ tự bằng nét chấm xám, không vẽ như một tuyến đường
 export const NO_ROAD_HEX = '#8a94a6'
 export const noRoadRoute = points => ({ points, color: NO_ROAD_HEX, weight: 3, opacity: 0.9, dotted: true })
@@ -63,7 +68,8 @@ export function tripLayers(trip, { now = Date.now(), opacity = 0.85, label } = {
   const vehicles = trip.position && trip.status === 'in_progress'
     ? [{
       key: trip.id, heading: heading(trip.trail),
-      lat: trip.position.lat, lon: trip.position.lon, color,
+      // Đặt xe ở vị trí đã bám đường (Backend tính cùng vệt di chuyển), không có thì dùng vị trí gốc
+      lat: trip.position.display?.lat ?? trip.position.lat, lon: trip.position.display?.lon ?? trip.position.lon, color,
       stale: isStale(trip.position, now, staleAfter(trip)),
       label,
     }] : []

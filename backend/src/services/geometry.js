@@ -134,3 +134,100 @@ export function distanceToLine(p, coords) {
   }
   return best;
 }
+
+// ---------------------------------------------------------------- vệt di chuyển để vẽ bản đồ
+
+const SNAP_M = 40;          // vị trí cách đường đi của tuyến trong ngần này mét thì đặt lên đường
+const STILL_M = 25;         // vị trí mới cách vị trí đã giữ ít hơn ngần này (hoặc ít hơn tổng sai số hai lần đo) coi như xe đứng yên
+const TRAIL_MAX_ACCURACY_M = 50;
+const BACKTRACK_M = 30;     // cho phép lùi chút ít dọc đường (sai số), lùi xa hơn thì không coi là cùng một đoạn đường
+
+const metersPerDeg = lat => ({ x: Math.cos((lat * Math.PI) / 180) * 111_320, y: 111_320 });
+
+/** Độ dài cộng dồn (mét) tới từng đỉnh của đường gấp khúc. */
+function cumulative(coords) {
+  const acc = [0];
+  for (let i = 1; i < coords.length; i++) {
+    const m = metersPerDeg(coords[i][1]);
+    acc.push(acc[i - 1] + Math.hypot((coords[i][0] - coords[i - 1][0]) * m.x, (coords[i][1] - coords[i - 1][1]) * m.y));
+  }
+  return acc;
+}
+
+const LOOKAHEAD_M = 150;     // sau đoạn khớp đầu tiên, xét thêm ngần này mét phía trước để lấy đoạn gần nhất
+
+/**
+ * Chiếu điểm lên đường gấp khúc, chỉ xét các đoạn phía trước vị trí dọc đường `fromAlong` (trừ BACKTRACK_M) để đường
+ * đi qua một con phố hai lần không bị khớp nhầm sang lần đi kia. Trong SNAP_M mét, lấy đoạn gần nhất trong khoảng
+ * LOOKAHEAD_M mét kể từ đoạn khớp đầu tiên (đường vòng, hai làn sát nhau). Không có đoạn nào thì trả về null.
+ */
+function project(p, line, fromAlong) {
+  const { coords, acc } = line;
+  const m = metersPerDeg(p.lat);
+  let best = null;
+  for (let i = 1; i < coords.length; i++) {
+    if (best && acc[i - 1] > best.first + LOOKAHEAD_M) break;
+    if (acc[i] < fromAlong - BACKTRACK_M) continue;
+    const bx = (coords[i - 1][0] - p.lon) * m.x, by = (coords[i - 1][1] - p.lat) * m.y;
+    const dx = (coords[i][0] - coords[i - 1][0]) * m.x, dy = (coords[i][1] - coords[i - 1][1]) * m.y;
+    const len2 = dx * dx + dy * dy;
+    const k = len2 ? Math.max(0, Math.min(1, -(bx * dx + by * dy) / len2)) : 0;
+    const d = Math.hypot(bx + k * dx, by + k * dy);
+    const along = acc[i - 1] + k * (acc[i] - acc[i - 1]);
+    if (d <= SNAP_M && along >= fromAlong - BACKTRACK_M && (!best || d < best.d)) {
+      best = {
+        d, i, along, first: best?.first ?? along,
+        point: [coords[i - 1][0] + k * (coords[i][0] - coords[i - 1][0]), coords[i - 1][1] + k * (coords[i][1] - coords[i - 1][1])],
+      };
+    }
+  }
+  return best;
+}
+
+/**
+ * Vệt di chuyển để vẽ, từ các vị trí đã ghi (theo thời gian) và các phiên bản tuyến (created_at, geometry):
+ * bỏ vị trí sai số lớn, bỏ vị trí nhiễu khi xe đứng yên (lúc dừng giao hàng), đặt vị trí lên đường đi của phiên bản tuyến
+ * đang dùng lúc đó và nối hai vị trí liền nhau theo đúng đường đi thay vì đường thẳng. Vị trí xa đường đi (lệch tuyến)
+ * giữ nguyên. Chỉ dùng để vẽ, vị trí gốc vẫn dùng cho giờ dự kiến và xét lệch tuyến.
+ * Trả về coords (kinh độ, vĩ độ) và display: chỗ đặt biểu tượng xe.
+ */
+export function drawTrail(rows, versions) {
+  const lines = versions
+    .filter(v => v.geometry?.coordinates?.length > 1)
+    .map(v => ({ from: new Date(v.created_at).getTime(), coords: v.geometry.coordinates, acc: cumulative(v.geometry.coordinates) }));
+  const lineAt = t => lines.filter(l => l.from <= t).at(-1) ?? null;
+  const out = [];
+  let kept = null;      // vị trí gốc đã giữ gần nhất
+  let snap = null;      // { line, i, along } của điểm vẽ gần nhất
+  let display = null;
+  for (const r of rows) {
+    const p = { lat: Number(r.latitude), lon: Number(r.longitude) };
+    const accuracy = Number(r.accuracy_m ?? 0);
+    if (accuracy > TRAIL_MAX_ACCURACY_M) continue;
+    if (kept) {
+      const m = metersPerDeg(p.lat);
+      const moved = Math.hypot((p.lon - kept.lon) * m.x, (p.lat - kept.lat) * m.y);
+      if (moved < Math.max(STILL_M, accuracy + kept.accuracy)) continue;
+    }
+    kept = { ...p, accuracy };
+    const line = lineAt(new Date(r.observed_at).getTime());
+    const hit = line && project(p, line, snap?.line === line ? snap.along : 0);
+    if (hit) {
+      // Cùng đường đi và đi tới không quá xa so với đường chim bay: nối theo các đỉnh của đường đi
+      if (snap?.line === line && hit.i > snap.i) {
+        const last = out.at(-1);
+        const m = metersPerDeg(p.lat);
+        const straight = Math.hypot((hit.point[0] - last[0]) * m.x, (hit.point[1] - last[1]) * m.y);
+        if (hit.along - snap.along <= 3 * straight + 200) out.push(...line.coords.slice(snap.i, hit.i));
+      }
+      out.push(hit.point);
+      snap = { line, i: hit.i, along: hit.along };
+      display = { lon: hit.point[0], lat: hit.point[1] };
+    } else {
+      out.push([p.lon, p.lat]);
+      snap = null;
+      display = { ...p };
+    }
+  }
+  return { coords: out, display };
+}

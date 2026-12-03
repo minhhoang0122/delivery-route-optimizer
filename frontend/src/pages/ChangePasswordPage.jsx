@@ -43,13 +43,13 @@ export default function ChangePasswordPage() {
         </div>
         {user.mustChangePassword && <Alert tone="info" title="Đặt mật khẩu mới để tiếp tục" />}
         <Field label="Mật khẩu hiện tại">
-          <input className="input" type="password" autoComplete="current-password" value={form.current} onChange={set('current')} required />
+          <input className="input" type="password" autoComplete="current-password" placeholder="Nhập mật khẩu đang dùng" value={form.current} onChange={set('current')} required />
         </Field>
         <Field label="Mật khẩu mới" helper="Ít nhất 8 ký tự">
-          <input className="input" type="password" autoComplete="new-password" minLength={8} value={form.next} onChange={set('next')} required />
+          <input className="input" type="password" autoComplete="new-password" minLength={8} placeholder="Nhập mật khẩu mới" value={form.next} onChange={set('next')} required />
         </Field>
         <Field label="Nhập lại mật khẩu mới">
-          <input className="input" type="password" autoComplete="new-password" value={form.again} onChange={set('again')} required />
+          <input className="input" type="password" autoComplete="new-password" placeholder="Nhập lại mật khẩu mới" value={form.again} onChange={set('again')} required />
         </Field>
         {error && <Alert tone="danger" title={error} />}
         <div className="row end">

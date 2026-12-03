@@ -9,13 +9,14 @@
 //     chậm đi --factor lần. Đợt này được đánh dấu scenario = incident, không dùng cho các chỉ số trên dữ liệu thật.
 //
 //   npm run simulate -- demo --trip 3[,1,2]|active [--speed 1] [--jam-at 3] [--factor 3] [--no-jam]
-//                            [--fail 0.1] [--defer 1] [--seed 1]
+//                            [--fail 0.1] [--defer 1] [--seed 1] [--gps]
 //     Chạy trọn các chuyến: Driver bắt đầu chuyến, xe chạy theo đường đi, giao từng điểm. Khoảng --fail (10%) số điểm
 //     chưa giao được với một lý do tài xế chọn. --defer khách (mặc định 1) mở đường dẫn theo dõi đơn và chọn "giao sau"
 //     giờ dự kiến của mình 20 phút: hệ thống tự sắp lại tuyến (không kịp trong ca thì đơn về chờ xếp). Chuyến đầu danh sách
 //     gặp ùn tắc ở điểm thứ --jam-at (mặc định là điểm có chặng phía sau dài nhất; --no-jam để bỏ), kiểm tra đổi tuyến
 //     định kỳ của Backend tự đổi tuyến. Công cụ đóng vai thiết bị Driver tự nhận tuyến mới. Về tới kho thì Driver gửi báo cáo
-//     về kho. --trip active chạy mọi chuyến đang chờ xuất phát hoặc đang giao.
+//     về kho. --trip active chạy mọi chuyến đang chờ xuất phát hoặc đang giao. --gps gửi vị trí như điện thoại thật:
+//     10 giây một lần, có sai số, thỉnh thoảng mất sóng hoặc định vị kém (xem writePosition). Dùng được cả với drive.
 //
 //   npm run simulate -- prepare [--orders 12] [--shift-end 18:00]
 //     Chuẩn bị một lượt demo mới mà không xóa dữ liệu: chốt các chuyến đã về kho, tạo --orders đơn mới trên các điểm giao
@@ -36,7 +37,7 @@ import { haversineM, locationKey, pointKey, storedTravel } from '../src/services
 import { loadVehicles, prepareSnapshot, runPlanning, vehicleProblem } from '../src/services/planning.js';
 import { hasKey, routeGeometry } from '../src/services/tomtom.js';
 import {
-  acknowledgeRoute, closeTrip, commitPlan, loadTrip, periodicRerouteCheck, recordAttempt, returnTrip, startTrip,
+  acknowledgeRoute, closeTrip, commitPlan, loadTrip, periodicRerouteCheck, recordAttempt, recordPosition, returnTrip, startTrip,
 } from '../src/services/trips.js';
 
 const args = process.argv.slice(2);
@@ -55,7 +56,7 @@ let tripIds = tripArg.split(',').map(Number).filter(Number.isInteger);
 if (!['drive', 'incident', 'demo', 'prepare'].includes(command) || (command !== 'prepare' && tripArg !== 'active' && !tripIds.length)) {
   console.log('Cách dùng: npm run simulate -- drive --trip <mã chuyến> [--speed 1]');
   console.log('           npm run simulate -- incident --trip <mã chuyến> [--factor 3]');
-  console.log('           npm run simulate -- demo --trip <mã chuyến>[,<mã chuyến>…]|active [--speed 1] [--jam-at 3] [--factor 3] [--no-jam] [--fail 0.1] [--defer 1] [--seed 1]');
+  console.log('           npm run simulate -- demo --trip <mã chuyến>[,<mã chuyến>…]|active [--speed 1] [--jam-at 3] [--factor 3] [--no-jam] [--fail 0.1] [--defer 1] [--seed 1] [--gps]');
   console.log('           npm run simulate -- prepare [--orders 12] [--shift-end HH:MM]');
   console.log('Thêm --force để chạy ngoài 07:00–21:00.');
   process.exit(1);
@@ -70,6 +71,11 @@ if ((hour < 7 || hour >= 21) && !has('force')) {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const TICK_MS = 1000;
 const speed = Math.max(1, opt('speed', 1));
+const HO = ['Nguyễn', 'Trần', 'Lê', 'Phạm', 'Hoàng', 'Huỳnh', 'Phan', 'Võ', 'Đặng', 'Bùi', 'Đỗ', 'Hồ', 'Ngô', 'Dương', 'Lý', 'Trương', 'Đoàn', 'Mai'];
+const DEM = ['Văn', 'Thị', 'Minh', 'Thanh', 'Ngọc', 'Hữu', 'Quốc', 'Thu', 'Hoài', 'Gia', 'Anh', 'Đức', 'Bảo', 'Phương', 'Kim', 'Xuân'];
+const TEN = ['An', 'Bình', 'Châu', 'Dũng', 'Giang', 'Hà', 'Hải', 'Hạnh', 'Hiếu', 'Hùng', 'Huy', 'Khánh', 'Lâm', 'Linh', 'Long', 'Mai',
+  'Nam', 'Nga', 'Nhi', 'Phúc', 'Quân', 'Quyên', 'Sơn', 'Tâm', 'Thảo', 'Thắng', 'Trâm', 'Trí', 'Tú', 'Uyên', 'Vy', 'Yến'];
+const pick = list => list[Math.floor(random() * list.length)];
 const DRIVER_REASONS = ['Vắng nhà', 'Không liên lạc được', 'Sai địa chỉ', 'Khách từ chối nhận'];
 const DEFAULT_KMH = { motorcycle: 25, truck: 20 };
 
@@ -83,10 +89,58 @@ const random = () => {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
 
+// --gps: vị trí giống điện thoại thật thay cho vị trí chính xác mỗi giây. Gửi 10 giây một lần như ứng dụng Driver,
+// sai số 4–20 m trôi dần (GPS lệch theo một hướng trong vài lần đo liên tiếp chứ không nhảy lung tung), khoảng 3% lần đo
+// là định vị theo trạm di động sai số 120–400 m (Backend bỏ vì quá POSITION_MAX_ACCURACY_M), thỉnh thoảng mất sóng
+// 20–60 giây, và đến Backend trễ 0,5–3 giây. Vị trí đi qua đúng hàm ghi vị trí của Backend nên được lọc và xét lệch
+// tuyến như vị trí từ điện thoại.
+const GPS = has('gps');
+const GPS_EVERY_MS = 10_000;
+const gpsState = new Map();
+const gauss = () => Math.sqrt(-2 * Math.log(1 - random())) * Math.cos(2 * Math.PI * random());
+const shift = (p, northM, eastM) => ({
+  lat: p.lat + northM / 111_320,
+  lon: p.lon + eastM / (111_320 * Math.cos((p.lat * Math.PI) / 180)),
+});
+
 async function writePosition(tripId, p) {
-  await query(
-    `INSERT INTO vehicle_positions (trip_id, latitude, longitude, observed_at, accuracy_m, source, client_event_id)
-     VALUES ($1, $2, $3, now(), 5, 'simulator', $4)`, [tripId, p.lat.toFixed(6), p.lon.toFixed(6), randomUUID()]);
+  if (!GPS) {
+    await query(
+      `INSERT INTO vehicle_positions (trip_id, latitude, longitude, observed_at, accuracy_m, source, client_event_id)
+       VALUES ($1, $2, $3, now(), 5, 'simulator', $4)`, [tripId, p.lat.toFixed(6), p.lon.toFixed(6), randomUUID()]);
+    return;
+  }
+  let st = gpsState.get(tripId);
+  if (!st) {
+    const trip = await loadTrip(tripId);
+    st = { user: (await actors(trip)).driver, sentAt: 0, until: 0, n: 0, e: 0 };
+    gpsState.set(tripId, st);
+  }
+  const now = Date.now();
+  if (now - st.sentAt < GPS_EVERY_MS || now < st.until) return;
+  st.sentAt = now;
+  if (random() < 0.02) {
+    st.until = now + 20_000 + random() * 40_000;
+    console.log(`${clockText(new Date())} xe chuyến ${tripId} mất sóng GPS ${Math.round((st.until - now) / 1000)} giây`);
+    return;
+  }
+  let accuracy = 4 + 16 * random() ** 2;
+  let n, e;
+  if (random() < 0.03) {
+    accuracy = 120 + random() * 280;
+    n = gauss() * accuracy * 0.6; e = gauss() * accuracy * 0.6;
+  } else {
+    const k = 0.7, s = (accuracy / 2) * Math.sqrt(1 - k * k);
+    st.n = k * st.n + gauss() * s; st.e = k * st.e + gauss() * s;
+    n = st.n; e = st.e;
+  }
+  const q = shift(p, n, e);
+  const observedAt = new Date(now - 500 - random() * 2500).toISOString();
+  // Chuyến vừa về kho hoặc bị đóng thì Backend từ chối vị trí, giống điện thoại gửi muộn: bỏ qua
+  await recordPosition(tripId, st.user, {
+    lat: Number(q.lat.toFixed(6)), lon: Number(q.lon.toFixed(6)), observedAt,
+    accuracyM: Math.round(accuracy * 10) / 10, source: 'simulator', clientEventId: randomUUID(),
+  }).catch(err => console.log(`${clockText(new Date())} vị trí chuyến ${tripId} không được nhận: ${err.message}`));
 }
 
 /** Người dùng đóng vai Driver của chuyến. */
@@ -447,13 +501,33 @@ async function prepare() {
   const pointOf = new Map(scenario.diem.map(d => [d.ma, d]));
   const TYPE = { xe_may: 'motorcycle', xe_tai: 'small_truck' };
   let last = Number((await query(`SELECT max(substring(code from 4)::int) AS n FROM orders WHERE code ~ '^DH-[0-9]+$'`)).rows[0].n ?? 2000);
-  const orderIds = (await query(`SELECT id FROM orders WHERE status = 'pending' ORDER BY id`)).rows.map(r => r.id);
-  for (const d of scenario.don.slice(0, opt('orders', 12))) {
+  const pending = (await query(`SELECT id, recipient_name FROM orders WHERE status = 'pending' ORDER BY id`)).rows;
+  const orderIds = pending.map(r => r.id);
+  // Người nhận của đơn mới là người khác: kịch bản chỉ có 60 người nhận, lấy lại tên và số điện thoại của kịch bản thì
+  // cùng một địa chỉ có hai đơn trùng người nhận (với đơn đang chờ hoặc đơn chưa giao được xếp lại)
+  const used = new Set(pending.map(r => r.recipient_name));
+  const newRecipient = () => {
+    for (;;) {
+      const name = [pick(HO), pick(DEM), pick(TEN)].join(' ');
+      if (used.has(name)) continue;
+      used.add(name);
+      const phone = `${pick(['090', '091', '093', '094', '097', '098', '070', '077', '083', '088'])}${String(Math.floor(random() * 1e7)).padStart(7, '0')}`;
+      return { name, phone: `${phone.slice(0, 4)} ${phone.slice(4, 7)} ${phone.slice(7)}` };
+    }
+  };
+  // Lượt sau không lặp lại tên của lượt trước (bộ sinh số ngẫu nhiên bắt đầu lại từ --seed mỗi lần chạy)
+  for (let i = 0; i < last % 997; i++) random();
+  // Mỗi lượt lấy một đoạn khác của kịch bản để đơn mới rải trên các điểm khác nhau
+  const count = opt('orders', 12);
+  const start = (last - 2000) % scenario.don.length;
+  const picked = Array.from({ length: Math.min(count, scenario.don.length) }, (_, i) => scenario.don[(start + i) % scenario.don.length]);
+  for (const d of picked) {
     const p = pointOf.get(d.diem);
+    const who = newRecipient();
     const { rows } = await query(
       `INSERT INTO orders (code, recipient_name, phone, address, latitude, longitude, weight_kg, parcels, window_start, window_end)
        VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10) RETURNING id`,
-      [`DH-${++last}`, d.nguoi_nhan, d.sdt, p.dia_chi, p.lat, p.lon, d.khoi_luong_kg, d.so_kien, d.khung_gio?.tu ?? null, d.khung_gio?.den ?? null]);
+      [`DH-${++last}`, who.name, who.phone, p.dia_chi, p.lat, p.lon, d.khoi_luong_kg, d.so_kien, d.khung_gio?.tu ?? null, d.khung_gio?.den ?? null]);
     for (const t of d.loai_xe) await query('INSERT INTO order_vehicle_types (order_id, vehicle_type) VALUES ($1, $2)', [rows[0].id, TYPE[t]]);
     orderIds.push(rows[0].id);
   }
