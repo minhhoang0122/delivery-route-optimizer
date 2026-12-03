@@ -72,9 +72,15 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const TICK_MS = 1000;
 const speed = Math.max(1, opt('speed', 1));
 const HO = ['Nguyễn', 'Trần', 'Lê', 'Phạm', 'Hoàng', 'Huỳnh', 'Phan', 'Võ', 'Đặng', 'Bùi', 'Đỗ', 'Hồ', 'Ngô', 'Dương', 'Lý', 'Trương', 'Đoàn', 'Mai'];
-const DEM = ['Văn', 'Thị', 'Minh', 'Thanh', 'Ngọc', 'Hữu', 'Quốc', 'Thu', 'Hoài', 'Gia', 'Anh', 'Đức', 'Bảo', 'Phương', 'Kim', 'Xuân'];
-const TEN = ['An', 'Bình', 'Châu', 'Dũng', 'Giang', 'Hà', 'Hải', 'Hạnh', 'Hiếu', 'Hùng', 'Huy', 'Khánh', 'Lâm', 'Linh', 'Long', 'Mai',
-  'Nam', 'Nga', 'Nhi', 'Phúc', 'Quân', 'Quyên', 'Sơn', 'Tâm', 'Thảo', 'Thắng', 'Trâm', 'Trí', 'Tú', 'Uyên', 'Vy', 'Yến'];
+// Tên đệm và tên theo giới để không ghép lệch kiểu "Hữu Uyên"
+const NAM = {
+  dem: ['Văn', 'Minh', 'Hữu', 'Quốc', 'Đức', 'Gia', 'Thanh', 'Hoài', 'Bảo', 'Xuân'],
+  ten: ['An', 'Bình', 'Dũng', 'Hải', 'Hiếu', 'Hùng', 'Huy', 'Khánh', 'Lâm', 'Long', 'Nam', 'Phúc', 'Quân', 'Sơn', 'Thắng', 'Trí', 'Tú'],
+};
+const NU = {
+  dem: ['Thị', 'Ngọc', 'Thu', 'Phương', 'Kim', 'Thanh', 'Hoài', 'Bảo', 'Minh', 'Xuân'],
+  ten: ['Châu', 'Giang', 'Hà', 'Hạnh', 'Linh', 'Mai', 'Nga', 'Nhi', 'Quyên', 'Tâm', 'Thảo', 'Trâm', 'Uyên', 'Vy', 'Yến'],
+};
 const pick = list => list[Math.floor(random() * list.length)];
 const DRIVER_REASONS = ['Vắng nhà', 'Không liên lạc được', 'Sai địa chỉ', 'Khách từ chối nhận'];
 const DEFAULT_KMH = { motorcycle: 25, truck: 20 };
@@ -508,7 +514,8 @@ async function prepare() {
   const used = new Set(pending.map(r => r.recipient_name));
   const newRecipient = () => {
     for (;;) {
-      const name = [pick(HO), pick(DEM), pick(TEN)].join(' ');
+      const g = random() < 0.5 ? NAM : NU;
+      const name = [pick(HO), pick(g.dem), pick(g.ten)].join(' ');
       if (used.has(name)) continue;
       used.add(name);
       const phone = `${pick(['090', '091', '093', '094', '097', '098', '070', '077', '083', '088'])}${String(Math.floor(random() * 1e7)).padStart(7, '0')}`;
