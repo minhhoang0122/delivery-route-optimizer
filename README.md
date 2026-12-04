@@ -11,6 +11,34 @@ Web App cho ba vai trò: quản trị viên quản lý tài khoản, điều ph�
 | `docs` | Sổ tay cơ sở dữ liệu và sổ tay backend, frontend |
 | `test_demo` | Thử nghiệm TomTom và thuật toán ban đầu (không thuộc mã chính) |
 
+## Màn hình
+
+Ảnh chụp trong một lượt demo mô phỏng (`npm run simulate -- demo`) với 12 đơn, 4 xe trên đường đi TomTom ở Đà Nẵng.
+
+**Tổng quan ca làm việc.** Số đơn chờ xếp, chuyến đang giao, việc cần xử lý và vị trí các xe.
+
+![Tổng quan ca làm việc](docs/anh/tong_quan.png)
+
+**Bản nháp kế hoạch.** Tuyến của từng xe, giờ xe cuối cùng về kho, tải trọng và số kiện của mỗi xe.
+
+![Bản nháp kế hoạch](docs/anh/lap_ke_hoach.png)
+
+**Theo dõi chuyến.** Xe chạy theo đường đi của tuyến, vệt xám là quãng đã đi.
+
+![Theo dõi chuyến](docs/anh/theo_doi_chuyen.png)
+
+**Tự đổi tuyến khi ùn tắc.** Chặng phía trước chậm gấp 3, hệ thống sắp lại các điểm còn lại (giữ nguyên điểm đã giao), tuyến mới tự về ứng dụng tài xế.
+
+![Chi tiết chuyến sau khi đổi tuyến](docs/anh/chi_tiet_chuyen.png)
+
+**Ứng dụng tài xế và trang theo dõi đơn của khách** (trên điện thoại).
+
+<p>
+  <img src="docs/anh/tai_xe.png" alt="Ứng dụng tài xế" width="300">
+  &nbsp;&nbsp;
+  <img src="docs/anh/khach_theo_doi_don.png" alt="Trang theo dõi đơn của khách" width="300">
+</p>
+
 ## Chạy trên máy
 
 Cần Node.js 22 trở lên và PostgreSQL (cơ sở dữ liệu `lastmile`, role `lastmile_app`, cổng 5433 như trong sổ tay cơ sở dữ liệu).
