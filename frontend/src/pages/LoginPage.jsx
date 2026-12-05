@@ -37,17 +37,19 @@ export default function LoginPage() {
           <BrandMark size={44} />
           <span>Điều hành giao hàng</span>
         </div>
-        <h1 className="login-h1">Đăng nhập</h1>
-        <form className="login-form" onSubmit={submit}>
-          <Field label="Tên đăng nhập">
-            <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
-          </Field>
-          <Field label="Mật khẩu">
-            <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
-          </Field>
-          {error && <Alert tone="danger" title={error} />}
-          <Button type="submit" block loading={busy}>Đăng nhập</Button>
-        </form>
+        <div className="login-card">
+          <h1 className="login-h1">Đăng nhập</h1>
+          <form className="login-form" onSubmit={submit}>
+            <Field label="Tên đăng nhập">
+              <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
+            </Field>
+            <Field label="Mật khẩu">
+              <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
+            </Field>
+            {error && <Alert tone="danger" title={error} />}
+            <Button type="submit" block loading={busy}>Đăng nhập</Button>
+          </form>
+        </div>
       </div>
     </div>
   )
