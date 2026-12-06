@@ -121,6 +121,14 @@ function PlanningForm({ opt, runs, initial }) {
     }
   }
 
+  // Cùng quy tắc với Backend: hết ca không sau giờ bắt đầu thì là ngày hôm sau, ca dài tối đa 16 giờ
+  const shiftProblem = (() => {
+    if (!shiftStart || !shiftEnd) return null
+    const min = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m }
+    let length = min(shiftEnd) - min(shiftStart)
+    if (length <= 0) length += 24 * 60
+    return length > 16 * 60 ? 'Hết ca phải sau giờ bắt đầu ca, ca dài tối đa 16 giờ' : null
+  })()
   const toggle = (set, setter, id, on) => { const n = new Set(set); if (on) n.add(id); else n.delete(id); setter(n) }
   const validOrders = opt.orders.filter(o => !o.problem)
   const shownOrders = opt.orders.filter(o => filter === 'all' || truckOnly(o.vehicleTypes))
@@ -203,10 +211,11 @@ function PlanningForm({ opt, runs, initial }) {
                 <Progress value={selected.capacity ? selected.weight / selected.capacity : 0} width="100%" />
               </div>
               <div className="row top" style={{ gap: 12 }}>
-                <div className="grow"><Field label="Bắt đầu ca"><input className="input" type="time" value={shiftStart} onChange={e => setShiftStart(e.target.value)} /></Field></div>
-                <div className="grow"><Field label="Hết ca"><input className="input" type="time" value={shiftEnd} onChange={e => setShiftEnd(e.target.value)} /></Field></div>
+                <div className="grow"><Field label="Bắt đầu ca"><input className={`input${shiftProblem ? " invalid" : ""}`} type="time" value={shiftStart} aria-invalid={Boolean(shiftProblem)} onChange={e => setShiftStart(e.target.value)} /></Field></div>
+                <div className="grow"><Field label="Hết ca"><input className={`input${shiftProblem ? " invalid" : ""}`} type="time" value={shiftEnd} aria-invalid={Boolean(shiftProblem)} onChange={e => setShiftEnd(e.target.value)} /></Field></div>
               </div>
-              <Button icon={Route} block onClick={compute} loading={submitting} disabled={!orders.size || !vehicles.size || !shiftStart || !shiftEnd}>Tính phương án</Button>
+              {shiftProblem && <span className="caption danger" role="alert">{shiftProblem}</span>}
+              <Button icon={Route} block onClick={compute} loading={submitting} disabled={!orders.size || !vehicles.size || !shiftStart || !shiftEnd || Boolean(shiftProblem)}>Tính phương án</Button>
             </Card>
           ) : (
             <Card style={{ flex: '0 1 280px' }}>

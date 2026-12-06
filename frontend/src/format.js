@@ -35,7 +35,8 @@ export function ago(t, now = Date.now()) {
   return dateTime(t)
 }
 
-export const initials = name => (name || '?').split(' ').filter(Boolean).slice(-2).map(w => w[0]).join('').toUpperCase()
+// Tên tiếng Việt: chữ đầu của họ và của tên (Nguyễn Văn An → NA)
+export const initials = name => { const w = (name || '?').split(' ').filter(Boolean); return (w.length > 1 ? w[0][0] + w.at(-1)[0] : w[0][0]).toUpperCase() }
 
 export const VEHICLE_TYPE = { motorcycle: 'Xe máy', small_truck: 'Xe tải nhỏ' }
 export const vehicleTypes = types => {

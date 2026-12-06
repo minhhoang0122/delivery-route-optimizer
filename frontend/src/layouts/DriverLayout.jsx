@@ -1,10 +1,11 @@
 // Khung ứng dụng Driver trên điện thoại. Giữ chuyến hiện tại, hàng đợi thao tác chờ gửi và việc chia sẻ vị trí
 // ở một chỗ để mọi màn hình Driver dùng chung (React Context).
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { History, KeyRound, LogOut, Navigation } from 'lucide-react'
+import { History, Navigation } from 'lucide-react'
 import { NavLink, Outlet, useLocation } from 'react-router'
 import { api, newEventId } from '../api.js'
 import { useAuth } from '../auth.jsx'
+import { initials } from '../format.js'
 import ErrorBoundary from '../components/ErrorBoundary.jsx'
 import { cacheGet, cacheSet, dropSettled, enqueue, flush, isHeld, listOwnOutbox, subscribe } from '../offline.js'
 import { DriverContext, useDriver } from './driverContext.js'
@@ -197,7 +198,8 @@ export function SyncIndicator() {
 
 /** Màn hình Driver: thanh trên, nội dung cuộn, nút lớn ở chân màn hình. */
 export function DriverScreen({ title, subtitle, back, footer, children }) {
-  const { logout } = useAuth()
+  const { user } = useAuth()
+  const name = user.fullName || user.username
   return (
     <>
       <header className="topbar">
@@ -207,15 +209,14 @@ export function DriverScreen({ title, subtitle, back, footer, children }) {
           {subtitle && <span className="caption muted">{subtitle}</span>}
         </div>
         <SyncIndicator />
-        <NavLink to="/account/password" className="btn ghost icon-only" title="Đổi mật khẩu"><KeyRound size={18} /></NavLink>
-        <button type="button" className="btn ghost icon-only" title="Đăng xuất" onClick={logout}><LogOut size={18} /></button>
+        <NavLink to="/driver/account" className="topbar-avatar" title={name} aria-label={`Tài khoản ${name}`}>{initials(name)}</NavLink>
       </header>
       <main className="mobile-body">{children}</main>
       <footer className="mobile-footer">
         {footer}
         <nav className="mobile-nav">
           {/* Các trang con của chuyến (ghi kết quả, báo về kho) vẫn thuộc mục Chuyến hiện tại */}
-          <NavLink to="/driver" className={({ isActive }) => (isActive && !window.location.pathname.startsWith('/driver/history') ? 'active' : undefined)}><Navigation size={20} />Chuyến hiện tại</NavLink>
+          <NavLink to="/driver" className={({ isActive }) => (isActive && !/^\/driver\/(history|account)/.test(window.location.pathname) ? 'active' : undefined)}><Navigation size={20} />Chuyến hiện tại</NavLink>
           <NavLink to="/driver/history"><History size={20} />Lịch sử chuyến</NavLink>
         </nav>
       </footer>

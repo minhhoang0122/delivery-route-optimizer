@@ -313,6 +313,11 @@ code, .mono { font-family: var(--mono); font-size: 0.93em; }
 .topbar .muted { color: #9aa3ad; }
 .topbar .btn.ghost { color: #c4cad1; }
 .topbar-title { font-size: 17px; font-weight: 600; line-height: 22px; }
+.topbar-avatar { width: 34px; height: 34px; margin-left: 4px; border-radius: 50%; background: #e4e7ea; color: var(--ink); font-size: 13px; font-weight: 600; display: grid; place-items: center; flex: none; }
+.topbar-avatar:hover { text-decoration: none; background: #fff; }
+.topbar-avatar.active { box-shadow: 0 0 0 2px var(--accent); }
+.driver-profile { flex-direction: row; align-items: center; gap: 14px; }
+.avatar-lg { width: 56px; height: 56px; font-size: 20px; }
 .mobile-body { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
 .mobile-body .card { padding: 14px; }
 .mobile-footer { position: sticky; bottom: 0; background: var(--surface); border-top: 1px solid var(--line); padding: 10px 12px calc(6px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; z-index: 1000; }

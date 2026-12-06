@@ -21,6 +21,7 @@ import ReconcilePage from './pages/dispatcher/ReconcilePage.jsx'
 import TrackingPage from './pages/dispatcher/TrackingPage.jsx'
 import TripDetailPage from './pages/dispatcher/TripDetailPage.jsx'
 import VehiclesPage from './pages/dispatcher/VehiclesPage.jsx'
+import AccountPage from './pages/driver/AccountPage.jsx'
 import CurrentTripPage from './pages/driver/CurrentTripPage.jsx'
 import HistoryPage, { HistoryDetailPage } from './pages/driver/HistoryPage.jsx'
 import ReturnPage from './pages/driver/ReturnPage.jsx'
@@ -90,6 +91,7 @@ export default function App() {
         <Route path="return" element={<ReturnPage />} />
         <Route path="history" element={<HistoryPage />} />
         <Route path="history/:id" element={<HistoryDetailPage />} />
+        <Route path="account" element={<AccountPage />} />
       </Route>
 
       <Route path="*" element={<NotFoundPage />} />
