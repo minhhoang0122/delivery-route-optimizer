@@ -4,7 +4,6 @@ import { Navigate, useNavigate } from 'react-router'
 import { useAuth } from '../auth.jsx'
 import { HOME } from '../format.js'
 import { Alert, Button, Field } from '../components/ui.jsx'
-import BrandMark from '../components/BrandMark.jsx'
 
 export default function LoginPage() {
   const { user, login } = useAuth()
@@ -32,26 +31,20 @@ export default function LoginPage() {
 
   return (
     <div className="login">
-      <div className="login-col">
-        <div className="login-brand">
-          <BrandMark size={44} />
-          <span>Điều hành giao hàng</span>
-        </div>
-        <div className="login-card">
-          <h1 className="login-h1">Đăng nhập</h1>
-          <form className="login-form" onSubmit={submit}>
-            <Field label="Tên đăng nhập">
-              <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
-            </Field>
-            <Field label="Mật khẩu">
-              <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
-            </Field>
-            {error && <Alert tone="danger" title={error} />}
-            <Button type="submit" block loading={busy}>Đăng nhập</Button>
-          </form>
-        </div>
+      <div className="login-app">Điều hành giao hàng</div>
+      <div className="login-card">
+        <h1 className="login-h1">Đăng nhập</h1>
+        <form className="login-form" onSubmit={submit}>
+          <Field label="Tên đăng nhập">
+            <input className="input" autoComplete="username" value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
+          </Field>
+          <Field label="Mật khẩu">
+            <input className="input" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
+          </Field>
+          {error && <Alert tone="danger" title={error} />}
+          <Button type="submit" block loading={busy}>Đăng nhập</Button>
+        </form>
       </div>
     </div>
   )
 }
-
